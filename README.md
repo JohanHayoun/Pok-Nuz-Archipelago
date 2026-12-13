@@ -1,0 +1,83 @@
+# Nuz' — Windows working setup (taken over from beta 1 C250)
+
+Pokémon Nuz' = Nuzlocke-rules Archipelago world built on the FRLG APWorld (LeafGreen Rev 1).
+The friend's handover (French) is the reference for rules and history; this repo is where we change things.
+
+## Folder map (`D:\Apps\Beta LeafGreen\`)
+
+| Folder | What | Edit? |
+|---|---|---|
+| `nuz\` (this git repo) | Editable sources of the player pack + our tools/tests | **yes** |
+| `historique_c250\` | Full restored C250 dev tree (33,968 files, 5 GB): native C/asm sources, all `integration_*` steps, `SUIVI_PROJET.md` log, rules in `CONTINUITE\` | read-only reference |
+| `_extrait\NUZ_PASSATION_C250\` | All 6 handover volumes extracted (docs in `01_DOCUMENTATION`) | read-only |
+| `NUZ_PASSATION_C250\`, `Nuz_Beta1_RC_C250\` | Original delivered files, untouched | never |
+| `env\` | Test environment (below) | tools only |
+
+### Repo layout
+- `kit/` – launcher (`nuz.py`, `launch_nuz.py`, `save_worker.py`, `Nuz.cmd`) and Lua connector (`connector/`)
+- `apworld/pokemon_nuz/` – the APWorld (Python; native hook binaries `*.bin`, `candidate_*.py`)
+- `tracker_en/`, `tracker_fr/` – PopTracker packs
+- `tests/` – the friend's 4 regression suites (+ fixtures, reference C242 connector)
+- `tools/` – `build_pack.py`, `run_tests.py`, `run_lua_win.py`, `restore_c250_windows.py`
+
+Branch `main` = exact C250. Make each change on a branch.
+
+## Test environment (`env\`)
+- `Archipelago-0.6.8\` – isolated copy of your AP install (your real one in `C:\ProgramData\Archipelago` is untouched). Nuz installed in its `custom_worlds`; `host.yaml` points `pokemon_nuz_settings.leafgreen_rom_file` at your ROM and has `bizhawkclient_options.rom_start: false` (Nuz ROMs must start via the launcher).
+- `BizHawk-2.11.1\` (official win-x64), `PopTracker-0.36.0\poptracker\` (both tracker packs in `packs\`)
+- `llvm-19.1.7\bin\` – clang / ld.lld / llvm-objcopy for native ARM7TDMI Thumb code
+- `profiles\` – Nuz save profiles (one per ROM SHA-256)
+- `downloads\` – the original release archives
+
+## Everyday workflow
+
+```powershell
+cd "D:\Apps\Beta LeafGreen\nuz"
+git checkout -b fix/my-change
+# edit kit/, apworld/, tracker_*/
+py -3 tools\build_pack.py --label C251        # -> dist\Nuz\ and dist\Nuz_Beta1_C251.zip
+py -3 tools\run_tests.py                       # 123 checks
+```
+
+Install the new APWorld in the test AP (the installer refuses to overwrite a different Nuz world, by design):
+```powershell
+Remove-Item "..\env\Archipelago-0.6.8\custom_worlds\pokemon_nuz.apworld"
+py -3 dist\Nuz\nuz.py install "..\env\Archipelago-0.6.8"
+```
+
+Generate, patch, play a solo seed:
+```powershell
+cd "..\env\Archipelago-0.6.8"          # YAMLs go in Players\ (NuzSolo.yaml is a ready example)
+.\ArchipelagoGenerate.exe --seed 1234 --spoiler 2
+# unzip output\AP_<seed>.zip, then patch:
+.\ArchipelagoBizHawkClient.exe --nogui "output\<dir>\AP_<seed>_P1_NuzSolo.apnuzleafgreen"   # .gba appears next to it; close client
+.\ArchipelagoServer.exe "output\<dir>\AP_<seed>.archipelago"
+.\ArchipelagoBizHawkClient.exe --connect localhost:38281
+py -3 "D:\Apps\Beta LeafGreen\nuz\dist\Nuz\nuz.py" play "<path to .gba>" --bizhawk "D:\Apps\Beta LeafGreen\env\BizHawk-2.11.1" --profiles "D:\Apps\Beta LeafGreen\env\profiles"
+```
+Then open `env\PopTracker-0.36.0\poptracker\poptracker.exe`, load the EN *or* FR pack, connect to `localhost:38281`, slot `NuzSolo`.
+Inspect a closed profile read-only: `py -3 dist\Nuz\nuz.py audit "<profile dir>"`.
+
+### Regenerate the real-ROM test ROMs (needed by `run_tests.py`)
+Unzip `historique_c250\integration_c241\evidence\matrix\output\AP_26033157985314145957.zip` into `env\Archipelago-0.6.8\output\c241_matrix\` and patch its 4 `.apnuzleafgreen` files as above. The results are byte-identical to the friend's ROMs (checked against `integration_c242\evidence\rom_identity.json`).
+
+## Native (in-ROM) code
+Each native feature is a C file compiled to a `.bin` blob embedded in `apworld/pokemon_nuz/` and referenced by SHA-256 from its `candidate_*.py` (pattern: `historique_c250\integration_c230\build_native.sh` + `build_c230.py`). Find a feature's source with `_extrait\...\01_DOCUMENTATION\INDEX_FICHIERS_C250.tsv` or by searching `historique_c250`. Build on Windows:
+```powershell
+$L="D:\Apps\Beta LeafGreen\env\llvm-19.1.7\bin"
+& "$L\clang.exe" --target=arm-none-eabi -mcpu=arm7tdmi -mthumb -Os -ffreestanding -fno-builtin -fno-stack-protector -c autosave.c -o autosave.o
+& "$L\ld.lld.exe" -T autosave.ld --entry=entry autosave.o -o autosave.elf
+& "$L\llvm-objcopy.exe" -O binary autosave.elf autosave.bin
+```
+Verified: this reproduces the shipped `candidate_autosave_c228.bin` byte-for-byte. When you replace a blob, update the SHA-256 in its `candidate_*.py`.
+
+## Restoring the history again
+`historique_c250` was rebuilt with `tools\restore_c250_windows.py` (phase1 with `py -3.14` for zstd, phase2 with `py -3.10` because 3.14's zlib-ng changes DEFLATE bytes). Every file was SHA-256-checked against the friend's manifests. The only Windows difference: one file that differs only by letter case from another was saved with a `.__casedup1` suffix (see `historique_c250\CASE_COLLISIONS.txt`).
+
+## Ground rules inherited from the friend
+Respect established gameplay decisions (`historique_c250\CONTINUITE\REGLES_CONFIRMEES_*`, `options.py`); keep bugs, known limitations and improvements separate; never activate `NUZ_MANAGED_PILOT`; never treat old `candidate_*`/`integration_*` steps as live; keep C250 (`main` first commit) as the reference.
+
+## Windows status (2026-12-13)
+- Pack verify, install, generation, patching, AP connect: work.
+- **Bug fixed on `fix/windows-openforms`:** the connector could not find BizHawk's main window on Windows (indexer returns nil under .NET Framework) → launcher refused every session. Fixed by enumerating; all 123 regression checks pass.
+- Not yet exercised on Windows: an actual in-game save ("Nuz: save secured"), item receipt, PopTracker autotracking, long sessions.

@@ -4,3 +4,4 @@ __pycache__/
 *.gba
 *.sav
 *.SaveRAM
+!tests/fixtures/*
