@@ -12,7 +12,7 @@ local function slot(s,k)
   if id>13 or seen[id] or sig~=0x08012025 or v%2~=k or (g~=nil and g~=v) then return nil end
   local sum=0;for j=p,p+sizes[id+1]-1,4 do sum=(sum+u32(s,j))%4294967296 end
   if (math.floor(sum/65536)+sum)%65536~=cs then return nil end
-  seen[id]=true;g=v;if id==0 then trainer=s:sub(p,p+13) end
+  seen[id]=true;g=v;if id==0 then trainer=s:sub(p,p+8)..s:sub(p+10,p+13) end -- name+gender+trainer ID; byte 9 is a game warp flag, not identity
  end
  return {gen=g,slot=k,trainer=trainer}
 end
@@ -69,7 +69,7 @@ function M.install(writer)
   if client.getversion()~='2.11.1' or emu.getsystemid()~='GBA' or memory.getmemorydomainsize('SRAM')~=N then return nil end
   if not rom_supported() then return nil end
   local cfg=client.getconfig();if cfg.AutosaveSaveRAM or cfg.AutoLoadLastSaveSlot or cfg.AutoSaveLastSaveSlot then return nil end
-  local f,count=nil,0;for i=0,app.OpenForms.Count-1 do local x=app.OpenForms[i];if x:GetType().FullName=='BizHawk.Client.EmuHawk.MainForm' then f=x;count=count+1 end end
+  local f,count=nil,0;local e=app.OpenForms:GetEnumerator();while e:MoveNext() do local x=e.Current;if x and x:GetType().FullName=='BizHawk.Client.EmuHawk.MainForm' then f=x;count=count+1 end end -- enumerate: indexer returns nil on Windows .NET
   if count~=1 or f.MovieSession.Movie~=nil or f.IsRewinding or f.Emulator:GetType().FullName~='BizHawk.Emulation.Cores.Nintendo.GBA.MGBAHawk' then return nil end
   local p=ext.SaveRamAbsolutePath(cfg.PathEntries,f.Game,nil);local a=ext.AutoSaveRamAbsolutePath(cfg.PathEntries,f.Game,nil)
   if file.Exists(a) then return nil end

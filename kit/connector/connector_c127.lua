@@ -355,9 +355,11 @@ local function nuz_snapshot()
     local cfg = client.getconfig()
     if cfg.AutosaveSaveRAM or cfg.AutoLoadLastSaveSlot or cfg.AutoSaveLastSaveSlot then return nil end
     local form, count = nil, 0
-    for i=0,nuz_app.OpenForms.Count-1 do
-        local f=nuz_app.OpenForms[i]
-        if f:GetType().FullName == 'BizHawk.Client.EmuHawk.MainForm' then form=f;count=count+1 end
+    -- Enumerate: indexed OpenForms access returns nil under .NET Framework (Windows).
+    local forms=nuz_app.OpenForms:GetEnumerator()
+    while forms:MoveNext() do
+        local f=forms.Current
+        if f and f:GetType().FullName == 'BizHawk.Client.EmuHawk.MainForm' then form=f;count=count+1 end
     end
     if count~=1 or form.MovieSession.Movie~=nil or form.IsRewinding then return nil end
     local game,core=form.Game,form.Emulator
