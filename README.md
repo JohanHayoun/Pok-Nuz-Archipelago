@@ -35,8 +35,8 @@ Branch `main` = exact C250. Make each change on a branch.
 cd "D:\Apps\Beta LeafGreen\nuz"
 git checkout -b fix/my-change
 # edit kit/, apworld/, tracker_*/
-py -3 tools\build_pack.py --label C252        # -> dist\Nuz\ and dist\Nuz_Beta1_C252.zip
-py -3 tools\run_tests.py                       # 158 checks
+py -3 tools\build_pack.py --label C253        # -> dist\Nuz\ and dist\Nuz_Beta1_C253.zip
+py -3 tools\run_tests.py                       # 162 checks
 ```
 
 Install the new APWorld in the test AP (the installer refuses to overwrite a different Nuz world, by design):
@@ -77,7 +77,7 @@ Verified: this reproduces the shipped `candidate_autosave_c228.bin` byte-for-byt
 ## Ground rules inherited from the friend
 Respect established gameplay decisions (`historique_c250\CONTINUITE\REGLES_CONFIRMEES_*`, `options.py`); keep bugs, known limitations and improvements separate; never activate `NUZ_MANAGED_PILOT`; never treat old `candidate_*`/`integration_*` steps as live; keep C250 (`main` first commit) as the reference.
 
-## Status (2026-12-14) — `main` = C250 + 8 fixes (C252)
+## Status (2026-12-14) — `main` = C253 (C250 + 8 fixes + Pokémon-only mode)
 1. **Windows start** (`989e395`): the connector could not find BizHawk's main window on Windows (indexed `OpenForms` returns nil under .NET Framework) → launcher refused every session. Now enumerates.
 2. **Silent save stall, all OSes** (`edfe635`): identity check included SaveBlock2 byte 9 (a warp flag the game flips itself) → after one flip, no save was secured for the rest of the session and the launcher refused the next start. Identity is now name + gender + trainer ID.
 
@@ -88,7 +88,9 @@ Generation sweep: `tools\gen_sweep.py` rolls every template option per seed (con
 
 4. **Beta feedback (Chima/Piway), C252**: Safari Ball captures unguarded in Connected without Turn-Over (`1af3672`, new native guard, checked in BizHawk with `tools\native_safari\`); Pokémon receipts silent when sent by another world (`007fac2`); tracker panels emptied during every battle (`5fbc266`); Challenge zone objectives green too early in PopTracker (`172c618`, `tools\gen_zone_challenge_lua.py`). By design: statics not catchable in Connected. Design choice left open: early key items (AP progression balancing). Details in the bug report.
 
-Verified on Windows 11: 158/158 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
+5. **New item setting `nuzlocke_item_randomization: pokemon_uniquement`** (C253): no item is shuffled; badges, HMs and key items stay in their native places. Checks = zone objectives (43 in Connected) + 3 Kanto spots for the Sevii-relocated HM06, HM07 and Sun Stone. Default unchanged (`objets_de_progression_uniquement`, ~72 checks; `complet` ~214). 60-seed sweep OK; patched ROM keeps 1730/1733 native item values (only the 3 spots become checks). Not yet played in game.
+
+Verified on Windows 11: 162/162 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
 Not yet exercised: PopTracker autotracking, long sessions, mid/late game and endgame in real play, real multiworld play.
 Bug report for the friend: `docs\RAPPORT_BUGS_2026-12-13.md`. Evidence: `env\evidence\`, `env\profiles_diag`, `env\profiles_fix9`, `env\diag\*.log`.
 Diagnostic logging build: branch `diag/save-bridge` (set `NUZ_DIAG_LOG=<file>`); never ship it.
