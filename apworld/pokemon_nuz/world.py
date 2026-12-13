@@ -616,6 +616,9 @@ class PokemonNuzWorld(World):
         from .candidate_autosave_c228 import encode
         patch.write_file("nuz_auto_save.bin", encode(self.options.auto_save.value, (loc.address for loc in self.get_locations())))
         patch.procedure = [*patch.procedure, ("apply_nuz_autosave_c228", ["nuz_auto_save.bin"])]
+        # Beta report: Safari captures were unguarded in Connected without Turn-Over.
+        if self.options.game_mode.value == 1 and not self.options.nuzlocke_team_turnover.value:
+            patch.procedure = [*patch.procedure, ("apply_nuz_safari_connected", [])]
         # Write output
         out_file_name = self.multiworld.get_out_file_name_base(self.player)
         patch.write(os.path.join(output_directory, f"{out_file_name}{patch.patch_file_ending}"))
