@@ -19,7 +19,7 @@ def selected(data):
             total=sum(x[0] for x in struct.iter_unpack('<I',data[at:at+SIZES[ident]]))&0xffffffff
             if ((total>>16)+total)&0xffff!=checksum:break
             ids.add(ident);g=v
-            if ident==0:trainer=data[at:at+14]
+            if ident==0:trainer=data[at:at+9]+data[at+10:at+14]  # name+gender+trainer ID; byte 9 is a game warp flag, not identity
         if len(ids)==14:valid.append((g,slot,trainer))
     if len(valid)==1:return valid[0]
     if len(valid)==2:

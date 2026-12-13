@@ -12,7 +12,7 @@ local function slot(s,k)
   if id>13 or seen[id] or sig~=0x08012025 or v%2~=k or (g~=nil and g~=v) then return nil end
   local sum=0;for j=p,p+sizes[id+1]-1,4 do sum=(sum+u32(s,j))%4294967296 end
   if (math.floor(sum/65536)+sum)%65536~=cs then return nil end
-  seen[id]=true;g=v;if id==0 then trainer=s:sub(p,p+13) end
+  seen[id]=true;g=v;if id==0 then trainer=s:sub(p,p+8)..s:sub(p+10,p+13) end -- name+gender+trainer ID; byte 9 is a game warp flag, not identity
  end
  return {gen=g,slot=k,trainer=trainer}
 end

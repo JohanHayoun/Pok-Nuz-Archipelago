@@ -3,7 +3,7 @@
 
   py -3 tools/build_pack.py && py -3 tools/run_tests.py
 
-Expected (C250 reference): install 11 + save/resume 42 + real-ROM Lua 43 + bridge Lua 27 = 123.
+Expected (C250 reference): install 11 + save/resume 42 + real-ROM Lua 43 + bridge Lua 27 = 123 (+11 identity checks added 2026-12-13).
 Needs, relative to the workspace parent (D:\\Apps\\Beta LeafGreen):
   env/BizHawk-2.11.1 (for lua54.dll), env/Archipelago-0.6.8 (classic FRLG apworld for the
   install suite, falls back to C:/ProgramData/Archipelago), and the 4 C241 matrix ROMs in
@@ -40,6 +40,8 @@ def main():
     else: print('SKIP  real ROM Lua: matrix ROMs missing (see README)')
     with tempfile.TemporaryDirectory() as d:
         results.append(run('bridge Lua (test_bridge_c243)', runner + [str(T / 'test_bridge_c243.lua'), str(PACK / 'connector' / 'nuz_flush.lua'), str(T / 'fixtures' / 'gen1.SaveRAM.fixture'), str(T / 'fixtures' / 'primary.SaveRAM'), d], 27, total))
+    results.append(run('save identity byte 9 (py)', [PY, str(T / 'test_save_identity.py'), str(PACK)], 5, lambda s: s.count('"test"')))
+    results.append(run('save identity byte 9 (lua)', runner + [str(T / 'test_save_identity.lua'), str(PACK / 'connector' / 'nuz_flush.lua'), str(T / 'fixtures'), str(T / 'reference' / 'nuz_flush_c250.lua')], 6, total))
     print(f"\nTOTAL {sum(n for _, n in results)} checks; {'ALL PASS' if all(ok for ok, _ in results) else 'FAILURES'}")
     sys.exit(0 if all(ok for ok, _ in results) else 1)
 
