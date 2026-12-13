@@ -77,11 +77,16 @@ Verified: this reproduces the shipped `candidate_autosave_c228.bin` byte-for-byt
 ## Ground rules inherited from the friend
 Respect established gameplay decisions (`historique_c250\CONTINUITE\REGLES_CONFIRMEES_*`, `options.py`); keep bugs, known limitations and improvements separate; never activate `NUZ_MANAGED_PILOT`; never treat old `candidate_*`/`integration_*` steps as live; keep C250 (`main` first commit) as the reference.
 
-## Status (2026-12-13) — `main` = C250 + 2 fixes
+## Status (2026-12-13) — `main` = C250 + 4 fixes
 1. **Windows start** (`989e395`): the connector could not find BizHawk's main window on Windows (indexed `OpenForms` returns nil under .NET Framework) → launcher refused every session. Now enumerates.
 2. **Silent save stall, all OSes** (`edfe635`): identity check included SaveBlock2 byte 9 (a warp flag the game flips itself) → after one flip, no save was secured for the rest of the session and the launcher refused the next start. Identity is now name + gender + trainer ID.
 
-Verified on Windows 11: 134/134 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
-Not yet exercised: PopTracker autotracking, long sessions, multiworld with another game, endgame.
+3. **Random generation failures, 4% of seeds** (`4557ab3`): `accessibility: minimal` could leave a Nuzlocke zone unreachable (audit refused the seed) → Nuz forces `full`. A legendary starter broke `trainers: …except_legendaries` (the rival uses the starters) → starters now respect the trainer species filter.
+
+Generation sweep: `tools\gen_sweep.py` rolls every template option per seed (concrete YAML kept per seed). 401/401 solo seeds OK; multiworld OK with ChecksFinder, Hollow Knight, Stardew Valley + The Witness, and two Nuz players.
+`skip_intro: true` is refused by design except in Connected mode without Turn-Over (clear error message).
+
+Verified on Windows 11: 150/150 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
+Not yet exercised: PopTracker autotracking, long sessions, mid/late game and endgame in real play, real multiworld play.
 Bug report for the friend: `docs\RAPPORT_BUGS_2026-12-13.md`. Evidence: `env\evidence\`, `env\profiles_diag`, `env\profiles_fix9`, `env\diag\*.log`.
 Diagnostic logging build: branch `diag/save-bridge` (set `NUZ_DIAG_LOG=<file>`); never ship it.

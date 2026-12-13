@@ -46,9 +46,18 @@ Une seule bascule suffit. La sauvegarde adjacente est refusée, la suivante a un
 
 **Non modifié volontairement.** `apworld/pokemon_nuz/candidate_bizhawk_save.py` (ligne 30, `ca[0][:0xe]`) contient la même comparaison, mais ne sert que le chemin expérimental `NUZ_MANAGED_PILOT`, qui doit rester désactivé. À corriger le jour où ce chemin serait activé.
 
+## Correctif 3 — échecs aléatoires de génération (4 % des seeds)
+
+Un balayage de 400 seeds, une valeur tirée au hasard pour chaque option du modèle joueur (`tools/gen_sweep.py`), a donné 16 échecs :
+
+- **11 avec `accessibility: minimal`** : Archipelago peut alors laisser des emplacements inaccessibles, et l'audit C70 refuse la seed (toutes les zones Nuzlocke doivent rester atteignables). Nuz force désormais `full` dans `apply_nuzlocke_options`, avec un avertissement, comme ses autres options forcées.
+- **5 avec un filtre d'espèces sur les dresseurs** (ex. `completely_random_except_legendaries`) : un starter aléatoire pouvait être légendaire, le rival utilise toujours les starters, et le filtre C71 refusait l'équipe du rival. Les starters sont maintenant tirés parmi les espèces dont toute la lignée passe le filtre des dresseurs (seulement quand ce filtre est actif).
+
+Les seeds sans ces réglages sont identiques (167/167 spoilers inchangés). Après correctif : 401/401 seeds OK. Multiworld généré sans erreur avec ChecksFinder, Hollow Knight, Stardew Valley + The Witness, et deux joueurs Nuz. `skip_intro: true` reste refusé par conception sauf en Connecté sans Turn-Over.
+
 ## Validation
 
-**Bancs automatiques (Windows) : 134/134.**
+**Bancs automatiques (Windows) : 150/150.**
 
 | Banc | Résultat |
 |---|---|
@@ -58,6 +67,7 @@ Une seule bascule suffit. La sauvegarde adjacente est refusée, la suivante a un
 | Pont simulé (`test_bridge_c243.lua`) — le mock offre désormais aussi `GetEnumerator`, comme la vraie `FormCollection` | 27/27 |
 | **Nouveau** : identité octet 9, Python | 5/5 |
 | **Nouveau** : identité octet 9, Lua | 6/6 |
+| **Nouveau** : régression génération, 16 jeux d'options (0/16 sur C250) | 16/16 |
 
 Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils vérifient que les bascules 00→02 et 02→00 sont acceptées, qu'un nom ou un ID dresseur modifié et une génération sautée restent refusés, et que la version C250 de référence reproduit bien le refus.
 
