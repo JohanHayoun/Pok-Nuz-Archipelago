@@ -55,9 +55,32 @@ Un balayage de 400 seeds, une valeur tirée au hasard pour chaque option du mod�
 
 Les seeds sans ces réglages sont identiques (167/167 spoilers inchangés). Après correctif : 401/401 seeds OK. Multiworld généré sans erreur avec ChecksFinder, Hollow Knight, Stardew Valley + The Witness, et deux joueurs Nuz. `skip_intro: true` reste refusé par conception sauf en Connecté sans Turn-Over.
 
+## Retours bêta Chima / Piway (seed C250 AP_00102058207186207126) — C252
+
+Seed et YAML fournis par les joueurs analysés (Chima : Connecté, Challenge, Turn-Over ; Piway : Connecté, Challenge, sans Turn-Over).
+
+### Défauts corrigés
+
+| Retour | Cause | Correctif |
+|---|---|---|
+| Piway : captures illimitées au Parc Safari | En Connecté **sans** Turn-Over, l'action « Ball » du Safari restait celle du jeu : la garde Safari n'existe que dans le patch embarqué Turn-Over. | Nouvelle étape `apply_nuz_safari_connected` (`native/safari_connected/guard.s`, 0x08f3f000) : lancer refusé avec la séquence de refus déjà vérifiée du profil Turn-Over (aucune Safari Ball consommée, le tour passe), sauf Pokémon chromatique si la Shiny Clause est active (`nz_capture_allowed` certifié). |
+| Piway : pas toujours de notification de réception d'un Pokémon | Le client applique la règle AP d'origine : notification seulement pour un objet de progression ou venant de son propre monde. Les récompenses Pokémon sont « useful » et, avec `non_local_items` par défaut, viennent toujours d'un autre monde. | Règle commune `receipt_display` : les récompenses Pokémon sont toujours annoncées (client, publication Turn-Over, pilote). |
+| Chima : module « Équipe par ancienneté » vide ; Les deux : « Objectifs de zone » vidés pendant les combats | Le jeu ne publie l'équipe et l'objectif qu'en exploration ; les deux panneaux s'effaçaient 5 s après le dernier paquet, donc à chaque combat ou menu. | Les panneaux gardent la dernière vue valide tant que la même session AP reste connectée (EN et FR). Un nouveau paquet, une sortie de zone, une déconnexion ou un changement de seed remplacent ou effacent toujours. |
+| Les deux : objectifs de zone en vert sans moyen de les réussir | En mode Challenge, le tracker demandait seulement d'atteindre une partie de la zone. Le générateur (catalogue C68) exige tous les dresseurs de la zone, ou une méthode de rencontre utilisable (sol, Surf, une canne). | `tools/gen_zone_challenge_lua.py` génère les mêmes règles pour 76 zones (28 sauvages, 42 dresseurs, 6 arènes) ; appliquées seulement en Challenge. Exploration et Safari inchangés. |
+
+Vérification Safari dans BizHawk (ROM de seed réelle, sauvegarde jetable placée à l'entrée du Safari, `tools/native_safari/`) : ROM gardée → 4 lancers refusés, 30/30 Safari Balls, menu de combat de retour, sur les deux entrées (Shiny Clause et refus seul) ; ROM témoin non gardée → balle lancée (30 → 29). **Non vérifié en jeu :** capture d'un chromatique au Safari, et le cas exact du module Turn-Over FR de Chima. Les tables FR et EN du module sont complètes et identiques hors libellés ; la seule cause trouvée est l'effacement après 5 s, qui touche les deux langues. À revérifier en partie Turn-Over.
+
+### Par conception (pas modifié)
+
+- **Pokémon statiques non capturables (Ronflex…)** : en Connecté, les Pokémon viennent des récompenses de zone ; les captures sauvages sont refusées sauf chromatique. Les joueurs préfèrent ce comportement, il est conservé.
+
+### Amélioration possible (décision de conception)
+
+- **Objets « avancés » très tôt** : dans leur spoiler, Badge Âme en sphère 1 (objectif Route 22), CS Surf en sphère 3, Cascade et Badge Marais en sphère 4. C'est le placement Archipelago : les objectifs de zone sont de nombreux emplacements accessibles tôt, et `progression_balancing: normal` avance les objets clés. Pistes : baisser `progression_balancing` dans les YAML, ou limiter les objets de progression sur les premiers objectifs de zone (changement de règle, à décider).
+
 ## Validation
 
-**Bancs automatiques (Windows) : 150/150.**
+**Bancs automatiques (Windows) : 158/158.**
 
 | Banc | Résultat |
 |---|---|
@@ -68,6 +91,8 @@ Les seeds sans ces réglages sont identiques (167/167 spoilers inchangés). Apr�
 | **Nouveau** : identité octet 9, Python | 5/5 |
 | **Nouveau** : identité octet 9, Lua | 6/6 |
 | **Nouveau** : régression génération, 16 jeux d'options (0/16 sur C250) | 16/16 |
+| **Nouveau C252** : garde Safari (binaire = source, deux entrées, refus double patch et ROM Turn-Over), règle de notification | 6/6 |
+| **Nouveau C252** : règle d'accès des objectifs de zone Challenge, trackers EN et FR | 2/2 |
 
 Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils vérifient que les bascules 00→02 et 02→00 sont acceptées, qu'un nom ou un ID dresseur modifié et une génération sautée restent refusés, et que la version C250 de référence reproduit bien le refus.
 
