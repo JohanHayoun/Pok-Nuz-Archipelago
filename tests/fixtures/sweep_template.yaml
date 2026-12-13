@@ -1,0 +1,251 @@
+name: NuzSolo
+description: Default Pokemon Nuz' Template
+game: Pokemon Nuz'
+requires:
+  version: 0.6.8
+  game:
+    Pokemon Nuz': 1.1.5
+Pokemon Nuz':
+  game_mode:
+    nuzlocke: 0
+    nuzlocke_connected: 50
+  nuzlocke_check_mode:
+    enter_zone: 0
+    zone_challenge: 50
+  pokemon_reward_balancing:
+    'false': 50
+    'true': 0
+  nuzlocke_team_turnover:
+    'false': 50
+    'true': 0
+  nuzlocke_allow_duplicates:
+    'false': 0
+    'true': 50
+  nuzlocke_shiny_clause:
+    'false': 0
+    'true': 50
+  nuzlocke_level_cap:
+    'false': 0
+    'true': 50
+  nuzlocke_no_battle_items:
+    'false': 0
+    'true': 50
+  nuzlocke_set_mode:
+    'false': 0
+    'true': 50
+  death_link:
+    'false': 50
+    'true': 0
+  modify_trainer_levels:
+    100: 50
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-0-200: 0
+  min_catch_rate:
+    3: 50
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-3-255: 0
+  starting_money:
+    3000: 50
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-0-999999: 0
+  nuzlocke_item_randomization:
+    objets_de_progression_uniquement: 0
+    complet: 50
+  item_blacklist: []
+  starters:
+    vanilla: 50
+    match_base_stats: 0
+    match_type: 0
+    match_base_stats_and_type: 0
+    completely_random: 0
+    completely_random_except_legendaries: 0
+  wild_pokemon:
+    vanilla: 0
+    match_base_stats: 50
+    match_type: 0
+    match_base_stats_and_type: 0
+    completely_random: 0
+    completely_random_except_legendaries: 0
+  wild_pokemon_groups:
+    none: 50
+    dungeons: 0
+    species: 0
+  trainers:
+    vanilla: 50
+    match_base_stats: 0
+    match_type: 0
+    match_base_stats_and_type: 0
+    completely_random: 0
+    completely_random_except_legendaries: 0
+  misc_pokemon:
+    vanilla: 50
+    match_base_stats: 0
+    match_type: 0
+    match_base_stats_and_type: 0
+    completely_random: 0
+    completely_random_except_legendaries: 0
+  legendary_pokemon:
+    vanilla: 50
+    legendaries: 0
+    match_base_stats: 0
+    match_type: 0
+    match_base_stats_and_type: 0
+    completely_random: 0
+  starter_whitelist: []
+  wild_pokemon_whitelist: []
+  trainer_whitelist: []
+  misc_pokemon_whitelist: []
+  legendary_pokemon_whitelist: []
+  starter_blacklist: []
+  wild_pokemon_blacklist: []
+  trainer_blacklist: []
+  misc_pokemon_blacklist: []
+  legendary_pokemon_blacklist: []
+  types:
+    vanilla: 50
+    shuffle: 0
+    completely_random: 0
+    follow_evolutions: 0
+  abilities:
+    vanilla: 50
+    completely_random: 0
+    follow_evolutions: 0
+  ability_blacklist: []
+  base_stats:
+    vanilla: 50
+    shuffle: 0
+    keep_bst: 0
+    completely_random: 0
+  moves:
+    vanilla: 50
+    randomized: 0
+    start_with_four_moves: 0
+  move_match_type_bias:
+    0: 50
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-0-100: 0
+  move_normal_type_bias:
+    0: 50
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-0-100: 0
+  move_blacklist: []
+  physical_special_split:
+    'false': 50
+    'true': 0
+  move_types:
+    vanilla: 50
+    shuffle: 0
+    completely_random: 0
+  damage_categories:
+    vanilla: 50
+    shuffle: 0
+    completely_random: 0
+  tm_tutor_moves:
+    'false': 50
+    'true': 0
+  tm_tutor_moves_blacklist: []
+  tm_tutor_compatibility:
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range--1-100: 0
+    vanilla: 50
+    none: 0
+    full: 0
+  auto_save:
+    disabled: 0
+    timed: 0
+    on_check: 50
+    both: 0
+  game_text_speed:
+    slow: 0
+    mid: 0
+    fast: 0
+    instant: 50
+  game_turbo_button:
+    'off': 50
+    a: 0
+    b: 0
+    a_b: 0
+  game_auto_run:
+    'false': 50
+    'true': 0
+  game_button_mode:
+    help: 50
+    l_r: 0
+    l_equals_a: 0
+  game_frame:
+    1: 50
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-1-10: 0
+  game_battle_scene:
+    'false': 0
+    'true': 50
+  game_show_effectiveness:
+    'false': 0
+    'true': 50
+  game_experience_multiplier:
+    10: 50
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-0-100: 0
+  game_experience_distribution:
+    gen_iii: 50
+    gen_vi: 0
+    gen_viii: 0
+  game_sound:
+    mono: 50
+    stereo: 0
+  game_low_hp_beep:
+    'false': 0
+    'true': 50
+  game_bike_music:
+    'false': 0
+    'true': 50
+  game_surf_music:
+    'false': 0
+    'true': 50
+  game_skip_nicknames:
+    'false': 50
+    'true': 0
+  skip_intro:
+    'false': 50
+    'true': 0
+  reusable_tm_tutors:
+    'false': 50
+    'true': 0
+  total_darkness:
+    'false': 50
+    'true': 0
+  progression_balancing:
+    random: 0
+    random-low: 0
+    random-high: 0
+    random-range-0-99: 0
+    disabled: 0
+    normal: 50
+    extreme: 0
+  accessibility:
+    full: 50
+    minimal: 0
+  local_items: []
+  non_local_items: []
+  start_inventory: {}
+  start_hints: []
+  start_location_hints: []
+  exclude_locations: []
+  priority_locations: []
+  plando_items: []
