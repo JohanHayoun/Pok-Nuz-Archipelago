@@ -19,12 +19,14 @@ def normalize(world):
 
 def lock_native(world):
     candidates=[l for l in world.get_locations() if l.item is None and l.category != LocationCategory.NUZLOCKE_ZONE and l.location_id in data.locations]
-    all_items=bool(world.options.nuzlocke_item_randomization.value)
+    mode=world.options.nuzlocke_item_randomization.value
+    all_items=mode==1
+    pokemon_only=mode==2  # every native item stays in place; only the Kanto relocations below are shuffled
     excluded=expand(world.options.item_blacklist.value) if all_items else frozenset()
     preserve=[]; pool=[]
     for l in candidates:
         item=world.create_item_by_id(l.default_item_id)
-        if eligible(item.name,all_items) and item.name not in excluded: pool.append(l)
+        if not pokemon_only and eligible(item.name,all_items) and item.name not in excluded: pool.append(l)
         else: preserve.append(l)
     # C90 already relocates 2 HMs (+ Sun Stone) into the Kanto-only pool.
     replacements=['HM06 Rock Smash','HM07 Waterfall'] if world.options.kanto_only else []
@@ -45,5 +47,5 @@ def lock_native(world):
         world.itempool.remove(item)
         world.nuz_native_locked[l.name]=l.default_item_id
         item.code=None;l.address=None;l.show_in_spoiler=False;l.progress_type=LocationProgressType.DEFAULT;l.place_locked_item(item)
-    logging.info('NUZ_C95_POLICY %s',json.dumps({'player':world.player,'mode':int(all_items),'excluded':sorted(excluded),'relocations':replacements,'reserved_excluded':[l.name for l in reserve if world.create_item_by_id(l.default_item_id).name in excluded],'locked':{l.name:world.create_item_by_id(l.default_item_id).name for l in preserve},'pool':{l.name:world.create_item_by_id(l.default_item_id).name for l in pool},'replacement_slots':len(replacements),'reserved':[l.name for l in reserve]},sort_keys=True))
+    logging.info('NUZ_C95_POLICY %s',json.dumps({'player':world.player,'mode':mode,'excluded':sorted(excluded),'relocations':replacements,'reserved_excluded':[l.name for l in reserve if world.create_item_by_id(l.default_item_id).name in excluded],'locked':{l.name:world.create_item_by_id(l.default_item_id).name for l in preserve},'pool':{l.name:world.create_item_by_id(l.default_item_id).name for l in pool},'replacement_slots':len(replacements),'reserved':[l.name for l in reserve]},sort_keys=True))
     return replacements

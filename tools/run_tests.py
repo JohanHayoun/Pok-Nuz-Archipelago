@@ -45,6 +45,7 @@ def main():
     results.append(run('C252 feedback fixes (py)', [PY, str(T / 'test_feedback_c252.py'), str(ROOT / 'apworld' / 'pokemon_nuz'), str(ROMS[0]), str(ROMS[1])], 6, lambda s: s.count('"ok": true')))
     results.append(run('C252 zone objectives (lua)', runner + [str(T / 'test_zone_challenge.lua'), str(ROOT / 'tracker_en')] , 1, lambda s: s.count('PASS zone access')))
     results.append(run('C252 zone objectives FR (lua)', runner + [str(T / 'test_zone_challenge.lua'), str(ROOT / 'tracker_fr')] , 1, lambda s: s.count('PASS zone access')))
+    results.append(run('Pokemon-only item mode (4 seeds)', [PY, str(T / 'test_pokemon_only.py'), str(PACK), str(AP)], 4, lambda s: s.count('PASS pokemon_only')))
     results.append(run('generation regression (16 seeds)', [PY, str(T / 'test_generation.py'), str(PACK), str(AP)], 16, lambda s: s.count('PASS generation')))
     print(f"\nTOTAL {sum(n for _, n in results)} checks; {'ALL PASS' if all(ok for ok, _ in results) else 'FAILURES'}")
     sys.exit(0 if all(ok for ok, _ in results) else 1)

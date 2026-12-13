@@ -187,6 +187,12 @@ class NuzlockeItemRandomization(Choice):
     Complet ajoute notamment les CT, Balls,
     consommables, objets tenus et d’évolution, fossiles,
     objets divers, Cherch’Objet et Multi Exp.
+    Pokémon Uniquement = aucun objet mélangé :
+    badges, CS et objets clés restent à leur
+    place d’origine. Les seuls checks sont les
+    validations de zone, plus trois emplacements
+    de Kanto qui reçoivent la CS06, la CS07 et la
+    Pierre Soleil (absentes de Kanto à l’origine).
     Les boutiques fonctionnent comme dans le jeu
     d’origine. Les validations de zone sont
     indépendantes de ce choix.
@@ -194,9 +200,11 @@ class NuzlockeItemRandomization(Choice):
     display_name = 'Randomisation des objets'
     option_objets_de_progression_uniquement = 0
     option_complet = 1
+    option_pokemon_uniquement = 2
     alias_tout = 1
     alias_progression = 0
     alias_all = 1
+    alias_pokemon_only = 2
     default = 0
 
 
