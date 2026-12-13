@@ -21,6 +21,15 @@ def apply_nuzlocke_options(world):
             option.value = set(value) if isinstance(value, frozenset) else value
             changes.append((key, old, option.value))
             logging.warning("Nuzlocke joueur %s : %s ajusté de %s à %s", world.player, key, old, option.value)
+    # Every selected zone must stay reachable (see the forward audit in candidate_zone_access_c68):
+    # "minimal" lets Archipelago leave locations unreachable, which made ~5% of such seeds fail.
+    accessibility = options.accessibility
+    if accessibility.value != accessibility.option_full:
+        old = accessibility.value
+        accessibility.value = accessibility.option_full
+        changes.append(("accessibility", old, accessibility.value))
+        logging.warning("Nuzlocke joueur %s : accessibility ajusté de %s à %s (toutes les zones doivent rester accessibles)",
+                        world.player, old, accessibility.value)
     return changes
 
 def validate_alpha_options(world):

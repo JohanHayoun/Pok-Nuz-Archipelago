@@ -752,6 +752,18 @@ def randomize_wild_encounters(world: "PokemonNuzWorld") -> None:
     verify_wild(world)
 
 
+def _evolution_line(world: "PokemonNuzWorld", species: SpeciesData) -> Set[int]:
+    """Species ids of this species and every evolution it can reach."""
+    line, todo = set(), [species]
+    while todo:
+        current = todo.pop()
+        if current.species_id in line:
+            continue
+        line.add(current.species_id)
+        todo.extend(world.modified_species[evolution.species_id] for evolution in current.evolutions)
+    return line
+
+
 def randomize_starters(world: "PokemonNuzWorld") -> None:
     if world.options.starters == RandomizeStarters.option_vanilla:
         return
@@ -795,6 +807,16 @@ def randomize_starters(world: "PokemonNuzWorld") -> None:
             species for species in world.modified_species.values() if
             species.species_id not in merged_blacklist
         ]
+
+        # The rival's party always holds the starters (and their evolutions) as locked slots.
+        # When trainer parties are species-filtered, only starters whose whole line passes
+        # that filter can be used; otherwise generation would refuse the rival later.
+        if world.nz_strict.get('trainers'):
+            candidates = [species for species in candidates
+                          if not _evolution_line(world, species) & world.blacklisted_trainer_pokemon]
+            if not candidates:
+                raise ValueError('Nuz C71 starters: no starter compatible with the trainer party filters '
+                                 '(the rival uses the starters); widen one of the two pools')
 
         if should_match_bst:
             candidates = _filter_species_by_nearby_bst(candidates, sum(original_starter.base_stats))
