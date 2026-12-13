@@ -755,4 +755,7 @@ end
 clear()
 Archipelago:AddClearHandler('nz zone clear',reset)
 Archipelago:AddBouncedHandler('nz zone snapshot',bounce)
-ScriptHost:AddOnFrameHandler('nz zone expiry',function()if last then local t=now();if not current() or not t or t<last or t-last>=5 then clear()end end end)
+-- Keep the last valid objective while the same game stays connected: the game publishes only on the
+-- overworld, so a 5 s expiry emptied the panel during every battle. A new snapshot (or an explicit
+-- empty one when leaving a zone) still replaces it; disconnect or seed change still clears.
+ScriptHost:AddOnFrameHandler('nz zone expiry',function()if last and not current() then clear() end end)
