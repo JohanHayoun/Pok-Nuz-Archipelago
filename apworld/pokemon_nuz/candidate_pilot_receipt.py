@@ -10,6 +10,7 @@ from .candidate_receipt_owner import claim, OwnerUnavailable
 from .candidate_strict_transport import strict_request
 from .turnover_save_profile import layout_signature,valid_pointer_triplet,ALPHA11,ZONE61
 from .candidate_waiting_witness import occupied
+from .nuzlocke_ids import receipt_display
 from .candidate_waiting import QueueError
 
 async def pokemon_capacity(p,bh,gs,g1,code):
@@ -105,7 +106,7 @@ async def handle(client,ctx,bh,p,guards):
                 if idx>=65535:return 'overflow'
                 code,flags,player=s[9][idx]
                 if any(type(x) is not int for x in (code,flags,player)) or not 0<=code<=65535 or flags<0 or player<=0:return 'invalid'
-                r=UncertainPublication(s[4:8],s[9][:idx+1],idx,struct.pack('<HHBB',code,idx+1,1,int(bool(flags&1) or player==s[5])))
+                r=UncertainPublication(s[4:8],s[9][:idx+1],idx,struct.pack('<HHBB',code,idx+1,1,receipt_display(code,flags,player,s[5])))
                 if not stable():return 'changed'
                 j=gate.journal_for(client,root,create=True);token=j.reserve(r)
                 if token is None:return 'quarantined'

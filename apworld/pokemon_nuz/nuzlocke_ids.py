@@ -14,3 +14,10 @@ def is_delivery_item(item, game):
     return (item.game == game and isinstance(item.code, int)
             and ITEM_START <= item.code < ITEM_STOP
             and item.name.startswith("Pokémon: "))
+
+
+def receipt_display(code, flags, player, slot):
+    """In-game receipt notice flag. Vanilla AP rule (progression or own item), plus every
+    Nuzlocke Pokemon reward: they are useful-class and usually come from another world,
+    so the vanilla rule hid most of them (beta report)."""
+    return int(bool(flags & 1) or player == slot or ITEM_START <= code < ITEM_STOP)
