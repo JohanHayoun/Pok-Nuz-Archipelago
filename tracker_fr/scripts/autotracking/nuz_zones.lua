@@ -165,6 +165,18 @@ function nz_zone_access(id)
     for _, parent in ipairs(NZ_ZONE_PARENTS[id] or {}) do
         best = or_access(best, region_access(parent))
     end
+    -- Challenge mode: same rule as the generator (C68 catalogue). Reaching the zone is
+    -- not enough; every trainer, or one usable encounter method, must be reachable.
+    local rule = nz_challenge_mode and NZ_ZONE_CHALLENGE and NZ_ZONE_CHALLENGE[id]
+    if rule and rule.all then
+        local need = AccessibilityLevel.Cleared
+        for _, name in ipairs(rule.all) do need = and_access(need, location_access(name)) end
+        best = and_access(best, need)
+    elseif rule and rule.any then
+        local one = AccessibilityLevel.None
+        for _, name in ipairs(rule.any) do one = or_access(one, location_access(name)) end
+        best = and_access(best, one)
+    end
     return best
 end
 
@@ -177,12 +189,14 @@ local function set(id, visible, checked)
 end
 function nz_zone_reset()
     active = {}
+    nz_challenge_mode = false
     for id, _ in pairs(NZ_ZONE_MAPPING) do set(id, false, false) end
 end
 function nz_zone_sync(slot_data, checked, missing)
     nz_zone_reset()
     local records = slot_data and slot_data.nuzlocke_zones
     if type(records) ~= 'table' then return end
+    nz_challenge_mode = slot_data.nuzlocke_zone_dynamic_mode == 'challenge'
     local done, pending = {}, {}
     for _, id in pairs(checked or {}) do done[id] = true end
     for _, id in pairs(missing or {}) do pending[id] = true end
