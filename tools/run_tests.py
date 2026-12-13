@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Run the friend's four C250 regression suites against a built pack (Windows).
+
+  py -3 tools/build_pack.py && py -3 tools/run_tests.py
+
+Expected (C250 reference): install 11 + save/resume 42 + real-ROM Lua 43 + bridge Lua 27 = 123.
+Needs, relative to the workspace parent (D:\\Apps\\Beta LeafGreen):
+  env/BizHawk-2.11.1 (for lua54.dll), env/Archipelago-0.6.8 (classic FRLG apworld for the
+  install suite, falls back to C:/ProgramData/Archipelago), and the 4 C241 matrix ROMs in
+  env/Archipelago-0.6.8/output/c241_matrix (see README: "Regenerate test ROMs").
+The real-ROM suite compares the new nuz_flush.lua with the C242 one kept in tests/reference/.
+"""
+import json, re, subprocess, sys, tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]; BASE = ROOT.parent; T = ROOT / 'tests'; PACK = ROOT / 'dist' / 'Nuz'
+BIZ = BASE / 'env' / 'BizHawk-2.11.1'; AP = BASE / 'env' / 'Archipelago-0.6.8'
+ROMS = [AP / 'output' / 'c241_matrix' / f'AP_26033157985314145957_{n}.gba' for n in ('P1_Challenge', 'P2_ExploreTurn', 'P3_StdManual', 'P4_StdTimed')]
+CLASSIC = next((p for p in (AP / 'custom_worlds' / 'pokemon_frlg.apworld', Path('C:/ProgramData/Archipelago/custom_worlds/pokemon_frlg.apworld')) if p.is_file()), None)
+PY = sys.executable
+
+def run(name, cmd, expected, count):
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    n = count(r.stdout)
+    ok = r.returncode == 0 and n == expected
+    print(f"{'PASS' if ok else 'FAIL'}  {name}: {n}/{expected} (exit {r.returncode})")
+    if not ok: print((r.stdout + r.stderr)[-3000:])
+    return ok, n
+
+def main():
+    if not (PACK / 'nuz.py').is_file(): sys.exit('Build first: py -3 tools/build_pack.py')
+    results = []
+    if CLASSIC: results.append(run('install (test_distribution)', [PY, str(T / 'test_distribution.py'), str(PACK), str(CLASSIC)], 11, lambda s: s.count('"test"')))
+    else: print('SKIP  install: classic pokemon_frlg.apworld not found')
+    results.append(run('save/resume (test_c241)', [PY, str(T / 'test_c241.py'), str(PACK), str(T / 'fixtures')], 42, lambda s: s.count('"test"')))
+    runner = [PY, str(ROOT / 'tools' / 'run_lua_win.py'), str(BIZ)]
+    total = lambda s: int(m.group(1)) if (m := re.search(r'TOTAL (\d+)', s)) else 0
+    if all(p.is_file() for p in ROMS):
+        results.append(run('real ROM Lua (test_real_rom)', runner + [str(T / 'test_real_rom.lua'), str(PACK / 'connector' / 'nuz_flush.lua'), str(T / 'reference' / 'nuz_flush_c242.lua')] + [str(p) for p in ROMS], 43, total))
+    else: print('SKIP  real ROM Lua: matrix ROMs missing (see README)')
+    with tempfile.TemporaryDirectory() as d:
+        results.append(run('bridge Lua (test_bridge_c243)', runner + [str(T / 'test_bridge_c243.lua'), str(PACK / 'connector' / 'nuz_flush.lua'), str(T / 'fixtures' / 'gen1.SaveRAM.fixture'), str(T / 'fixtures' / 'primary.SaveRAM'), d], 27, total))
+    print(f"\nTOTAL {sum(n for _, n in results)} checks; {'ALL PASS' if all(ok for ok, _ in results) else 'FAILURES'}")
+    sys.exit(0 if all(ok for ok, _ in results) else 1)
+
+if __name__ == '__main__': main()
