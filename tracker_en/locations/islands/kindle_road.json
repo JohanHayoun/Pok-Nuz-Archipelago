@@ -1,0 +1,490 @@
+[
+  {
+    "name": "Kindle Road",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Land Encounters",
+            "name": "Land Encounters"
+          },
+          {
+            "ref": "Islands/Kindle Road/Surf Encounters",
+            "name": "Surf Encounters"
+          },
+          {
+            "ref": "Islands/Kindle Road/Old Rod Encounters",
+            "name": "Old Rod Encounters"
+          },
+          {
+            "ref": "Islands/Kindle Road/Good Rod Encounters",
+            "name": "Good Rod Encounters"
+          },
+          {
+            "ref": "Islands/Kindle Road/Super Rod Encounters",
+            "name": "Super Rod Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "kindle_road_center_top",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "kindle_road_center_bottom",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "kindle_road_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Plateau Item",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Plateau Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_south",
+            "x": 296,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Isolated Beach Item",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Isolated Beach Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_south",
+            "x": 280,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Item Behind Smashable Rock",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Item Behind Smashable Rock",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_bottom",
+            "x": 248,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Abigail",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Swimmer Abigail Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Swimmer Abigail Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_south",
+            "x": 280,
+            "y": 488
+          }
+        ]
+      },
+      {
+        "name": "Black Belt Hugh",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Black Belt Hugh Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Kindle Road/Black Belt Hugh Rematch Reward (6 Badges-Gyms)",
+            "name": "Rematch Reward (6 Badges-Gyms)"
+          },
+          {
+            "ref": "Islands/Kindle Road/Black Belt Hugh Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Black Belt Hugh Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_top",
+            "x": 184,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Black Belt Shea",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Black Belt Shea Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Kindle Road/Black Belt Shea Rematch Reward (6 Badges-Gyms)",
+            "name": "Rematch Reward (6 Badges-Gyms)"
+          },
+          {
+            "ref": "Islands/Kindle Road/Black Belt Shea Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Black Belt Hugh Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_top",
+            "x": 264,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Camper Bryce",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Camper Bryce Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Camper Bryce Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_bottom",
+            "x": 184,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Crush Girl Sharon",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Crush Girl Sharon Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Kindle Road/Crush Girl Sharon Rematch Reward (6 Badges-Gyms)",
+            "name": "Rematch Reward (6 Badges-Gyms)"
+          },
+          {
+            "ref": "Islands/Kindle Road/Crush Girl Sharon Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Crush Girl Sharon Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_top",
+            "x": 152,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Crush Girl Tanya",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Crush Girl Tanya Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Kindle Road/Crush Girl Tanya Rematch Reward (6 Badges-Gyms)",
+            "name": "Rematch Reward (6 Badges-Gyms)"
+          },
+          {
+            "ref": "Islands/Kindle Road/Crush Girl Tanya Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Crush Girl Tanya Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_south",
+            "x": 296,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Crush Kin Mik & Kia",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Crush Kin Mik & Kia Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Kindle Road/Crush Kin Mik & Kia Rematch Reward (6 Badges-Gyms)",
+            "name": "Rematch Reward (6 Badges-Gyms)"
+          },
+          {
+            "ref": "Islands/Kindle Road/Crush Kin Mik & Kia Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Crush Kin Mik & Kia Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_bottom",
+            "x": 144,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Claire",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Picnicker Claire Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Picnicker Claire Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_south",
+            "x": 152,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Garrett",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Swimmer Garrett Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Swimmer Garrett Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_bottom",
+            "x": 312,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Tommy",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Fisherman Tommy Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Fisherman Tommy Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_north",
+            "x": 248,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Maria",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Swimmer Maria Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Swimmer Maria Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_top",
+            "x": 184,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Finn",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Swimmer Finn Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Kindle Road/Swimmer Finn Rematch Reward (6 Badges-Gyms)",
+            "name": "Rematch Reward (6 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32785"
+            ],
+            "access_rules": [
+              "^$location_access|Kindle Road - Swimmer Finn Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_top",
+            "x": 120,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Mt. Ember Entrance",
+        "sections": [
+          {
+            "ref": "Islands/Kindle Road/Mt. Ember Entrance",
+            "name": "Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_north",
+            "x": 192,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Ember Spa Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Kindle Road/Ember Spa Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "kindle_road_center_top",
+            "shape": "diamond",
+            "x": 248,
+            "y": 456
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "name": "Route 21",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Routes/Route 21/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Routes/Route 21/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 21/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 21/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_21_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "East Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/East Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_north",
+            "x": 280,
+            "y": 680
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Ronald",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Fisherman Ronald Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Fisherman Ronald Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_north",
+            "x": 120,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Wade",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Fisherman Wade Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 21/Fisherman Wade Rematch Reward (6 Badges-Gyms)",
+            "name": "Récompense de revanche (6 badges ou Arènes) (Rematch Reward (6 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Fisherman Ronald Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_north",
+            "x": 264,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Sis and Bro Lil & Ian",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Sis and Bro Lil & Ian Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 21/Sis and Bro Lil & Ian Rematch Reward (6 Badges-Gyms)",
+            "name": "Récompense de revanche (6 badges ou Arènes) (Rematch Reward (6 Badges-Gyms))"
+          },
+          {
+            "ref": "Routes/Route 21/Sis and Bro Lil & Ian Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Sis and Bro Lil & Ian Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_north",
+            "x": 240,
+            "y": 568
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Spencer",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Swimmer Spencer Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Swimmer Spencer Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_north",
+            "x": 200,
+            "y": 712
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Claude",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Fisherman Claude Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Fisherman Ronald Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_south",
+            "x": 184,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Nolan",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Fisherman Nolan Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Fisherman Ronald Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_south",
+            "x": 232,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Jack",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Swimmer Jack Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 21/Swimmer Jack Rematch Reward (6 Badges-Gyms)",
+            "name": "Récompense de revanche (6 badges ou Arènes) (Rematch Reward (6 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Swimmer Spencer Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_south",
+            "x": 248,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Jerome",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Swimmer Jerome Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Swimmer Spencer Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_south",
+            "x": 248,
+            "y": 616
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Roland",
+        "sections": [
+          {
+            "ref": "Routes/Route 21/Swimmer Roland Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32815"
+            ],
+            "access_rules": [
+              "^$location_access|Route 21 - Swimmer Spencer Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_21_south",
+            "x": 168,
+            "y": 472
+          }
+        ]
+      }
+    ]
+  }
+]

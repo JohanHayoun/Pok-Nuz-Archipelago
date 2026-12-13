@@ -1,0 +1,152 @@
+{
+  "kanto_pokemon_layout": {
+    "type": "dock",
+    "dock": "top",
+    "v_alignment": "stretch",
+    "content": [
+      {
+        "type": "group",
+        "header": "Pokémon de Kanto",
+        "dock": "left",
+        "content": {
+          "type": "layout",
+          "key": "kanto_grid"
+        }
+      },
+      {
+        "type": "group",
+        "header": "Paramètres",
+        "dock": "left",
+        "content": {
+          "type": "layout",
+          "key": "pack_settings_grid"
+        }
+      }
+    ]
+  },
+  "johto_pokemon_layout": {
+    "type": "dock",
+    "dock": "top",
+    "v_alignment": "stretch",
+    "content": [
+      {
+        "type": "group",
+        "header": "Pokémon de Johto",
+        "dock": "left",
+        "content": {
+          "type": "layout",
+          "key": "johto_grid"
+        }
+      },
+      {
+        "type": "group",
+        "header": "Paramètres",
+        "dock": "left",
+        "content": {
+          "type": "layout",
+          "key": "pack_settings_grid"
+        }
+      }
+    ]
+  },
+  "hoenn_pokemon_layout": {
+    "type": "dock",
+    "dock": "top",
+    "v_alignment": "stretch",
+    "content": [
+      {
+        "type": "group",
+        "header": "Pokémon de Hoenn",
+        "dock": "left",
+        "content": {
+          "type": "layout",
+          "key": "hoenn_grid"
+        }
+      },
+      {
+        "type": "group",
+        "header": "Paramètres",
+        "dock": "left",
+        "content": {
+          "type": "layout",
+          "key": "pack_settings_grid"
+        }
+      }
+    ]
+  },
+  "kanto_pokemon_layout_vertical": {
+    "type": "dock",
+    "dock": "top",
+    "v_alignment": "stretch",
+    "content": [
+      {
+        "type": "group",
+        "header": "Pokémon de Kanto",
+        "dock": "top",
+        "content": {
+          "type": "layout",
+          "key": "kanto_grid_vertical"
+        }
+      },
+      {
+        "type": "group",
+        "header": "Paramètres",
+        "dock": "top",
+        "content": {
+          "type": "layout",
+          "key": "pack_settings_grid_vertical"
+        }
+      }
+    ]
+  },
+  "johto_pokemon_layout_vertical": {
+    "type": "dock",
+    "dock": "top",
+    "v_alignment": "stretch",
+    "content": [
+      {
+        "type": "group",
+        "header": "Pokémon de Johto",
+        "dock": "top",
+        "content": {
+          "type": "layout",
+          "key": "johto_grid_vertical"
+        }
+      },
+      {
+        "type": "group",
+        "header": "Paramètres",
+        "dock": "top",
+        "content": {
+          "type": "layout",
+          "key": "pack_settings_grid_vertical"
+        }
+      }
+    ]
+  },
+  "hoenn_pokemon_layout_vertical": {
+    "type": "dock",
+    "dock": "top",
+    "v_alignment": "stretch",
+    "content": [
+      {
+        "type": "group",
+        "header": "Pokémon de Hoenn",
+        "dock": "top",
+        "content": {
+          "type": "layout",
+          "key": "hoenn_grid_vertical"
+        }
+      },
+      {
+        "type": "group",
+        "header": "Paramètres",
+        "dock": "top",
+        "content": {
+          "type": "layout",
+          "key": "pack_settings_grid_vertical"
+        }
+      }
+    ]
+  }
+}

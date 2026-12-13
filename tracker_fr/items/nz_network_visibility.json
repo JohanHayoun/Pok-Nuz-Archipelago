@@ -1,0 +1,7136 @@
+[
+  {
+    "name": "nz_net_1000",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1000"
+  },
+  {
+    "name": "nz_net_1001",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1001"
+  },
+  {
+    "name": "nz_net_1002",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1002"
+  },
+  {
+    "name": "nz_net_1003",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1003"
+  },
+  {
+    "name": "nz_net_1004",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1004"
+  },
+  {
+    "name": "nz_net_1005",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1005"
+  },
+  {
+    "name": "nz_net_1006",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1006"
+  },
+  {
+    "name": "nz_net_1008",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1008"
+  },
+  {
+    "name": "nz_net_1009",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1009"
+  },
+  {
+    "name": "nz_net_1010",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1010"
+  },
+  {
+    "name": "nz_net_1011",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1011"
+  },
+  {
+    "name": "nz_net_1012",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1012"
+  },
+  {
+    "name": "nz_net_1013",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1013"
+  },
+  {
+    "name": "nz_net_1014",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1014"
+  },
+  {
+    "name": "nz_net_1015",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1015"
+  },
+  {
+    "name": "nz_net_1017",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1017"
+  },
+  {
+    "name": "nz_net_1018",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1018"
+  },
+  {
+    "name": "nz_net_1019",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1019"
+  },
+  {
+    "name": "nz_net_1020",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1020"
+  },
+  {
+    "name": "nz_net_1021",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1021"
+  },
+  {
+    "name": "nz_net_1022",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1022"
+  },
+  {
+    "name": "nz_net_1023",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1023"
+  },
+  {
+    "name": "nz_net_1024",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1024"
+  },
+  {
+    "name": "nz_net_1025",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1025"
+  },
+  {
+    "name": "nz_net_1026",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1026"
+  },
+  {
+    "name": "nz_net_1027",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1027"
+  },
+  {
+    "name": "nz_net_1028",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1028"
+  },
+  {
+    "name": "nz_net_1029",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1029"
+  },
+  {
+    "name": "nz_net_1030",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1030"
+  },
+  {
+    "name": "nz_net_1031",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1031"
+  },
+  {
+    "name": "nz_net_1032",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1032"
+  },
+  {
+    "name": "nz_net_1033",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1033"
+  },
+  {
+    "name": "nz_net_1034",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1034"
+  },
+  {
+    "name": "nz_net_1035",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1035"
+  },
+  {
+    "name": "nz_net_1036",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1036"
+  },
+  {
+    "name": "nz_net_1037",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1037"
+  },
+  {
+    "name": "nz_net_1038",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1038"
+  },
+  {
+    "name": "nz_net_1039",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1039"
+  },
+  {
+    "name": "nz_net_1040",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1040"
+  },
+  {
+    "name": "nz_net_1041",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1041"
+  },
+  {
+    "name": "nz_net_1042",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1042"
+  },
+  {
+    "name": "nz_net_1047",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1047"
+  },
+  {
+    "name": "nz_net_1048",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1048"
+  },
+  {
+    "name": "nz_net_1049",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1049"
+  },
+  {
+    "name": "nz_net_1050",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1050"
+  },
+  {
+    "name": "nz_net_1051",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1051"
+  },
+  {
+    "name": "nz_net_1052",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1052"
+  },
+  {
+    "name": "nz_net_1053",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1053"
+  },
+  {
+    "name": "nz_net_1054",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1054"
+  },
+  {
+    "name": "nz_net_1055",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1055"
+  },
+  {
+    "name": "nz_net_1056",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1056"
+  },
+  {
+    "name": "nz_net_1057",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1057"
+  },
+  {
+    "name": "nz_net_1058",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1058"
+  },
+  {
+    "name": "nz_net_1059",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1059"
+  },
+  {
+    "name": "nz_net_1060",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1060"
+  },
+  {
+    "name": "nz_net_1061",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1061"
+  },
+  {
+    "name": "nz_net_1062",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1062"
+  },
+  {
+    "name": "nz_net_1063",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1063"
+  },
+  {
+    "name": "nz_net_1064",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1064"
+  },
+  {
+    "name": "nz_net_1065",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1065"
+  },
+  {
+    "name": "nz_net_1066",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1066"
+  },
+  {
+    "name": "nz_net_1067",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1067"
+  },
+  {
+    "name": "nz_net_1068",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1068"
+  },
+  {
+    "name": "nz_net_1069",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1069"
+  },
+  {
+    "name": "nz_net_1070",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1070"
+  },
+  {
+    "name": "nz_net_1071",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1071"
+  },
+  {
+    "name": "nz_net_1072",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1072"
+  },
+  {
+    "name": "nz_net_1073",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1073"
+  },
+  {
+    "name": "nz_net_1074",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1074"
+  },
+  {
+    "name": "nz_net_1075",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1075"
+  },
+  {
+    "name": "nz_net_1076",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1076"
+  },
+  {
+    "name": "nz_net_1077",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1077"
+  },
+  {
+    "name": "nz_net_1078",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1078"
+  },
+  {
+    "name": "nz_net_1079",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1079"
+  },
+  {
+    "name": "nz_net_1080",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1080"
+  },
+  {
+    "name": "nz_net_1081",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1081"
+  },
+  {
+    "name": "nz_net_1082",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1082"
+  },
+  {
+    "name": "nz_net_1083",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1083"
+  },
+  {
+    "name": "nz_net_1084",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1084"
+  },
+  {
+    "name": "nz_net_1085",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1085"
+  },
+  {
+    "name": "nz_net_1086",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1086"
+  },
+  {
+    "name": "nz_net_1087",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1087"
+  },
+  {
+    "name": "nz_net_1088",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1088"
+  },
+  {
+    "name": "nz_net_1089",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1089"
+  },
+  {
+    "name": "nz_net_1090",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1090"
+  },
+  {
+    "name": "nz_net_1091",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1091"
+  },
+  {
+    "name": "nz_net_1092",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1092"
+  },
+  {
+    "name": "nz_net_1093",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1093"
+  },
+  {
+    "name": "nz_net_1094",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1094"
+  },
+  {
+    "name": "nz_net_1095",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1095"
+  },
+  {
+    "name": "nz_net_1096",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1096"
+  },
+  {
+    "name": "nz_net_1097",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1097"
+  },
+  {
+    "name": "nz_net_1098",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1098"
+  },
+  {
+    "name": "nz_net_1099",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1099"
+  },
+  {
+    "name": "nz_net_1100",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1100"
+  },
+  {
+    "name": "nz_net_1101",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1101"
+  },
+  {
+    "name": "nz_net_1102",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1102"
+  },
+  {
+    "name": "nz_net_1103",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1103"
+  },
+  {
+    "name": "nz_net_1104",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1104"
+  },
+  {
+    "name": "nz_net_1105",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1105"
+  },
+  {
+    "name": "nz_net_1106",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1106"
+  },
+  {
+    "name": "nz_net_1107",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1107"
+  },
+  {
+    "name": "nz_net_1108",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1108"
+  },
+  {
+    "name": "nz_net_1109",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1109"
+  },
+  {
+    "name": "nz_net_1110",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1110"
+  },
+  {
+    "name": "nz_net_1111",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1111"
+  },
+  {
+    "name": "nz_net_1112",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1112"
+  },
+  {
+    "name": "nz_net_1113",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1113"
+  },
+  {
+    "name": "nz_net_1114",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1114"
+  },
+  {
+    "name": "nz_net_1115",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1115"
+  },
+  {
+    "name": "nz_net_1116",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1116"
+  },
+  {
+    "name": "nz_net_1117",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1117"
+  },
+  {
+    "name": "nz_net_1118",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1118"
+  },
+  {
+    "name": "nz_net_1119",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1119"
+  },
+  {
+    "name": "nz_net_1120",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1120"
+  },
+  {
+    "name": "nz_net_1121",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1121"
+  },
+  {
+    "name": "nz_net_1122",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1122"
+  },
+  {
+    "name": "nz_net_1123",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1123"
+  },
+  {
+    "name": "nz_net_1125",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1125"
+  },
+  {
+    "name": "nz_net_1126",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1126"
+  },
+  {
+    "name": "nz_net_1127",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1127"
+  },
+  {
+    "name": "nz_net_1128",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1128"
+  },
+  {
+    "name": "nz_net_1129",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1129"
+  },
+  {
+    "name": "nz_net_1130",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1130"
+  },
+  {
+    "name": "nz_net_1131",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1131"
+  },
+  {
+    "name": "nz_net_1132",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1132"
+  },
+  {
+    "name": "nz_net_1133",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1133"
+  },
+  {
+    "name": "nz_net_1134",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1134"
+  },
+  {
+    "name": "nz_net_1135",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1135"
+  },
+  {
+    "name": "nz_net_1136",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1136"
+  },
+  {
+    "name": "nz_net_1137",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1137"
+  },
+  {
+    "name": "nz_net_1138",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1138"
+  },
+  {
+    "name": "nz_net_1139",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1139"
+  },
+  {
+    "name": "nz_net_1140",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1140"
+  },
+  {
+    "name": "nz_net_1141",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1141"
+  },
+  {
+    "name": "nz_net_1142",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1142"
+  },
+  {
+    "name": "nz_net_1143",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1143"
+  },
+  {
+    "name": "nz_net_1144",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1144"
+  },
+  {
+    "name": "nz_net_1145",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1145"
+  },
+  {
+    "name": "nz_net_1146",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1146"
+  },
+  {
+    "name": "nz_net_1147",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1147"
+  },
+  {
+    "name": "nz_net_1148",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1148"
+  },
+  {
+    "name": "nz_net_1149",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1149"
+  },
+  {
+    "name": "nz_net_1150",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1150"
+  },
+  {
+    "name": "nz_net_1151",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1151"
+  },
+  {
+    "name": "nz_net_1152",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1152"
+  },
+  {
+    "name": "nz_net_1153",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1153"
+  },
+  {
+    "name": "nz_net_1154",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1154"
+  },
+  {
+    "name": "nz_net_1155",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1155"
+  },
+  {
+    "name": "nz_net_1156",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1156"
+  },
+  {
+    "name": "nz_net_1157",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1157"
+  },
+  {
+    "name": "nz_net_1158",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1158"
+  },
+  {
+    "name": "nz_net_1159",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1159"
+  },
+  {
+    "name": "nz_net_1160",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1160"
+  },
+  {
+    "name": "nz_net_1161",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1161"
+  },
+  {
+    "name": "nz_net_1162",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1162"
+  },
+  {
+    "name": "nz_net_1163",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1163"
+  },
+  {
+    "name": "nz_net_1164",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1164"
+  },
+  {
+    "name": "nz_net_1165",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1165"
+  },
+  {
+    "name": "nz_net_1166",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1166"
+  },
+  {
+    "name": "nz_net_1167",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1167"
+  },
+  {
+    "name": "nz_net_1168",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1168"
+  },
+  {
+    "name": "nz_net_1169",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1169"
+  },
+  {
+    "name": "nz_net_1170",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1170"
+  },
+  {
+    "name": "nz_net_1171",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1171"
+  },
+  {
+    "name": "nz_net_1172",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1172"
+  },
+  {
+    "name": "nz_net_1173",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1173"
+  },
+  {
+    "name": "nz_net_1174",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1174"
+  },
+  {
+    "name": "nz_net_1175",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1175"
+  },
+  {
+    "name": "nz_net_1176",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1176"
+  },
+  {
+    "name": "nz_net_1177",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1177"
+  },
+  {
+    "name": "nz_net_1178",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1178"
+  },
+  {
+    "name": "nz_net_1179",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1179"
+  },
+  {
+    "name": "nz_net_1180",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1180"
+  },
+  {
+    "name": "nz_net_1181",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1181"
+  },
+  {
+    "name": "nz_net_1182",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1182"
+  },
+  {
+    "name": "nz_net_1183",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1183"
+  },
+  {
+    "name": "nz_net_1184",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1184"
+  },
+  {
+    "name": "nz_net_1185",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1185"
+  },
+  {
+    "name": "nz_net_1186",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1186"
+  },
+  {
+    "name": "nz_net_1187",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1187"
+  },
+  {
+    "name": "nz_net_1188",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1188"
+  },
+  {
+    "name": "nz_net_1189",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1189"
+  },
+  {
+    "name": "nz_net_1190",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1190"
+  },
+  {
+    "name": "nz_net_1214",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1214"
+  },
+  {
+    "name": "nz_net_1215",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1215"
+  },
+  {
+    "name": "nz_net_1216",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1216"
+  },
+  {
+    "name": "nz_net_1217",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1217"
+  },
+  {
+    "name": "nz_net_1218",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1218"
+  },
+  {
+    "name": "nz_net_1219",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1219"
+  },
+  {
+    "name": "nz_net_1220",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1220"
+  },
+  {
+    "name": "nz_net_1221",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1221"
+  },
+  {
+    "name": "nz_net_1223",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1223"
+  },
+  {
+    "name": "nz_net_1224",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1224"
+  },
+  {
+    "name": "nz_net_1225",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1225"
+  },
+  {
+    "name": "nz_net_1226",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1226"
+  },
+  {
+    "name": "nz_net_1227",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1227"
+  },
+  {
+    "name": "nz_net_1228",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1228"
+  },
+  {
+    "name": "nz_net_1229",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1229"
+  },
+  {
+    "name": "nz_net_1230",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1230"
+  },
+  {
+    "name": "nz_net_1231",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1231"
+  },
+  {
+    "name": "nz_net_1232",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1232"
+  },
+  {
+    "name": "nz_net_1233",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1233"
+  },
+  {
+    "name": "nz_net_1234",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1234"
+  },
+  {
+    "name": "nz_net_1235",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1235"
+  },
+  {
+    "name": "nz_net_1236",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1236"
+  },
+  {
+    "name": "nz_net_1237",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1237"
+  },
+  {
+    "name": "nz_net_1238",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1238"
+  },
+  {
+    "name": "nz_net_1239",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1239"
+  },
+  {
+    "name": "nz_net_1240",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1240"
+  },
+  {
+    "name": "nz_net_1241",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1241"
+  },
+  {
+    "name": "nz_net_1242",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1242"
+  },
+  {
+    "name": "nz_net_1369",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1369"
+  },
+  {
+    "name": "nz_net_1370",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1370"
+  },
+  {
+    "name": "nz_net_1371",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1371"
+  },
+  {
+    "name": "nz_net_1372",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1372"
+  },
+  {
+    "name": "nz_net_1373",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1373"
+  },
+  {
+    "name": "nz_net_1374",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1374"
+  },
+  {
+    "name": "nz_net_1375",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1375"
+  },
+  {
+    "name": "nz_net_1376",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1376"
+  },
+  {
+    "name": "nz_net_1377",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1377"
+  },
+  {
+    "name": "nz_net_1378",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1378"
+  },
+  {
+    "name": "nz_net_1379",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1379"
+  },
+  {
+    "name": "nz_net_1380",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1380"
+  },
+  {
+    "name": "nz_net_1381",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1381"
+  },
+  {
+    "name": "nz_net_1382",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1382"
+  },
+  {
+    "name": "nz_net_1383",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1383"
+  },
+  {
+    "name": "nz_net_1384",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1384"
+  },
+  {
+    "name": "nz_net_1385",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1385"
+  },
+  {
+    "name": "nz_net_1386",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1386"
+  },
+  {
+    "name": "nz_net_1387",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1387"
+  },
+  {
+    "name": "nz_net_1388",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1388"
+  },
+  {
+    "name": "nz_net_1389",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1389"
+  },
+  {
+    "name": "nz_net_1390",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1390"
+  },
+  {
+    "name": "nz_net_1391",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1391"
+  },
+  {
+    "name": "nz_net_1392",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1392"
+  },
+  {
+    "name": "nz_net_1394",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1394"
+  },
+  {
+    "name": "nz_net_1395",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1395"
+  },
+  {
+    "name": "nz_net_1396",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1396"
+  },
+  {
+    "name": "nz_net_1397",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1397"
+  },
+  {
+    "name": "nz_net_1398",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1398"
+  },
+  {
+    "name": "nz_net_1399",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1399"
+  },
+  {
+    "name": "nz_net_1400",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1400"
+  },
+  {
+    "name": "nz_net_1401",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1401"
+  },
+  {
+    "name": "nz_net_1402",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1402"
+  },
+  {
+    "name": "nz_net_1403",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1403"
+  },
+  {
+    "name": "nz_net_1405",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1405"
+  },
+  {
+    "name": "nz_net_1406",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1406"
+  },
+  {
+    "name": "nz_net_1407",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1407"
+  },
+  {
+    "name": "nz_net_1408",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1408"
+  },
+  {
+    "name": "nz_net_1409",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1409"
+  },
+  {
+    "name": "nz_net_1410",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1410"
+  },
+  {
+    "name": "nz_net_1411",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1411"
+  },
+  {
+    "name": "nz_net_1412",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1412"
+  },
+  {
+    "name": "nz_net_1413",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1413"
+  },
+  {
+    "name": "nz_net_1414",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1414"
+  },
+  {
+    "name": "nz_net_1415",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1415"
+  },
+  {
+    "name": "nz_net_1416",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1416"
+  },
+  {
+    "name": "nz_net_1417",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1417"
+  },
+  {
+    "name": "nz_net_1418",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1418"
+  },
+  {
+    "name": "nz_net_1419",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1419"
+  },
+  {
+    "name": "nz_net_1420",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1420"
+  },
+  {
+    "name": "nz_net_1421",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1421"
+  },
+  {
+    "name": "nz_net_1422",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1422"
+  },
+  {
+    "name": "nz_net_1423",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1423"
+  },
+  {
+    "name": "nz_net_1424",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1424"
+  },
+  {
+    "name": "nz_net_1425",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1425"
+  },
+  {
+    "name": "nz_net_1426",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1426"
+  },
+  {
+    "name": "nz_net_1428",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1428"
+  },
+  {
+    "name": "nz_net_1429",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1429"
+  },
+  {
+    "name": "nz_net_1430",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1430"
+  },
+  {
+    "name": "nz_net_1431",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1431"
+  },
+  {
+    "name": "nz_net_1432",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1432"
+  },
+  {
+    "name": "nz_net_1433",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1433"
+  },
+  {
+    "name": "nz_net_1434",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1434"
+  },
+  {
+    "name": "nz_net_1435",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1435"
+  },
+  {
+    "name": "nz_net_1436",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1436"
+  },
+  {
+    "name": "nz_net_1437",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1437"
+  },
+  {
+    "name": "nz_net_1438",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1438"
+  },
+  {
+    "name": "nz_net_1439",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1439"
+  },
+  {
+    "name": "nz_net_1440",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1440"
+  },
+  {
+    "name": "nz_net_1442",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1442"
+  },
+  {
+    "name": "nz_net_1443",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1443"
+  },
+  {
+    "name": "nz_net_1444",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1444"
+  },
+  {
+    "name": "nz_net_1445",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1445"
+  },
+  {
+    "name": "nz_net_1446",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1446"
+  },
+  {
+    "name": "nz_net_1447",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1447"
+  },
+  {
+    "name": "nz_net_1448",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1448"
+  },
+  {
+    "name": "nz_net_1449",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1449"
+  },
+  {
+    "name": "nz_net_1450",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1450"
+  },
+  {
+    "name": "nz_net_1451",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1451"
+  },
+  {
+    "name": "nz_net_1452",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1452"
+  },
+  {
+    "name": "nz_net_1453",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1453"
+  },
+  {
+    "name": "nz_net_1457",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1457"
+  },
+  {
+    "name": "nz_net_1458",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1458"
+  },
+  {
+    "name": "nz_net_1459",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1459"
+  },
+  {
+    "name": "nz_net_1460",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1460"
+  },
+  {
+    "name": "nz_net_1461",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1461"
+  },
+  {
+    "name": "nz_net_1462",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1462"
+  },
+  {
+    "name": "nz_net_1463",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1463"
+  },
+  {
+    "name": "nz_net_1464",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1464"
+  },
+  {
+    "name": "nz_net_1465",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1465"
+  },
+  {
+    "name": "nz_net_1466",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1466"
+  },
+  {
+    "name": "nz_net_1467",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1467"
+  },
+  {
+    "name": "nz_net_1468",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1468"
+  },
+  {
+    "name": "nz_net_1469",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1469"
+  },
+  {
+    "name": "nz_net_1470",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1470"
+  },
+  {
+    "name": "nz_net_1471",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1471"
+  },
+  {
+    "name": "nz_net_1472",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1472"
+  },
+  {
+    "name": "nz_net_1473",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1473"
+  },
+  {
+    "name": "nz_net_1474",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1474"
+  },
+  {
+    "name": "nz_net_1475",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1475"
+  },
+  {
+    "name": "nz_net_1476",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1476"
+  },
+  {
+    "name": "nz_net_1477",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1477"
+  },
+  {
+    "name": "nz_net_1478",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1478"
+  },
+  {
+    "name": "nz_net_1479",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1479"
+  },
+  {
+    "name": "nz_net_1481",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1481"
+  },
+  {
+    "name": "nz_net_1482",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1482"
+  },
+  {
+    "name": "nz_net_1483",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1483"
+  },
+  {
+    "name": "nz_net_1484",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1484"
+  },
+  {
+    "name": "nz_net_1485",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1485"
+  },
+  {
+    "name": "nz_net_1486",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1486"
+  },
+  {
+    "name": "nz_net_1487",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1487"
+  },
+  {
+    "name": "nz_net_1488",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1488"
+  },
+  {
+    "name": "nz_net_1489",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1489"
+  },
+  {
+    "name": "nz_net_1493",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1493"
+  },
+  {
+    "name": "nz_net_1494",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1494"
+  },
+  {
+    "name": "nz_net_1495",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1495"
+  },
+  {
+    "name": "nz_net_1496",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1496"
+  },
+  {
+    "name": "nz_net_1498",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1498"
+  },
+  {
+    "name": "nz_net_1499",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1499"
+  },
+  {
+    "name": "nz_net_1500",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1500"
+  },
+  {
+    "name": "nz_net_1501",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1501"
+  },
+  {
+    "name": "nz_net_1502",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1502"
+  },
+  {
+    "name": "nz_net_1503",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1503"
+  },
+  {
+    "name": "nz_net_1504",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1504"
+  },
+  {
+    "name": "nz_net_1505",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1505"
+  },
+  {
+    "name": "nz_net_1506",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1506"
+  },
+  {
+    "name": "nz_net_1507",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1507"
+  },
+  {
+    "name": "nz_net_1508",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1508"
+  },
+  {
+    "name": "nz_net_1509",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1509"
+  },
+  {
+    "name": "nz_net_1510",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1510"
+  },
+  {
+    "name": "nz_net_1511",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1511"
+  },
+  {
+    "name": "nz_net_1512",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1512"
+  },
+  {
+    "name": "nz_net_1513",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1513"
+  },
+  {
+    "name": "nz_net_1514",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1514"
+  },
+  {
+    "name": "nz_net_1515",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1515"
+  },
+  {
+    "name": "nz_net_1516",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1516"
+  },
+  {
+    "name": "nz_net_1517",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1517"
+  },
+  {
+    "name": "nz_net_1518",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1518"
+  },
+  {
+    "name": "nz_net_1519",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1519"
+  },
+  {
+    "name": "nz_net_1520",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1520"
+  },
+  {
+    "name": "nz_net_1521",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1521"
+  },
+  {
+    "name": "nz_net_1522",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1522"
+  },
+  {
+    "name": "nz_net_1523",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1523"
+  },
+  {
+    "name": "nz_net_1524",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1524"
+  },
+  {
+    "name": "nz_net_1525",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1525"
+  },
+  {
+    "name": "nz_net_1526",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1526"
+  },
+  {
+    "name": "nz_net_1527",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1527"
+  },
+  {
+    "name": "nz_net_1528",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1528"
+  },
+  {
+    "name": "nz_net_1529",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1529"
+  },
+  {
+    "name": "nz_net_1530",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1530"
+  },
+  {
+    "name": "nz_net_1531",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1531"
+  },
+  {
+    "name": "nz_net_1532",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1532"
+  },
+  {
+    "name": "nz_net_1533",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1533"
+  },
+  {
+    "name": "nz_net_1534",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1534"
+  },
+  {
+    "name": "nz_net_1535",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1535"
+  },
+  {
+    "name": "nz_net_1536",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1536"
+  },
+  {
+    "name": "nz_net_1538",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1538"
+  },
+  {
+    "name": "nz_net_1539",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1539"
+  },
+  {
+    "name": "nz_net_1540",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1540"
+  },
+  {
+    "name": "nz_net_1541",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1541"
+  },
+  {
+    "name": "nz_net_1542",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1542"
+  },
+  {
+    "name": "nz_net_1544",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1544"
+  },
+  {
+    "name": "nz_net_1545",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1545"
+  },
+  {
+    "name": "nz_net_1546",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1546"
+  },
+  {
+    "name": "nz_net_1547",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1547"
+  },
+  {
+    "name": "nz_net_1548",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1548"
+  },
+  {
+    "name": "nz_net_1549",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1549"
+  },
+  {
+    "name": "nz_net_1550",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1550"
+  },
+  {
+    "name": "nz_net_1551",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1551"
+  },
+  {
+    "name": "nz_net_1552",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1552"
+  },
+  {
+    "name": "nz_net_1553",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1553"
+  },
+  {
+    "name": "nz_net_1554",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1554"
+  },
+  {
+    "name": "nz_net_1556",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1556"
+  },
+  {
+    "name": "nz_net_1557",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1557"
+  },
+  {
+    "name": "nz_net_1558",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1558"
+  },
+  {
+    "name": "nz_net_1559",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1559"
+  },
+  {
+    "name": "nz_net_1560",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1560"
+  },
+  {
+    "name": "nz_net_1561",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1561"
+  },
+  {
+    "name": "nz_net_1562",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1562"
+  },
+  {
+    "name": "nz_net_1563",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1563"
+  },
+  {
+    "name": "nz_net_1565",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1565"
+  },
+  {
+    "name": "nz_net_1566",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1566"
+  },
+  {
+    "name": "nz_net_1567",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1567"
+  },
+  {
+    "name": "nz_net_1568",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1568"
+  },
+  {
+    "name": "nz_net_1569",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1569"
+  },
+  {
+    "name": "nz_net_1570",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1570"
+  },
+  {
+    "name": "nz_net_1571",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1571"
+  },
+  {
+    "name": "nz_net_1572",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1572"
+  },
+  {
+    "name": "nz_net_1573",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1573"
+  },
+  {
+    "name": "nz_net_1574",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1574"
+  },
+  {
+    "name": "nz_net_1575",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1575"
+  },
+  {
+    "name": "nz_net_1576",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1576"
+  },
+  {
+    "name": "nz_net_1577",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1577"
+  },
+  {
+    "name": "nz_net_1578",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1578"
+  },
+  {
+    "name": "nz_net_1580",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1580"
+  },
+  {
+    "name": "nz_net_1581",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1581"
+  },
+  {
+    "name": "nz_net_1582",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1582"
+  },
+  {
+    "name": "nz_net_1583",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1583"
+  },
+  {
+    "name": "nz_net_1584",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1584"
+  },
+  {
+    "name": "nz_net_1585",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1585"
+  },
+  {
+    "name": "nz_net_1586",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1586"
+  },
+  {
+    "name": "nz_net_1587",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1587"
+  },
+  {
+    "name": "nz_net_1588",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1588"
+  },
+  {
+    "name": "nz_net_1589",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1589"
+  },
+  {
+    "name": "nz_net_1590",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1590"
+  },
+  {
+    "name": "nz_net_1593",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1593"
+  },
+  {
+    "name": "nz_net_1594",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1594"
+  },
+  {
+    "name": "nz_net_1595",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1595"
+  },
+  {
+    "name": "nz_net_1596",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1596"
+  },
+  {
+    "name": "nz_net_1597",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1597"
+  },
+  {
+    "name": "nz_net_1598",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1598"
+  },
+  {
+    "name": "nz_net_1599",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1599"
+  },
+  {
+    "name": "nz_net_1600",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1600"
+  },
+  {
+    "name": "nz_net_1601",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1601"
+  },
+  {
+    "name": "nz_net_1602",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1602"
+  },
+  {
+    "name": "nz_net_1603",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1603"
+  },
+  {
+    "name": "nz_net_1604",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1604"
+  },
+  {
+    "name": "nz_net_1605",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1605"
+  },
+  {
+    "name": "nz_net_1607",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1607"
+  },
+  {
+    "name": "nz_net_1610",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1610"
+  },
+  {
+    "name": "nz_net_1613",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1613"
+  },
+  {
+    "name": "nz_net_1615",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1615"
+  },
+  {
+    "name": "nz_net_1616",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1616"
+  },
+  {
+    "name": "nz_net_1617",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1617"
+  },
+  {
+    "name": "nz_net_1618",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1618"
+  },
+  {
+    "name": "nz_net_1619",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1619"
+  },
+  {
+    "name": "nz_net_1620",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1620"
+  },
+  {
+    "name": "nz_net_1621",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1621"
+  },
+  {
+    "name": "nz_net_1622",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1622"
+  },
+  {
+    "name": "nz_net_1623",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1623"
+  },
+  {
+    "name": "nz_net_1624",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1624"
+  },
+  {
+    "name": "nz_net_1625",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1625"
+  },
+  {
+    "name": "nz_net_1626",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1626"
+  },
+  {
+    "name": "nz_net_1627",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1627"
+  },
+  {
+    "name": "nz_net_1628",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1628"
+  },
+  {
+    "name": "nz_net_1629",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1629"
+  },
+  {
+    "name": "nz_net_1630",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1630"
+  },
+  {
+    "name": "nz_net_1631",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1631"
+  },
+  {
+    "name": "nz_net_1632",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1632"
+  },
+  {
+    "name": "nz_net_1633",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1633"
+  },
+  {
+    "name": "nz_net_1634",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1634"
+  },
+  {
+    "name": "nz_net_1635",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1635"
+  },
+  {
+    "name": "nz_net_1636",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1636"
+  },
+  {
+    "name": "nz_net_1637",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1637"
+  },
+  {
+    "name": "nz_net_1638",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1638"
+  },
+  {
+    "name": "nz_net_1639",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1639"
+  },
+  {
+    "name": "nz_net_1640",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1640"
+  },
+  {
+    "name": "nz_net_1641",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1641"
+  },
+  {
+    "name": "nz_net_1642",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1642"
+  },
+  {
+    "name": "nz_net_1643",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1643"
+  },
+  {
+    "name": "nz_net_1644",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1644"
+  },
+  {
+    "name": "nz_net_1645",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1645"
+  },
+  {
+    "name": "nz_net_1646",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1646"
+  },
+  {
+    "name": "nz_net_1647",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1647"
+  },
+  {
+    "name": "nz_net_1648",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1648"
+  },
+  {
+    "name": "nz_net_1649",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1649"
+  },
+  {
+    "name": "nz_net_1650",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1650"
+  },
+  {
+    "name": "nz_net_1651",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1651"
+  },
+  {
+    "name": "nz_net_1653",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1653"
+  },
+  {
+    "name": "nz_net_1654",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1654"
+  },
+  {
+    "name": "nz_net_1655",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1655"
+  },
+  {
+    "name": "nz_net_1656",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1656"
+  },
+  {
+    "name": "nz_net_1657",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1657"
+  },
+  {
+    "name": "nz_net_1658",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1658"
+  },
+  {
+    "name": "nz_net_1659",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1659"
+  },
+  {
+    "name": "nz_net_1660",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1660"
+  },
+  {
+    "name": "nz_net_1661",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1661"
+  },
+  {
+    "name": "nz_net_1662",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1662"
+  },
+  {
+    "name": "nz_net_1663",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1663"
+  },
+  {
+    "name": "nz_net_1664",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1664"
+  },
+  {
+    "name": "nz_net_1665",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1665"
+  },
+  {
+    "name": "nz_net_1666",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1666"
+  },
+  {
+    "name": "nz_net_1667",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1667"
+  },
+  {
+    "name": "nz_net_1668",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1668"
+  },
+  {
+    "name": "nz_net_1669",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1669"
+  },
+  {
+    "name": "nz_net_1670",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1670"
+  },
+  {
+    "name": "nz_net_1671",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1671"
+  },
+  {
+    "name": "nz_net_1672",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1672"
+  },
+  {
+    "name": "nz_net_1673",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1673"
+  },
+  {
+    "name": "nz_net_1674",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1674"
+  },
+  {
+    "name": "nz_net_1676",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1676"
+  },
+  {
+    "name": "nz_net_1680",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1680"
+  },
+  {
+    "name": "nz_net_1681",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1681"
+  },
+  {
+    "name": "nz_net_1682",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1682"
+  },
+  {
+    "name": "nz_net_1683",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1683"
+  },
+  {
+    "name": "nz_net_1684",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1684"
+  },
+  {
+    "name": "nz_net_1686",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1686"
+  },
+  {
+    "name": "nz_net_1690",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1690"
+  },
+  {
+    "name": "nz_net_1691",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1691"
+  },
+  {
+    "name": "nz_net_1692",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1692"
+  },
+  {
+    "name": "nz_net_1693",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1693"
+  },
+  {
+    "name": "nz_net_1694",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1694"
+  },
+  {
+    "name": "nz_net_1695",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1695"
+  },
+  {
+    "name": "nz_net_1696",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1696"
+  },
+  {
+    "name": "nz_net_1697",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1697"
+  },
+  {
+    "name": "nz_net_1698",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1698"
+  },
+  {
+    "name": "nz_net_1699",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1699"
+  },
+  {
+    "name": "nz_net_1700",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1700"
+  },
+  {
+    "name": "nz_net_1701",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1701"
+  },
+  {
+    "name": "nz_net_1702",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1702"
+  },
+  {
+    "name": "nz_net_1703",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1703"
+  },
+  {
+    "name": "nz_net_1707",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1707"
+  },
+  {
+    "name": "nz_net_1710",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1710"
+  },
+  {
+    "name": "nz_net_1713",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1713"
+  },
+  {
+    "name": "nz_net_1716",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1716"
+  },
+  {
+    "name": "nz_net_1719",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1719"
+  },
+  {
+    "name": "nz_net_1721",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1721"
+  },
+  {
+    "name": "nz_net_1722",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1722"
+  },
+  {
+    "name": "nz_net_1723",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1723"
+  },
+  {
+    "name": "nz_net_1724",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1724"
+  },
+  {
+    "name": "nz_net_1725",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1725"
+  },
+  {
+    "name": "nz_net_1726",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1726"
+  },
+  {
+    "name": "nz_net_1727",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1727"
+  },
+  {
+    "name": "nz_net_1728",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1728"
+  },
+  {
+    "name": "nz_net_1729",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1729"
+  },
+  {
+    "name": "nz_net_1730",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1730"
+  },
+  {
+    "name": "nz_net_1731",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1731"
+  },
+  {
+    "name": "nz_net_1732",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1732"
+  },
+  {
+    "name": "nz_net_1733",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1733"
+  },
+  {
+    "name": "nz_net_1742",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1742"
+  },
+  {
+    "name": "nz_net_1743",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1743"
+  },
+  {
+    "name": "nz_net_1744",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1744"
+  },
+  {
+    "name": "nz_net_1745",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1745"
+  },
+  {
+    "name": "nz_net_1746",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1746"
+  },
+  {
+    "name": "nz_net_1747",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1747"
+  },
+  {
+    "name": "nz_net_1748",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1748"
+  },
+  {
+    "name": "nz_net_1749",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1749"
+  },
+  {
+    "name": "nz_net_1750",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1750"
+  },
+  {
+    "name": "nz_net_1751",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1751"
+  },
+  {
+    "name": "nz_net_1752",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1752"
+  },
+  {
+    "name": "nz_net_1753",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1753"
+  },
+  {
+    "name": "nz_net_1754",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1754"
+  },
+  {
+    "name": "nz_net_1755",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1755"
+  },
+  {
+    "name": "nz_net_1756",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1756"
+  },
+  {
+    "name": "nz_net_1757",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1757"
+  },
+  {
+    "name": "nz_net_1758",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1758"
+  },
+  {
+    "name": "nz_net_1759",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1759"
+  },
+  {
+    "name": "nz_net_1760",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1760"
+  },
+  {
+    "name": "nz_net_1761",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1761"
+  },
+  {
+    "name": "nz_net_1762",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1762"
+  },
+  {
+    "name": "nz_net_1763",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1763"
+  },
+  {
+    "name": "nz_net_1764",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1764"
+  },
+  {
+    "name": "nz_net_1765",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1765"
+  },
+  {
+    "name": "nz_net_1766",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1766"
+  },
+  {
+    "name": "nz_net_1767",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1767"
+  },
+  {
+    "name": "nz_net_1768",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1768"
+  },
+  {
+    "name": "nz_net_1769",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1769"
+  },
+  {
+    "name": "nz_net_1770",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1770"
+  },
+  {
+    "name": "nz_net_1771",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1771"
+  },
+  {
+    "name": "nz_net_1778",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1778"
+  },
+  {
+    "name": "nz_net_1779",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1779"
+  },
+  {
+    "name": "nz_net_1780",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1780"
+  },
+  {
+    "name": "nz_net_1781",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1781"
+  },
+  {
+    "name": "nz_net_1782",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1782"
+  },
+  {
+    "name": "nz_net_1783",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1783"
+  },
+  {
+    "name": "nz_net_1784",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1784"
+  },
+  {
+    "name": "nz_net_1785",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1785"
+  },
+  {
+    "name": "nz_net_1786",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1786"
+  },
+  {
+    "name": "nz_net_1787",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1787"
+  },
+  {
+    "name": "nz_net_1788",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1788"
+  },
+  {
+    "name": "nz_net_1789",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1789"
+  },
+  {
+    "name": "nz_net_1790",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1790"
+  },
+  {
+    "name": "nz_net_1796",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1796"
+  },
+  {
+    "name": "nz_net_1797",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1797"
+  },
+  {
+    "name": "nz_net_1798",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1798"
+  },
+  {
+    "name": "nz_net_1799",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1799"
+  },
+  {
+    "name": "nz_net_1800",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1800"
+  },
+  {
+    "name": "nz_net_1801",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1801"
+  },
+  {
+    "name": "nz_net_1802",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1802"
+  },
+  {
+    "name": "nz_net_1803",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1803"
+  },
+  {
+    "name": "nz_net_1804",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1804"
+  },
+  {
+    "name": "nz_net_1805",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1805"
+  },
+  {
+    "name": "nz_net_1806",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1806"
+  },
+  {
+    "name": "nz_net_1807",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1807"
+  },
+  {
+    "name": "nz_net_1808",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1808"
+  },
+  {
+    "name": "nz_net_1809",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1809"
+  },
+  {
+    "name": "nz_net_1811",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1811"
+  },
+  {
+    "name": "nz_net_1812",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1812"
+  },
+  {
+    "name": "nz_net_1813",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1813"
+  },
+  {
+    "name": "nz_net_1814",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1814"
+  },
+  {
+    "name": "nz_net_1815",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1815"
+  },
+  {
+    "name": "nz_net_1816",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1816"
+  },
+  {
+    "name": "nz_net_1817",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1817"
+  },
+  {
+    "name": "nz_net_1818",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1818"
+  },
+  {
+    "name": "nz_net_1819",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1819"
+  },
+  {
+    "name": "nz_net_1820",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1820"
+  },
+  {
+    "name": "nz_net_1821",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1821"
+  },
+  {
+    "name": "nz_net_1822",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1822"
+  },
+  {
+    "name": "nz_net_1823",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1823"
+  },
+  {
+    "name": "nz_net_1824",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1824"
+  },
+  {
+    "name": "nz_net_1825",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1825"
+  },
+  {
+    "name": "nz_net_1826",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1826"
+  },
+  {
+    "name": "nz_net_1827",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1827"
+  },
+  {
+    "name": "nz_net_1828",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1828"
+  },
+  {
+    "name": "nz_net_1829",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1829"
+  },
+  {
+    "name": "nz_net_1830",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1830"
+  },
+  {
+    "name": "nz_net_1831",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1831"
+  },
+  {
+    "name": "nz_net_1832",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1832"
+  },
+  {
+    "name": "nz_net_1833",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1833"
+  },
+  {
+    "name": "nz_net_1834",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1834"
+  },
+  {
+    "name": "nz_net_1835",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1835"
+  },
+  {
+    "name": "nz_net_1836",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1836"
+  },
+  {
+    "name": "nz_net_1837",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1837"
+  },
+  {
+    "name": "nz_net_1838",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1838"
+  },
+  {
+    "name": "nz_net_1839",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1839"
+  },
+  {
+    "name": "nz_net_1840",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1840"
+  },
+  {
+    "name": "nz_net_1841",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1841"
+  },
+  {
+    "name": "nz_net_1842",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1842"
+  },
+  {
+    "name": "nz_net_1843",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1843"
+  },
+  {
+    "name": "nz_net_1844",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1844"
+  },
+  {
+    "name": "nz_net_1845",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1845"
+  },
+  {
+    "name": "nz_net_1846",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1846"
+  },
+  {
+    "name": "nz_net_1847",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1847"
+  },
+  {
+    "name": "nz_net_1848",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1848"
+  },
+  {
+    "name": "nz_net_1849",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1849"
+  },
+  {
+    "name": "nz_net_1850",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1850"
+  },
+  {
+    "name": "nz_net_1851",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1851"
+  },
+  {
+    "name": "nz_net_1852",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1852"
+  },
+  {
+    "name": "nz_net_1853",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1853"
+  },
+  {
+    "name": "nz_net_1854",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1854"
+  },
+  {
+    "name": "nz_net_1855",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1855"
+  },
+  {
+    "name": "nz_net_1856",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1856"
+  },
+  {
+    "name": "nz_net_1857",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1857"
+  },
+  {
+    "name": "nz_net_1858",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1858"
+  },
+  {
+    "name": "nz_net_1859",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1859"
+  },
+  {
+    "name": "nz_net_1860",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1860"
+  },
+  {
+    "name": "nz_net_1861",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1861"
+  },
+  {
+    "name": "nz_net_1862",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1862"
+  },
+  {
+    "name": "nz_net_1863",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1863"
+  },
+  {
+    "name": "nz_net_1864",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1864"
+  },
+  {
+    "name": "nz_net_1865",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1865"
+  },
+  {
+    "name": "nz_net_1866",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1866"
+  },
+  {
+    "name": "nz_net_1867",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1867"
+  },
+  {
+    "name": "nz_net_1868",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1868"
+  },
+  {
+    "name": "nz_net_1869",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1869"
+  },
+  {
+    "name": "nz_net_1870",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1870"
+  },
+  {
+    "name": "nz_net_1871",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1871"
+  },
+  {
+    "name": "nz_net_1872",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1872"
+  },
+  {
+    "name": "nz_net_1873",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1873"
+  },
+  {
+    "name": "nz_net_1874",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1874"
+  },
+  {
+    "name": "nz_net_1875",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1875"
+  },
+  {
+    "name": "nz_net_1876",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1876"
+  },
+  {
+    "name": "nz_net_1877",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1877"
+  },
+  {
+    "name": "nz_net_1878",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1878"
+  },
+  {
+    "name": "nz_net_1879",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1879"
+  },
+  {
+    "name": "nz_net_1880",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1880"
+  },
+  {
+    "name": "nz_net_1881",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1881"
+  },
+  {
+    "name": "nz_net_1882",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1882"
+  },
+  {
+    "name": "nz_net_1883",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1883"
+  },
+  {
+    "name": "nz_net_1884",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1884"
+  },
+  {
+    "name": "nz_net_1885",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1885"
+  },
+  {
+    "name": "nz_net_1886",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1886"
+  },
+  {
+    "name": "nz_net_1887",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1887"
+  },
+  {
+    "name": "nz_net_1888",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1888"
+  },
+  {
+    "name": "nz_net_1889",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1889"
+  },
+  {
+    "name": "nz_net_1890",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1890"
+  },
+  {
+    "name": "nz_net_1891",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1891"
+  },
+  {
+    "name": "nz_net_1892",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1892"
+  },
+  {
+    "name": "nz_net_1893",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1893"
+  },
+  {
+    "name": "nz_net_1894",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1894"
+  },
+  {
+    "name": "nz_net_1895",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1895"
+  },
+  {
+    "name": "nz_net_1896",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1896"
+  },
+  {
+    "name": "nz_net_1897",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1897"
+  },
+  {
+    "name": "nz_net_1898",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1898"
+  },
+  {
+    "name": "nz_net_1899",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1899"
+  },
+  {
+    "name": "nz_net_1900",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1900"
+  },
+  {
+    "name": "nz_net_1901",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1901"
+  },
+  {
+    "name": "nz_net_1902",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1902"
+  },
+  {
+    "name": "nz_net_1903",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1903"
+  },
+  {
+    "name": "nz_net_1904",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1904"
+  },
+  {
+    "name": "nz_net_1905",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1905"
+  },
+  {
+    "name": "nz_net_1906",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1906"
+  },
+  {
+    "name": "nz_net_1907",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1907"
+  },
+  {
+    "name": "nz_net_1908",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1908"
+  },
+  {
+    "name": "nz_net_1909",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1909"
+  },
+  {
+    "name": "nz_net_1910",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1910"
+  },
+  {
+    "name": "nz_net_1911",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1911"
+  },
+  {
+    "name": "nz_net_1912",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1912"
+  },
+  {
+    "name": "nz_net_1913",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1913"
+  },
+  {
+    "name": "nz_net_1914",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1914"
+  },
+  {
+    "name": "nz_net_1915",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1915"
+  },
+  {
+    "name": "nz_net_1916",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1916"
+  },
+  {
+    "name": "nz_net_1917",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1917"
+  },
+  {
+    "name": "nz_net_1918",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1918"
+  },
+  {
+    "name": "nz_net_1919",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1919"
+  },
+  {
+    "name": "nz_net_1920",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1920"
+  },
+  {
+    "name": "nz_net_1921",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1921"
+  },
+  {
+    "name": "nz_net_1922",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1922"
+  },
+  {
+    "name": "nz_net_1923",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1923"
+  },
+  {
+    "name": "nz_net_1924",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1924"
+  },
+  {
+    "name": "nz_net_1925",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1925"
+  },
+  {
+    "name": "nz_net_1926",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1926"
+  },
+  {
+    "name": "nz_net_1927",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1927"
+  },
+  {
+    "name": "nz_net_1928",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1928"
+  },
+  {
+    "name": "nz_net_1929",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1929"
+  },
+  {
+    "name": "nz_net_1930",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1930"
+  },
+  {
+    "name": "nz_net_1931",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1931"
+  },
+  {
+    "name": "nz_net_1932",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1932"
+  },
+  {
+    "name": "nz_net_1933",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1933"
+  },
+  {
+    "name": "nz_net_1934",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1934"
+  },
+  {
+    "name": "nz_net_1935",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1935"
+  },
+  {
+    "name": "nz_net_1936",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1936"
+  },
+  {
+    "name": "nz_net_1937",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1937"
+  },
+  {
+    "name": "nz_net_1938",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1938"
+  },
+  {
+    "name": "nz_net_1939",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1939"
+  },
+  {
+    "name": "nz_net_1940",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1940"
+  },
+  {
+    "name": "nz_net_1941",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1941"
+  },
+  {
+    "name": "nz_net_1942",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1942"
+  },
+  {
+    "name": "nz_net_1943",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1943"
+  },
+  {
+    "name": "nz_net_1944",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1944"
+  },
+  {
+    "name": "nz_net_1945",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1945"
+  },
+  {
+    "name": "nz_net_1946",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1946"
+  },
+  {
+    "name": "nz_net_1947",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1947"
+  },
+  {
+    "name": "nz_net_1948",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1948"
+  },
+  {
+    "name": "nz_net_1949",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1949"
+  },
+  {
+    "name": "nz_net_1950",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1950"
+  },
+  {
+    "name": "nz_net_1951",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1951"
+  },
+  {
+    "name": "nz_net_1952",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1952"
+  },
+  {
+    "name": "nz_net_1953",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1953"
+  },
+  {
+    "name": "nz_net_1954",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1954"
+  },
+  {
+    "name": "nz_net_1955",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1955"
+  },
+  {
+    "name": "nz_net_1956",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1956"
+  },
+  {
+    "name": "nz_net_1957",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1957"
+  },
+  {
+    "name": "nz_net_1958",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1958"
+  },
+  {
+    "name": "nz_net_1959",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1959"
+  },
+  {
+    "name": "nz_net_1960",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1960"
+  },
+  {
+    "name": "nz_net_1961",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1961"
+  },
+  {
+    "name": "nz_net_1962",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1962"
+  },
+  {
+    "name": "nz_net_1963",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1963"
+  },
+  {
+    "name": "nz_net_1964",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1964"
+  },
+  {
+    "name": "nz_net_1965",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1965"
+  },
+  {
+    "name": "nz_net_1966",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1966"
+  },
+  {
+    "name": "nz_net_1967",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1967"
+  },
+  {
+    "name": "nz_net_1968",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1968"
+  },
+  {
+    "name": "nz_net_1969",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1969"
+  },
+  {
+    "name": "nz_net_1970",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1970"
+  },
+  {
+    "name": "nz_net_1971",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1971"
+  },
+  {
+    "name": "nz_net_1972",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1972"
+  },
+  {
+    "name": "nz_net_1973",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1973"
+  },
+  {
+    "name": "nz_net_1974",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1974"
+  },
+  {
+    "name": "nz_net_1975",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1975"
+  },
+  {
+    "name": "nz_net_1976",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1976"
+  },
+  {
+    "name": "nz_net_1977",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1977"
+  },
+  {
+    "name": "nz_net_1978",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1978"
+  },
+  {
+    "name": "nz_net_1979",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1979"
+  },
+  {
+    "name": "nz_net_1980",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1980"
+  },
+  {
+    "name": "nz_net_1981",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1981"
+  },
+  {
+    "name": "nz_net_1982",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1982"
+  },
+  {
+    "name": "nz_net_1983",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1983"
+  },
+  {
+    "name": "nz_net_1984",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1984"
+  },
+  {
+    "name": "nz_net_1985",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1985"
+  },
+  {
+    "name": "nz_net_1986",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1986"
+  },
+  {
+    "name": "nz_net_1987",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1987"
+  },
+  {
+    "name": "nz_net_1988",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1988"
+  },
+  {
+    "name": "nz_net_1989",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1989"
+  },
+  {
+    "name": "nz_net_1990",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1990"
+  },
+  {
+    "name": "nz_net_1991",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1991"
+  },
+  {
+    "name": "nz_net_1992",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1992"
+  },
+  {
+    "name": "nz_net_1993",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1993"
+  },
+  {
+    "name": "nz_net_1994",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1994"
+  },
+  {
+    "name": "nz_net_1995",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1995"
+  },
+  {
+    "name": "nz_net_1996",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1996"
+  },
+  {
+    "name": "nz_net_1997",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1997"
+  },
+  {
+    "name": "nz_net_1998",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1998"
+  },
+  {
+    "name": "nz_net_1999",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_1999"
+  },
+  {
+    "name": "nz_net_2000",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2000"
+  },
+  {
+    "name": "nz_net_2001",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2001"
+  },
+  {
+    "name": "nz_net_2002",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2002"
+  },
+  {
+    "name": "nz_net_2003",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2003"
+  },
+  {
+    "name": "nz_net_2004",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2004"
+  },
+  {
+    "name": "nz_net_2005",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2005"
+  },
+  {
+    "name": "nz_net_2006",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2006"
+  },
+  {
+    "name": "nz_net_2007",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2007"
+  },
+  {
+    "name": "nz_net_2008",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2008"
+  },
+  {
+    "name": "nz_net_2009",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2009"
+  },
+  {
+    "name": "nz_net_2010",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2010"
+  },
+  {
+    "name": "nz_net_2011",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2011"
+  },
+  {
+    "name": "nz_net_2012",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2012"
+  },
+  {
+    "name": "nz_net_2013",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2013"
+  },
+  {
+    "name": "nz_net_2014",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2014"
+  },
+  {
+    "name": "nz_net_2015",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2015"
+  },
+  {
+    "name": "nz_net_2016",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2016"
+  },
+  {
+    "name": "nz_net_2017",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2017"
+  },
+  {
+    "name": "nz_net_2018",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2018"
+  },
+  {
+    "name": "nz_net_2020",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2020"
+  },
+  {
+    "name": "nz_net_2022",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_2022"
+  },
+  {
+    "name": "nz_net_20992_20993_20994_20995",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_20992_20993_20994_20995"
+  },
+  {
+    "name": "nz_net_21008_21009_21010_21011_21012_21013_21014_21015",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21008_21009_21010_21011_21012_21013_21014_21015"
+  },
+  {
+    "name": "nz_net_21024_21025_21026_21027_21028_21029_21030_21031_21032",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21024_21025_21026_21027_21028_21029_21030_21031_21032"
+  },
+  {
+    "name": "nz_net_21040_21041_21042_21043_21044_21045_21046",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21040_21041_21042_21043_21044_21045_21046"
+  },
+  {
+    "name": "nz_net_21056_21057_21058_21059_21060_21061_21062_21063_21064",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21056_21057_21058_21059_21060_21061_21062_21063_21064"
+  },
+  {
+    "name": "nz_net_21072_21073_21074_21075_21076_21077_21078_21079_21080",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21072_21073_21074_21075_21076_21077_21078_21079_21080"
+  },
+  {
+    "name": "nz_net_21088_21089_21090_21091_21092_21093",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21088_21089_21090_21091_21092_21093"
+  },
+  {
+    "name": "nz_net_21104_21105_21106_21107_21108_21109",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21104_21105_21106_21107_21108_21109"
+  },
+  {
+    "name": "nz_net_21136_21137_21138_21139_21140_21141_21142",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21136_21137_21138_21139_21140_21141_21142"
+  },
+  {
+    "name": "nz_net_21152_21153_21154_21155_21156_21157",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21152_21153_21154_21155_21156_21157"
+  },
+  {
+    "name": "nz_net_21168_21169_21170_21171_21172_21173",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21168_21169_21170_21171_21172_21173"
+  },
+  {
+    "name": "nz_net_21184_21185_21186_21187_21188_21189",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21184_21185_21186_21187_21188_21189"
+  },
+  {
+    "name": "nz_net_21200_21201_21202_21203_21204_21205_21206",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21200_21201_21202_21203_21204_21205_21206"
+  },
+  {
+    "name": "nz_net_21216_21217_21218_21219_21220_21221_21222",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21216_21217_21218_21219_21220_21221_21222"
+  },
+  {
+    "name": "nz_net_21232_21238",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21232_21238"
+  },
+  {
+    "name": "nz_net_21233_21237",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21233_21237"
+  },
+  {
+    "name": "nz_net_21234_21235_21240",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21234_21235_21240"
+  },
+  {
+    "name": "nz_net_21236_21239",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21236_21239"
+  },
+  {
+    "name": "nz_net_21248_21249_21250_21251_21252_21253",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21248_21249_21250_21251_21252_21253"
+  },
+  {
+    "name": "nz_net_21264_21265_21266_21267_21268_21269_21270_21271",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21264_21265_21266_21267_21268_21269_21270_21271"
+  },
+  {
+    "name": "nz_net_21280_21281_21282_21283_21284_21285_21286_21287",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21280_21281_21282_21283_21284_21285_21286_21287"
+  },
+  {
+    "name": "nz_net_21296_21297_21298_21299_21300_21301_21302_21303_21304",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21296_21297_21298_21299_21300_21301_21302_21303_21304"
+  },
+  {
+    "name": "nz_net_21312_21313_21314_21315_21316_21317_21318_21319_21320",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21312_21313_21314_21315_21316_21317_21318_21319_21320"
+  },
+  {
+    "name": "nz_net_21328_21329_21330",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21328_21329_21330"
+  },
+  {
+    "name": "nz_net_21344_21345_21346_21347_21348",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21344_21345_21346_21347_21348"
+  },
+  {
+    "name": "nz_net_21360_21361_21362_21363_21364",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_21360_21361_21362_21363_21364"
+  },
+  {
+    "name": "nz_net_24576",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24576"
+  },
+  {
+    "name": "nz_net_24577",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24577"
+  },
+  {
+    "name": "nz_net_24578",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24578"
+  },
+  {
+    "name": "nz_net_24579",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24579"
+  },
+  {
+    "name": "nz_net_24580",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24580"
+  },
+  {
+    "name": "nz_net_24581",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24581"
+  },
+  {
+    "name": "nz_net_24582",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24582"
+  },
+  {
+    "name": "nz_net_24583",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24583"
+  },
+  {
+    "name": "nz_net_24584",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24584"
+  },
+  {
+    "name": "nz_net_24585",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24585"
+  },
+  {
+    "name": "nz_net_24586",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24586"
+  },
+  {
+    "name": "nz_net_24587",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24587"
+  },
+  {
+    "name": "nz_net_24588",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24588"
+  },
+  {
+    "name": "nz_net_24589",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24589"
+  },
+  {
+    "name": "nz_net_24590",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24590"
+  },
+  {
+    "name": "nz_net_24591",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24591"
+  },
+  {
+    "name": "nz_net_24592",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24592"
+  },
+  {
+    "name": "nz_net_24593",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24593"
+  },
+  {
+    "name": "nz_net_24594",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24594"
+  },
+  {
+    "name": "nz_net_24595",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24595"
+  },
+  {
+    "name": "nz_net_24596",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24596"
+  },
+  {
+    "name": "nz_net_24597",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24597"
+  },
+  {
+    "name": "nz_net_24598",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24598"
+  },
+  {
+    "name": "nz_net_24599",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24599"
+  },
+  {
+    "name": "nz_net_24600",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24600"
+  },
+  {
+    "name": "nz_net_24601",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24601"
+  },
+  {
+    "name": "nz_net_24602",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24602"
+  },
+  {
+    "name": "nz_net_24603",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24603"
+  },
+  {
+    "name": "nz_net_24604",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24604"
+  },
+  {
+    "name": "nz_net_24605",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24605"
+  },
+  {
+    "name": "nz_net_24606",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24606"
+  },
+  {
+    "name": "nz_net_24607",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24607"
+  },
+  {
+    "name": "nz_net_24608",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24608"
+  },
+  {
+    "name": "nz_net_24609",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24609"
+  },
+  {
+    "name": "nz_net_24610",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24610"
+  },
+  {
+    "name": "nz_net_24611",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24611"
+  },
+  {
+    "name": "nz_net_24612",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24612"
+  },
+  {
+    "name": "nz_net_24613",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24613"
+  },
+  {
+    "name": "nz_net_24614",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24614"
+  },
+  {
+    "name": "nz_net_24615",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24615"
+  },
+  {
+    "name": "nz_net_24616",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24616"
+  },
+  {
+    "name": "nz_net_24617",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24617"
+  },
+  {
+    "name": "nz_net_24618",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24618"
+  },
+  {
+    "name": "nz_net_24619",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24619"
+  },
+  {
+    "name": "nz_net_24620",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24620"
+  },
+  {
+    "name": "nz_net_24621",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24621"
+  },
+  {
+    "name": "nz_net_24622",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24622"
+  },
+  {
+    "name": "nz_net_24623",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24623"
+  },
+  {
+    "name": "nz_net_24624",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24624"
+  },
+  {
+    "name": "nz_net_24625",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24625"
+  },
+  {
+    "name": "nz_net_24626",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24626"
+  },
+  {
+    "name": "nz_net_24627",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24627"
+  },
+  {
+    "name": "nz_net_24628",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24628"
+  },
+  {
+    "name": "nz_net_24629",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24629"
+  },
+  {
+    "name": "nz_net_24630",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24630"
+  },
+  {
+    "name": "nz_net_24631",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24631"
+  },
+  {
+    "name": "nz_net_24632",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24632"
+  },
+  {
+    "name": "nz_net_24633",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24633"
+  },
+  {
+    "name": "nz_net_24634",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24634"
+  },
+  {
+    "name": "nz_net_24635",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24635"
+  },
+  {
+    "name": "nz_net_24636",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24636"
+  },
+  {
+    "name": "nz_net_24637",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24637"
+  },
+  {
+    "name": "nz_net_24638",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24638"
+  },
+  {
+    "name": "nz_net_24639",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24639"
+  },
+  {
+    "name": "nz_net_24640",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24640"
+  },
+  {
+    "name": "nz_net_24641",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24641"
+  },
+  {
+    "name": "nz_net_24642",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24642"
+  },
+  {
+    "name": "nz_net_24643",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24643"
+  },
+  {
+    "name": "nz_net_24644",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24644"
+  },
+  {
+    "name": "nz_net_24645",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24645"
+  },
+  {
+    "name": "nz_net_24646",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24646"
+  },
+  {
+    "name": "nz_net_24647",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24647"
+  },
+  {
+    "name": "nz_net_24648",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24648"
+  },
+  {
+    "name": "nz_net_24649",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24649"
+  },
+  {
+    "name": "nz_net_24650",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24650"
+  },
+  {
+    "name": "nz_net_24651",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24651"
+  },
+  {
+    "name": "nz_net_24652",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24652"
+  },
+  {
+    "name": "nz_net_24653",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24653"
+  },
+  {
+    "name": "nz_net_24654",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24654"
+  },
+  {
+    "name": "nz_net_24655",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24655"
+  },
+  {
+    "name": "nz_net_24656",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24656"
+  },
+  {
+    "name": "nz_net_24657",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24657"
+  },
+  {
+    "name": "nz_net_24658",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24658"
+  },
+  {
+    "name": "nz_net_24659",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24659"
+  },
+  {
+    "name": "nz_net_24660",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24660"
+  },
+  {
+    "name": "nz_net_24661",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24661"
+  },
+  {
+    "name": "nz_net_24662",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24662"
+  },
+  {
+    "name": "nz_net_24663",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24663"
+  },
+  {
+    "name": "nz_net_24664",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24664"
+  },
+  {
+    "name": "nz_net_24665",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24665"
+  },
+  {
+    "name": "nz_net_24666",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24666"
+  },
+  {
+    "name": "nz_net_24667",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24667"
+  },
+  {
+    "name": "nz_net_24668",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24668"
+  },
+  {
+    "name": "nz_net_24669",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24669"
+  },
+  {
+    "name": "nz_net_24670",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24670"
+  },
+  {
+    "name": "nz_net_24671",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_24671"
+  },
+  {
+    "name": "nz_net_340",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_340"
+  },
+  {
+    "name": "nz_net_341",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_341"
+  },
+  {
+    "name": "nz_net_342",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_342"
+  },
+  {
+    "name": "nz_net_343",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_343"
+  },
+  {
+    "name": "nz_net_344",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_344"
+  },
+  {
+    "name": "nz_net_345",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_345"
+  },
+  {
+    "name": "nz_net_346",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_346"
+  },
+  {
+    "name": "nz_net_347",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_347"
+  },
+  {
+    "name": "nz_net_348",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_348"
+  },
+  {
+    "name": "nz_net_349",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_349"
+  },
+  {
+    "name": "nz_net_350",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_350"
+  },
+  {
+    "name": "nz_net_351",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_351"
+  },
+  {
+    "name": "nz_net_352",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_352"
+  },
+  {
+    "name": "nz_net_353",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_353"
+  },
+  {
+    "name": "nz_net_354",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_354"
+  },
+  {
+    "name": "nz_net_355",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_355"
+  },
+  {
+    "name": "nz_net_356",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_356"
+  },
+  {
+    "name": "nz_net_357",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_357"
+  },
+  {
+    "name": "nz_net_358",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_358"
+  },
+  {
+    "name": "nz_net_359",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_359"
+  },
+  {
+    "name": "nz_net_360",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_360"
+  },
+  {
+    "name": "nz_net_361",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_361"
+  },
+  {
+    "name": "nz_net_362",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_362"
+  },
+  {
+    "name": "nz_net_363",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_363"
+  },
+  {
+    "name": "nz_net_364",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_364"
+  },
+  {
+    "name": "nz_net_365",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_365"
+  },
+  {
+    "name": "nz_net_366",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_366"
+  },
+  {
+    "name": "nz_net_367",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_367"
+  },
+  {
+    "name": "nz_net_368",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_368"
+  },
+  {
+    "name": "nz_net_369",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_369"
+  },
+  {
+    "name": "nz_net_370",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_370"
+  },
+  {
+    "name": "nz_net_371",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_371"
+  },
+  {
+    "name": "nz_net_372",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_372"
+  },
+  {
+    "name": "nz_net_373",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_373"
+  },
+  {
+    "name": "nz_net_374",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_374"
+  },
+  {
+    "name": "nz_net_375",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_375"
+  },
+  {
+    "name": "nz_net_376",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_376"
+  },
+  {
+    "name": "nz_net_377",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_377"
+  },
+  {
+    "name": "nz_net_378",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_378"
+  },
+  {
+    "name": "nz_net_379",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_379"
+  },
+  {
+    "name": "nz_net_380",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_380"
+  },
+  {
+    "name": "nz_net_381",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_381"
+  },
+  {
+    "name": "nz_net_382",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_382"
+  },
+  {
+    "name": "nz_net_383",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_383"
+  },
+  {
+    "name": "nz_net_384",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_384"
+  },
+  {
+    "name": "nz_net_385",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_385"
+  },
+  {
+    "name": "nz_net_386",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_386"
+  },
+  {
+    "name": "nz_net_387",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_387"
+  },
+  {
+    "name": "nz_net_388",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_388"
+  },
+  {
+    "name": "nz_net_389",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_389"
+  },
+  {
+    "name": "nz_net_390",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_390"
+  },
+  {
+    "name": "nz_net_391",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_391"
+  },
+  {
+    "name": "nz_net_392",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_392"
+  },
+  {
+    "name": "nz_net_393",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_393"
+  },
+  {
+    "name": "nz_net_394",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_394"
+  },
+  {
+    "name": "nz_net_395",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_395"
+  },
+  {
+    "name": "nz_net_396",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_396"
+  },
+  {
+    "name": "nz_net_397",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_397"
+  },
+  {
+    "name": "nz_net_398",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_398"
+  },
+  {
+    "name": "nz_net_399",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_399"
+  },
+  {
+    "name": "nz_net_400",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_400"
+  },
+  {
+    "name": "nz_net_401",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_401"
+  },
+  {
+    "name": "nz_net_402",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_402"
+  },
+  {
+    "name": "nz_net_403",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_403"
+  },
+  {
+    "name": "nz_net_404",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_404"
+  },
+  {
+    "name": "nz_net_405",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_405"
+  },
+  {
+    "name": "nz_net_406",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_406"
+  },
+  {
+    "name": "nz_net_407",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_407"
+  },
+  {
+    "name": "nz_net_408",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_408"
+  },
+  {
+    "name": "nz_net_409",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_409"
+  },
+  {
+    "name": "nz_net_410",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_410"
+  },
+  {
+    "name": "nz_net_411",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_411"
+  },
+  {
+    "name": "nz_net_412",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_412"
+  },
+  {
+    "name": "nz_net_413",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_413"
+  },
+  {
+    "name": "nz_net_414",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_414"
+  },
+  {
+    "name": "nz_net_415",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_415"
+  },
+  {
+    "name": "nz_net_416",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_416"
+  },
+  {
+    "name": "nz_net_417",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_417"
+  },
+  {
+    "name": "nz_net_418",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_418"
+  },
+  {
+    "name": "nz_net_419",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_419"
+  },
+  {
+    "name": "nz_net_420",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_420"
+  },
+  {
+    "name": "nz_net_421",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_421"
+  },
+  {
+    "name": "nz_net_422",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_422"
+  },
+  {
+    "name": "nz_net_423",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_423"
+  },
+  {
+    "name": "nz_net_424",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_424"
+  },
+  {
+    "name": "nz_net_425",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_425"
+  },
+  {
+    "name": "nz_net_426",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_426"
+  },
+  {
+    "name": "nz_net_427",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_427"
+  },
+  {
+    "name": "nz_net_428",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_428"
+  },
+  {
+    "name": "nz_net_429",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_429"
+  },
+  {
+    "name": "nz_net_430",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_430"
+  },
+  {
+    "name": "nz_net_431",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_431"
+  },
+  {
+    "name": "nz_net_432",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_432"
+  },
+  {
+    "name": "nz_net_433",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_433"
+  },
+  {
+    "name": "nz_net_434",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_434"
+  },
+  {
+    "name": "nz_net_435",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_435"
+  },
+  {
+    "name": "nz_net_436",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_436"
+  },
+  {
+    "name": "nz_net_437",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_437"
+  },
+  {
+    "name": "nz_net_438",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_438"
+  },
+  {
+    "name": "nz_net_439",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_439"
+  },
+  {
+    "name": "nz_net_440",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_440"
+  },
+  {
+    "name": "nz_net_441",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_441"
+  },
+  {
+    "name": "nz_net_442",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_442"
+  },
+  {
+    "name": "nz_net_443",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_443"
+  },
+  {
+    "name": "nz_net_444",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_444"
+  },
+  {
+    "name": "nz_net_445",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_445"
+  },
+  {
+    "name": "nz_net_446",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_446"
+  },
+  {
+    "name": "nz_net_447",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_447"
+  },
+  {
+    "name": "nz_net_448",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_448"
+  },
+  {
+    "name": "nz_net_449",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_449"
+  },
+  {
+    "name": "nz_net_450",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_450"
+  },
+  {
+    "name": "nz_net_451",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_451"
+  },
+  {
+    "name": "nz_net_452",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_452"
+  },
+  {
+    "name": "nz_net_453",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_453"
+  },
+  {
+    "name": "nz_net_454",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_454"
+  },
+  {
+    "name": "nz_net_455",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_455"
+  },
+  {
+    "name": "nz_net_456",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_456"
+  },
+  {
+    "name": "nz_net_457",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_457"
+  },
+  {
+    "name": "nz_net_458",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_458"
+  },
+  {
+    "name": "nz_net_459",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_459"
+  },
+  {
+    "name": "nz_net_460",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_460"
+  },
+  {
+    "name": "nz_net_461",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_461"
+  },
+  {
+    "name": "nz_net_462",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_462"
+  },
+  {
+    "name": "nz_net_463",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_463"
+  },
+  {
+    "name": "nz_net_464",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_464"
+  },
+  {
+    "name": "nz_net_465",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_465"
+  },
+  {
+    "name": "nz_net_466",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_466"
+  },
+  {
+    "name": "nz_net_467",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_467"
+  },
+  {
+    "name": "nz_net_468",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_468"
+  },
+  {
+    "name": "nz_net_469",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_469"
+  },
+  {
+    "name": "nz_net_470",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_470"
+  },
+  {
+    "name": "nz_net_471",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_471"
+  },
+  {
+    "name": "nz_net_472",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_472"
+  },
+  {
+    "name": "nz_net_473",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_473"
+  },
+  {
+    "name": "nz_net_474",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_474"
+  },
+  {
+    "name": "nz_net_475",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_475"
+  },
+  {
+    "name": "nz_net_476",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_476"
+  },
+  {
+    "name": "nz_net_477",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_477"
+  },
+  {
+    "name": "nz_net_478",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_478"
+  },
+  {
+    "name": "nz_net_479",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_479"
+  },
+  {
+    "name": "nz_net_480",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_480"
+  },
+  {
+    "name": "nz_net_481",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_481"
+  },
+  {
+    "name": "nz_net_482",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_482"
+  },
+  {
+    "name": "nz_net_483",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_483"
+  },
+  {
+    "name": "nz_net_484",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_484"
+  },
+  {
+    "name": "nz_net_485",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_485"
+  },
+  {
+    "name": "nz_net_486",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_486"
+  },
+  {
+    "name": "nz_net_487",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_487"
+  },
+  {
+    "name": "nz_net_488",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_488"
+  },
+  {
+    "name": "nz_net_489",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_489"
+  },
+  {
+    "name": "nz_net_490",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_490"
+  },
+  {
+    "name": "nz_net_491",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_491"
+  },
+  {
+    "name": "nz_net_492",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_492"
+  },
+  {
+    "name": "nz_net_493",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_493"
+  },
+  {
+    "name": "nz_net_494",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_494"
+  },
+  {
+    "name": "nz_net_495",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_495"
+  },
+  {
+    "name": "nz_net_496",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_496"
+  },
+  {
+    "name": "nz_net_497",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_497"
+  },
+  {
+    "name": "nz_net_498",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_498"
+  },
+  {
+    "name": "nz_net_499",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_499"
+  },
+  {
+    "name": "nz_net_500",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_500"
+  },
+  {
+    "name": "nz_net_501",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_501"
+  },
+  {
+    "name": "nz_net_502",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_502"
+  },
+  {
+    "name": "nz_net_503",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_503"
+  },
+  {
+    "name": "nz_net_504",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_504"
+  },
+  {
+    "name": "nz_net_505",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_505"
+  },
+  {
+    "name": "nz_net_506",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_506"
+  },
+  {
+    "name": "nz_net_507",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_507"
+  },
+  {
+    "name": "nz_net_508",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_508"
+  },
+  {
+    "name": "nz_net_509",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_509"
+  },
+  {
+    "name": "nz_net_510",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_510"
+  },
+  {
+    "name": "nz_net_511",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_511"
+  },
+  {
+    "name": "nz_net_512",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_512"
+  },
+  {
+    "name": "nz_net_513",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_513"
+  },
+  {
+    "name": "nz_net_514",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_514"
+  },
+  {
+    "name": "nz_net_515",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_515"
+  },
+  {
+    "name": "nz_net_516",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_516"
+  },
+  {
+    "name": "nz_net_517",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_517"
+  },
+  {
+    "name": "nz_net_518",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_518"
+  },
+  {
+    "name": "nz_net_519",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_519"
+  },
+  {
+    "name": "nz_net_520",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_520"
+  },
+  {
+    "name": "nz_net_521",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_521"
+  },
+  {
+    "name": "nz_net_522",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_522"
+  },
+  {
+    "name": "nz_net_560",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_560"
+  },
+  {
+    "name": "nz_net_561",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_561"
+  },
+  {
+    "name": "nz_net_562",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_562"
+  },
+  {
+    "name": "nz_net_564",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_564"
+  },
+  {
+    "name": "nz_net_565",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_565"
+  },
+  {
+    "name": "nz_net_566",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_566"
+  },
+  {
+    "name": "nz_net_567",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_567"
+  },
+  {
+    "name": "nz_net_568",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_568"
+  },
+  {
+    "name": "nz_net_569",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_569"
+  },
+  {
+    "name": "nz_net_570",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_570"
+  },
+  {
+    "name": "nz_net_571",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_571"
+  },
+  {
+    "name": "nz_net_573",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_573"
+  },
+  {
+    "name": "nz_net_574",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_574"
+  },
+  {
+    "name": "nz_net_575",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_575"
+  },
+  {
+    "name": "nz_net_576",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_576"
+  },
+  {
+    "name": "nz_net_577",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_577"
+  },
+  {
+    "name": "nz_net_578",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_578"
+  },
+  {
+    "name": "nz_net_579",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_579"
+  },
+  {
+    "name": "nz_net_580",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_580"
+  },
+  {
+    "name": "nz_net_581",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_581"
+  },
+  {
+    "name": "nz_net_583",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_583"
+  },
+  {
+    "name": "nz_net_588",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_588"
+  },
+  {
+    "name": "nz_net_590",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_590"
+  },
+  {
+    "name": "nz_net_592",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_592"
+  },
+  {
+    "name": "nz_net_594",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_594"
+  },
+  {
+    "name": "nz_net_596",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_596"
+  },
+  {
+    "name": "nz_net_597",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_597"
+  },
+  {
+    "name": "nz_net_598",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_598"
+  },
+  {
+    "name": "nz_net_601",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_601"
+  },
+  {
+    "name": "nz_net_602",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_602"
+  },
+  {
+    "name": "nz_net_603",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_603"
+  },
+  {
+    "name": "nz_net_604",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_604"
+  },
+  {
+    "name": "nz_net_605",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_605"
+  },
+  {
+    "name": "nz_net_606",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_606"
+  },
+  {
+    "name": "nz_net_607",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_607"
+  },
+  {
+    "name": "nz_net_608",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_608"
+  },
+  {
+    "name": "nz_net_609",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_609"
+  },
+  {
+    "name": "nz_net_622",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_622"
+  },
+  {
+    "name": "nz_net_623",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_623"
+  },
+  {
+    "name": "nz_net_624",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_624"
+  },
+  {
+    "name": "nz_net_625",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_625"
+  },
+  {
+    "name": "nz_net_626",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_626"
+  },
+  {
+    "name": "nz_net_655",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_655"
+  },
+  {
+    "name": "nz_net_658",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_658"
+  },
+  {
+    "name": "nz_net_659",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_659"
+  },
+  {
+    "name": "nz_net_660",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_660"
+  },
+  {
+    "name": "nz_net_661",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_661"
+  },
+  {
+    "name": "nz_net_662",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_662"
+  },
+  {
+    "name": "nz_net_663",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_663"
+  },
+  {
+    "name": "nz_net_664",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_664"
+  },
+  {
+    "name": "nz_net_665",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_665"
+  },
+  {
+    "name": "nz_net_666",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_666"
+  },
+  {
+    "name": "nz_net_667",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_667"
+  },
+  {
+    "name": "nz_net_668",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_668"
+  },
+  {
+    "name": "nz_net_675",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_675"
+  },
+  {
+    "name": "nz_net_677",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_677"
+  },
+  {
+    "name": "nz_net_678",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_678"
+  },
+  {
+    "name": "nz_net_679",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_679"
+  },
+  {
+    "name": "nz_net_680",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_680"
+  },
+  {
+    "name": "nz_net_681",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_681"
+  },
+  {
+    "name": "nz_net_682",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_682"
+  },
+  {
+    "name": "nz_net_683",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_683"
+  },
+  {
+    "name": "nz_net_684",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_684"
+  },
+  {
+    "name": "nz_net_685",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_685"
+  },
+  {
+    "name": "nz_net_686",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_686"
+  },
+  {
+    "name": "nz_net_687",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_687"
+  },
+  {
+    "name": "nz_net_689",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_689"
+  },
+  {
+    "name": "nz_net_691",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_691"
+  },
+  {
+    "name": "nz_net_692",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_692"
+  },
+  {
+    "name": "nz_net_693",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_693"
+  },
+  {
+    "name": "nz_net_694",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_694"
+  },
+  {
+    "name": "nz_net_696",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_696"
+  },
+  {
+    "name": "nz_net_697",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_697"
+  },
+  {
+    "name": "nz_net_698",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_698"
+  },
+  {
+    "name": "nz_net_699",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_699"
+  },
+  {
+    "name": "nz_net_723",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_723"
+  },
+  {
+    "name": "nz_net_726",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_726"
+  },
+  {
+    "name": "nz_net_727",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_727"
+  },
+  {
+    "name": "nz_net_732",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_732"
+  },
+  {
+    "name": "nz_net_734",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_734"
+  },
+  {
+    "name": "nz_net_740",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_740"
+  },
+  {
+    "name": "nz_net_744",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_744"
+  },
+  {
+    "name": "nz_net_750",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_750"
+  },
+  {
+    "name": "nz_net_751",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_751"
+  },
+  {
+    "name": "nz_net_752",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_752"
+  },
+  {
+    "name": "nz_net_753",
+    "type": "toggle",
+    "initial_active_state": true,
+    "codes": "nz_net_753"
+  }
+]

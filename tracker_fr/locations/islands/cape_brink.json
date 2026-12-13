@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Cape Brink",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Cape Brink/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Islands/Cape Brink/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Cape Brink/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Cape Brink/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Cape Brink/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cape_brink",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Across Pond",
+        "sections": [
+          {
+            "ref": "Islands/Cape Brink/Hidden Item Across Pond",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cape_brink",
+            "x": 264,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Behind House",
+        "sections": [
+          {
+            "ref": "Islands/Cape Brink/Hidden Item Behind House",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cape_brink",
+            "x": 248,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Starter Tutor's House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Cape Brink/Starter Tutor's House Entrance",
+            "name": "Entrée · Starter Tutor's House (Starter Tutor's House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cape_brink",
+            "shape": "diamond",
+            "x": 200,
+            "y": 264
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Starter Tutor's House",
+    "children": [
+      {
+        "name": "Starter Tutor's House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Cape Brink/Starter Tutor's House Exit",
+            "name": "Sortie · Starter Tutor's House (Starter Tutor's House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "starter_tutors_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

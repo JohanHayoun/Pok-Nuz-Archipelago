@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Two Island Town",
+    "children": [
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/Unlock Fly Destination",
+            "name": "Débloquer la destination de Vol (Unlock Fly Destination)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Center",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/PC Item",
+            "name": "Objet du PC (PC Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "x": 344,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Item Behind Cuttable Tree",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/Item Behind Cuttable Tree",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "x": 632,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Market Stall Clerk",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/Buy Fresh Water (Event)",
+            "name": "Acheter · Eau Fraîche · événement (Fresh Water (Event)) (Buy Fresh Water (Event))"
+          },
+          {
+            "ref": "Islands/Two Island Town/Buy Soda Pop (Event)",
+            "name": "Acheter · Soda Cool · événement (Soda Pop (Event)) (Buy Soda Pop (Event))"
+          },
+          {
+            "ref": "Islands/Two Island Town/Buy Lemonade (Event)",
+            "name": "Acheter · Limonade · événement (Lemonade (Event)) (Buy Lemonade (Event))"
+          },
+          {
+            "ref": "Islands/Two Island Town/Market Stall Initial Items",
+            "name": "Étal du marché · stock initial (Market Stall Initial Items)"
+          },
+          {
+            "ref": "Islands/Two Island Town/Market Stall First Expansion Items",
+            "name": "Étal du marché · 1er agrandissement (Market Stall First Expansion Items)"
+          },
+          {
+            "ref": "Islands/Two Island Town/Market Stall Second Expansion Items",
+            "name": "Étal du marché · 2e agrandissement (Market Stall Second Expansion Items)"
+          },
+          {
+            "ref": "Islands/Two Island Town/Market Stall Third Expansion Items",
+            "name": "Étal du marché · 3e agrandissement (Market Stall Third Expansion Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "x": 456,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Beauty",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/Beauty Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "x": 488,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Two Island Game Corner",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/Deliver Meteorite (Event)",
+            "name": "Livrer la Météorite · événement (Deliver Meteorite (Event))"
+          },
+          {
+            "ref": "Islands/Two Island Town/Lostelle's Dad Gift",
+            "name": "Cadeau · Lostelle's Dad (Lostelle's Dad Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "x": 632,
+            "y": 152,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Two Island Game Corner Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Two Island Game Corner Entrance",
+            "name": "Entrée · Two Island Game Corner (Two Island Game Corner Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "shape": "diamond",
+            "x": 632,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Move Maniac's House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Move Maniac's House Entrance",
+            "name": "Entrée · Move Maniac's House (Move Maniac's House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "shape": "diamond",
+            "x": 536,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Two Island Harbor Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Two Island Harbor Entrance",
+            "name": "Entrée · Two Island Harbor (Two Island Harbor Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "shape": "diamond",
+            "x": 168,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Two Island Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Two Island Pokemon Center Entrance",
+            "name": "Entrée · Two Island Pokemon Center (Two Island Pokemon Center Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island",
+            "shape": "diamond",
+            "x": 344,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Two Island Pokémon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/PC Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island_pokemon_center_1f",
+            "x": 184,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Two Island Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Two Island Pokemon Center 1F Exit",
+            "name": "Sortie · Two Island Pokemon Center 1F (Two Island Pokemon Center 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Two Island Game Corner",
+    "children": [
+      {
+        "name": "Lostelle's Dad",
+        "sections": [
+          {
+            "ref": "Islands/Two Island Town/Deliver Meteorite (Event)",
+            "name": "Livrer la Météorite · événement (Deliver Meteorite (Event))"
+          },
+          {
+            "ref": "Islands/Two Island Town/Lostelle's Dad Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island_game_corner",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Two Island Game Corner Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Two Island Game Corner Exit",
+            "name": "Sortie · Two Island Game Corner (Two Island Game Corner Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island_game_corner",
+            "shape": "diamond",
+            "x": 88,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Move Maniac's House",
+    "children": [
+      {
+        "name": "Move Maniac's House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Move Maniac's House Exit",
+            "name": "Sortie · Move Maniac's House (Move Maniac's House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island_move_maniacs_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Two Island Harbor",
+    "children": [
+      {
+        "name": "Two Island Harbor Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Two Island Town/Two Island Harbor Exit",
+            "name": "Sortie · Two Island Harbor (Two Island Harbor Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "two_island_harbor",
+            "shape": "diamond",
+            "x": 136,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  }
+]

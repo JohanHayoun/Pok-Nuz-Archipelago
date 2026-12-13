@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Route 6",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Routes/Route 6/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Routes/Route 6/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 6/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 6/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Northwest Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Northwest Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Northeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Northeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 312,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Elijah",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Bug Catcher Elijah Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32823"
+            ],
+            "access_rules": [
+              "^$location_access|Route 6 - Bug Catcher Keigo Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 328,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Keigo",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Bug Catcher Keigo Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32823"
+            ],
+            "access_rules": [
+              "^$location_access|Route 6 - Bug Catcher Keigo Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 56,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Camper Jeff",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Camper Jeff Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 6/Camper Jeff Rematch Reward",
+            "name": "Récompense de revanche (Rematch Reward)"
+          },
+          {
+            "ref": "Routes/Route 6/Camper Jeff Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "ref": "Routes/Route 6/Camper Jeff Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32823"
+            ],
+            "access_rules": [
+              "^$location_access|Route 6 - Camper Ricky Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 216,
+            "y": 536
+          }
+        ]
+      },
+      {
+        "name": "Camper Ricky",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Camper Ricky Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 6/Camper Ricky Rematch Reward",
+            "name": "Récompense de revanche (Rematch Reward)"
+          },
+          {
+            "ref": "Routes/Route 6/Camper Ricky Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "ref": "Routes/Route 6/Camper Ricky Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32823"
+            ],
+            "access_rules": [
+              "^$location_access|Route 6 - Camper Ricky Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 200,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Isabelle",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Picnicker Isabelle Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 6/Picnicker Isabelle Rematch Reward",
+            "name": "Récompense de revanche (Rematch Reward)"
+          },
+          {
+            "ref": "Routes/Route 6/Picnicker Isabelle Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "ref": "Routes/Route 6/Picnicker Isabelle Rematch Reward (6 Badges-Gyms)",
+            "name": "Récompense de revanche (6 badges ou Arènes) (Rematch Reward (6 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32823"
+            ],
+            "access_rules": [
+              "^$location_access|Route 6 - Picnicker Nancy Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 216,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Nancy",
+        "sections": [
+          {
+            "ref": "Routes/Route 6/Picnicker Nancy Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32823"
+            ],
+            "access_rules": [
+              "^$location_access|Route 6 - Picnicker Nancy Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "x": 216,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Route 6 Gate South Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 6/Route 6 Gate South Entrance",
+            "name": "Entrée · Route 6 Gate South (Route 6 Gate South Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "shape": "diamond",
+            "x": 208,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Underground Path South Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 6/Underground Path South Entrance",
+            "name": "Entrée · Underground Path South (Underground Path South Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6",
+            "shape": "diamond",
+            "x": 312,
+            "y": 216
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Route 6 Gate",
+    "children": [
+      {
+        "name": "Route 6 Gate South Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 6/Route 6 Gate South Exit",
+            "name": "Sortie · Route 6 Gate South (Route 6 Gate South Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6_gate",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Route 6 Gate North Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 6/Route 6 Gate North Exit",
+            "name": "Sortie · Route 6 Gate North (Route 6 Gate North Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_6_gate",
+            "shape": "diamond",
+            "x": 72,
+            "y": 24
+          }
+        ]
+      }
+    ]
+  }
+]

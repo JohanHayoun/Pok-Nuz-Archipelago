@@ -1,0 +1,241 @@
+[
+  {
+    "name": "Ruin Valley",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Land Encounters",
+            "name": "Land Encounters"
+          },
+          {
+            "ref": "Islands/Ruin Valley/Surf Encounters",
+            "name": "Surf Encounters"
+          },
+          {
+            "ref": "Islands/Ruin Valley/Old Rod Encounters",
+            "name": "Old Rod Encounters"
+          },
+          {
+            "ref": "Islands/Ruin Valley/Good Rod Encounters",
+            "name": "Good Rod Encounters"
+          },
+          {
+            "ref": "Islands/Ruin Valley/Super Rod Encounters",
+            "name": "Super Rod Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 728,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Southeast Item",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Southeast Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 696,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Southwest Item",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Southwest Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 88,
+            "y": 536
+          }
+        ]
+      },
+      {
+        "name": "Plateau Item",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Plateau Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 312,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Hiker Daryl",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Hiker Daryl Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32827"
+            ],
+            "access_rules": [
+              "^$location_access|Ruin Valley - Hiker Daryl Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 232,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9Maniac Hector",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Pok\u00e9Maniac Hector Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Ruin Valley/Pok\u00e9Maniac Hector Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32827"
+            ],
+            "access_rules": [
+              "^$location_access|Ruin Valley - PokeManiac Hector Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 344,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Ruin Maniac Foster",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Ruin Maniac Foster Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32827"
+            ],
+            "access_rules": [
+              "^$location_access|Ruin Valley - Hiker Daryl Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 536,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Ruin Maniac Larry",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Ruin Maniac Larry Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Ruin Valley/Ruin Maniac Larry Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32827"
+            ],
+            "access_rules": [
+              "^$location_access|Ruin Valley - Hiker Daryl Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 504,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Ruin Maniac Stanly",
+        "sections": [
+          {
+            "ref": "Islands/Ruin Valley/Ruin Maniac Stanly Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32827"
+            ],
+            "access_rules": [
+              "^$location_access|Ruin Valley - Hiker Daryl Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "x": 520,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Dotted Hole Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Ruin Valley/Dotted Hole Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "ruin_valley",
+            "shape": "diamond",
+            "x": 392,
+            "y": 392
+          }
+        ]
+      }
+    ]
+  }
+]

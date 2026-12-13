@@ -1,0 +1,512 @@
+[
+  {
+    "name": "Cerulean Cave 1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "x": 600,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "West Plateau Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - West Plateau Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "x": 200,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "West Plateau Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - West Plateau Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "x": 120,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Southwest Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - Southwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "x": 184,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "East Plateau Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/1F - East Plateau Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "x": 408,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F Exit",
+            "name": "Sortie · Cerulean Cave 1F (Cerulean Cave 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 536,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F Northeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F Northeast Ladder",
+            "name": "Échelle · Cerulean Cave 1F Northeast (Cerulean Cave 1F Northeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 552,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F North Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F North Ladder",
+            "name": "Échelle · Cerulean Cave 1F North (Cerulean Cave 1F North Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 168,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F Southwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F Southwest Ladder",
+            "name": "Échelle · Cerulean Cave 1F Southwest (Cerulean Cave 1F Southwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 88,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F East Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F East Ladder",
+            "name": "Échelle · Cerulean Cave 1F East (Cerulean Cave 1F East Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 488,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F Center Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F Center Ladder",
+            "name": "Échelle · Cerulean Cave 1F Center (Cerulean Cave 1F Center Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 392,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F Northwest Ladder (Bottom)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F Northwest Ladder (Bottom)",
+            "name": "Échelle · Cerulean Cave 1F Northwest · bas (Cerulean Cave 1F Northwest Ladder (Bottom))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 24,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 1F Northwest Ladder (Top)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 1F Northwest Ladder (Top)",
+            "name": "Échelle · Cerulean Cave 1F Northwest · haut (Cerulean Cave 1F Northwest Ladder (Top))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_1f",
+            "shape": "diamond",
+            "x": 40,
+            "y": 72
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cerulean Cave 2F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/2F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "x": 600,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "East Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/2F - East Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "x": 536,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "West Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/2F - West Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "x": 152,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Center Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/2F - Center Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "x": 472,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 2F Northeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 2F Northeast Ladder",
+            "name": "Échelle · Cerulean Cave 2F Northeast (Cerulean Cave 2F Northeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "shape": "diamond",
+            "x": 536,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 2F North Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 2F North Ladder",
+            "name": "Échelle · Cerulean Cave 2F North (Cerulean Cave 2F North Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "shape": "diamond",
+            "x": 216,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 2F West Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 2F West Ladder",
+            "name": "Échelle · Cerulean Cave 2F West (Cerulean Cave 2F West Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 2F East Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 2F East Ladder",
+            "name": "Échelle · Cerulean Cave 2F East (Cerulean Cave 2F East Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "shape": "diamond",
+            "x": 424,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 2F Center Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 2F Center Ladder",
+            "name": "Échelle · Cerulean Cave 2F Center (Cerulean Cave 2F Center Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "shape": "diamond",
+            "x": 376,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave 2F Northwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave 2F Northwest Ladder",
+            "name": "Échelle · Cerulean Cave 2F Northwest (Cerulean Cave 2F Northwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_2f",
+            "shape": "diamond",
+            "x": 88,
+            "y": 104
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cerulean Cave B1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_b1f",
+            "x": 600,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Northeast Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - Northeast Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_b1f",
+            "x": 520,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "East Plateau Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - East Plateau Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_b1f",
+            "x": 504,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Legendary Pokémon",
+        "sections": [
+          {
+            "ref": "Dungeons/Cerulean Cave/B1F - Legendary Pokémon",
+            "name": "Pokémon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_b1f",
+            "x": 120,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave B1F Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Cerulean Cave/Cerulean Cave B1F Ladder",
+            "name": "Échelle · Cerulean Cave B1F (Cerulean Cave B1F Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_cave_b1f",
+            "shape": "diamond",
+            "x": 88,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

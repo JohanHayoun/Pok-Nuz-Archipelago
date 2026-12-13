@@ -1,0 +1,732 @@
+[
+  {
+    "name": "Ticket Aurore (Aurora Ticket)",
+    "type": "toggle",
+    "img": "images/items/aurora_ticket.png",
+    "codes": "aurora_ticket"
+  },
+  {
+    "name": "Sac à Baies (Berry Pouch)",
+    "type": "toggle",
+    "img": "images/items/berry_pouch.png",
+    "codes": "berry_pouch"
+  },
+  {
+    "name": "Vélo (Bicycle)",
+    "type": "toggle",
+    "img": "images/items/bicycle.png",
+    "codes": "bicycle"
+  },
+  {
+    "name": "Bon de Commande (Bike Voucher)",
+    "type": "toggle",
+    "img": "images/items/bike_voucher.png",
+    "codes": "bike_voucher"
+  },
+  {
+    "name": "Thé bleu (Blue Tea)",
+    "type": "toggle",
+    "img": "images/items/blue_tea.png",
+    "codes": "blue_tea"
+  },
+  {
+    "name": "Badge Roche (Boulder Badge)",
+    "type": "toggle",
+    "img": "images/items/boulder_badge.png",
+    "codes": "boulder_badge"
+  },
+  {
+    "name": "Carte Magnétique (Card Key)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "codes": "card_key"
+  },
+  {
+    "name": "Carte Magnétique 2F (Card Key 2F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/2.png",
+    "codes": "card_key_2f"
+  },
+  {
+    "name": "Carte Magnétique 3F (Card Key 3F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/3.png",
+    "codes": "card_key_3f"
+  },
+  {
+    "name": "Carte Magnétique 4F (Card Key 4F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/4.png",
+    "codes": "card_key_4f"
+  },
+  {
+    "name": "Carte Magnétique 5F (Card Key 5F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/5.png",
+    "codes": "card_key_5f"
+  },
+  {
+    "name": "Carte Magnétique 6F (Card Key 6F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/6.png",
+    "codes": "card_key_6f"
+  },
+  {
+    "name": "Carte Magnétique 7F (Card Key 7F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/7.png",
+    "codes": "card_key_7f"
+  },
+  {
+    "name": "Carte Magnétique 8F (Card Key 8F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/8.png",
+    "codes": "card_key_8f"
+  },
+  {
+    "name": "Carte Magnétique 9F (Card Key 9F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/9.png",
+    "codes": "card_key_9f"
+  },
+  {
+    "name": "Carte Magnétique 10F (Card Key 10F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/10.png",
+    "codes": "card_key_10f"
+  },
+  {
+    "name": "Carte Magnétique 11F (Card Key 11F)",
+    "type": "toggle",
+    "img": "images/items/card_key.png",
+    "img_mods": "overlay|images/overlays/item_numbers/11.png",
+    "codes": "card_key_11f"
+  },
+  {
+    "name": "Badge Cascade (Cascade Badge)",
+    "type": "toggle",
+    "img": "images/items/cascade_badge.png",
+    "codes": "cascade_badge"
+  },
+  {
+    "name": "Vol vers Céladopole (Celadon City Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_celadon.png",
+    "codes": "celadon_fly_unlock"
+  },
+  {
+    "name": "Clé de Céladopole (Celadon Key)",
+    "type": "toggle",
+    "img": "images/items/celadon_key.png",
+    "codes": "celadon_key"
+  },
+  {
+    "name": "Vol vers Azuria (Cerulean City Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_cerulean.png",
+    "codes": "cerulean_fly_unlock"
+  },
+  {
+    "name": "Clé de Azuria (Cerulean Key)",
+    "type": "toggle",
+    "img": "images/items/cerulean_key.png",
+    "codes": "cerulean_key"
+  },
+  {
+    "name": "Vol vers Cramois’Île (Cinnabar Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_cinnabar.png",
+    "codes": "cinnabar_fly_unlock"
+  },
+  {
+    "name": "Clé de Cramois’Île (Cinnabar Key)",
+    "type": "toggle",
+    "img": "images/items/secret_key.png",
+    "codes": "cinnabar_key"
+  },
+  {
+    "name": "Boîte Jetons (Coin Case)",
+    "type": "toggle",
+    "img": "images/items/coin_case.png",
+    "codes": "coin_case"
+  },
+  {
+    "name": "Fossile Dôme (Dome Fossil)",
+    "type": "toggle",
+    "img": "images/items/dome_fossil.png",
+    "codes": "dome_fossil"
+  },
+  {
+    "name": "Badge Terre (Earth Badge)",
+    "type": "toggle",
+    "img": "images/items/earth_badge.png",
+    "codes": "earth_badge"
+  },
+  {
+    "name": "Memorydex (Fame Checker)",
+    "type": "toggle",
+    "img": "images/items/fame_checker.png",
+    "codes": "fame_checker"
+  },
+  {
+    "name": "Vol vers Île 5 (Five Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_five_island.png",
+    "codes": "five_island_fly_unlock"
+  },
+  {
+    "name": "Passe de l’Île 5 (Five Pass)",
+    "type": "toggle",
+    "img": "images/items/rainbow_pass.png",
+    "img_mods": "overlay|images/overlays/item_numbers/5.png",
+    "codes": "five_pass"
+  },
+  {
+    "name": "Vol vers Île 4 (Four Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_four_island.png",
+    "codes": "four_island_fly_unlock"
+  },
+  {
+    "name": "Passe de l’Île 4 (Four Pass)",
+    "type": "toggle",
+    "img": "images/items/rainbow_pass.png",
+    "img_mods": "overlay|images/overlays/item_numbers/4.png",
+    "codes": "four_pass"
+  },
+  {
+    "name": "Eau Fraîche (Fresh Water)",
+    "type": "toggle",
+    "img": "images/items/fresh_water.png",
+    "codes": "fresh_water"
+  },
+  {
+    "name": "Vol vers Parmanie (Fuchsia City Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_fuchsia.png",
+    "codes": "fuchsia_fly_unlock"
+  },
+  {
+    "name": "Clé de Parmanie (Fuchsia Key)",
+    "type": "toggle",
+    "img": "images/items/fuchsia_key.png",
+    "codes": "fuchsia_key"
+  },
+  {
+    "name": "Dent d’Or (Gold Teeth)",
+    "type": "toggle",
+    "img": "images/items/gold_teeth.png",
+    "codes": "gold_teeth"
+  },
+  {
+    "name": "Super Canne (Good Rod)",
+    "type": "toggle",
+    "img": "images/items/good_rod.png",
+    "codes": "good_rod"
+  },
+  {
+    "name": "Thé vert (Green Tea)",
+    "type": "toggle",
+    "img": "images/items/tea.png",
+    "codes": "green_tea"
+  },
+  {
+    "name": "Fossile Nautile (Helix Fossil)",
+    "type": "toggle",
+    "img": "images/items/helix_fossil.png",
+    "codes": "helix_fossil"
+  },
+  {
+    "name": "Clé du repaire (Hideout Key)",
+    "type": "toggle",
+    "img": "images/items/hideout_key.png",
+    "codes": "hideout_key"
+  },
+  {
+    "name": "CS01 Coupe (HM01 Cut)",
+    "type": "progressive_toggle",
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/items/normal_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/1.png",
+        "codes": "hm01_cut"
+      },
+      {
+        "img": "images/items/normal_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/1.png,overlay|images/overlays/cascade_badge_top_left.png",
+        "disabled_img_mods": "@disabled,overlay|images/overlays/item_numbers/1.png|@disabled,overlay|images/overlays/cascade_badge_top_left.png"
+      }
+    ]
+  },
+  {
+    "name": "CS02 Vol (HM02 Fly)",
+    "type": "progressive_toggle",
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/items/flying_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/2.png",
+        "codes": "hm02_fly"
+      },
+      {
+        "img": "images/items/flying_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/2.png,overlay|images/overlays/thunder_badge_top_left.png",
+        "disabled_img_mods": "@disabled,overlay|images/overlays/item_numbers/2.png|@disabled,overlay|images/overlays/thunder_badge_top_left.png"
+      }
+    ]
+  },
+  {
+    "name": "CS03 Surf (HM03 Surf)",
+    "type": "progressive_toggle",
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/items/water_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/3.png",
+        "codes": "hm03_surf"
+      },
+      {
+        "img": "images/items/water_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/3.png,overlay|images/overlays/soul_badge_top_left.png",
+        "disabled_img_mods": "@disabled,overlay|images/overlays/item_numbers/3.png|@disabled,overlay|images/overlays/soul_badge_top_left.png"
+      }
+    ]
+  },
+  {
+    "name": "CS04 Force (HM04 Strength)",
+    "type": "progressive_toggle",
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/items/normal_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/4.png",
+        "codes": "hm04_strength"
+      },
+      {
+        "img": "images/items/normal_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/4.png,overlay|images/overlays/rainbow_badge_top_left.png",
+        "disabled_img_mods": "@disabled,overlay|images/overlays/item_numbers/4.png|@disabled,overlay|images/overlays/rainbow_badge_top_left.png"
+      }
+    ]
+  },
+  {
+    "name": "CS05 Flash (HM05 Flash)",
+    "type": "progressive_toggle",
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/items/normal_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/5.png",
+        "codes": "hm05_flash"
+      },
+      {
+        "img": "images/items/normal_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/5.png,overlay|images/overlays/boulder_badge_top_left.png",
+        "disabled_img_mods": "@disabled,overlay|images/overlays/item_numbers/5.png|@disabled,overlay|images/overlays/boulder_badge_top_left.png"
+      }
+    ]
+  },
+  {
+    "name": "CS06 Éclate-Roc (HM06 Rock Smash)",
+    "type": "progressive_toggle",
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/items/fighting_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/6.png",
+        "codes": "hm06_rock_smash"
+      },
+      {
+        "img": "images/items/fighting_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/6.png,overlay|images/overlays/marsh_badge_top_left.png",
+        "disabled_img_mods": "@disabled,overlay|images/overlays/item_numbers/6.png|@disabled,overlay|images/overlays/marsh_badge_top_left.png"
+      }
+    ]
+  },
+  {
+    "name": "CS07 Cascade (HM07 Waterfall)",
+    "type": "progressive_toggle",
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/items/water_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/7.png",
+        "codes": "hm07_waterfall"
+      },
+      {
+        "img": "images/items/water_hm.png",
+        "img_mods": "overlay|images/overlays/item_numbers/7.png,overlay|images/overlays/volcano_badge_top_left.png",
+        "disabled_img_mods": "@disabled,overlay|images/overlays/item_numbers/7.png|@disabled,overlay|images/overlays/volcano_badge_top_left.png"
+      }
+    ]
+  },
+  {
+    "name": "Cherch’Objet (Itemfinder)",
+    "type": "toggle",
+    "img": "images/items/itemfinder.png",
+    "codes": "itemfinder"
+  },
+  {
+    "name": "Vol vers Plateau Indigo (Indigo Plateau Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_indigo.png",
+    "codes": "indigo_fly_unlock"
+  },
+  {
+    "name": "Chaussures de saut (Jumping Shoes)",
+    "type": "toggle",
+    "img": "images/items/jumping_shoes.png",
+    "codes": "jumping_shoes"
+  },
+  {
+    "name": "Vol vers Lavanville (Lavender Town Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_lavender.png",
+    "codes": "lavender_fly_unlock"
+  },
+  {
+    "name": "Limonade (Lemonade)",
+    "type": "toggle",
+    "img": "images/items/lemonade.png",
+    "codes": "lemonade"
+  },
+  {
+    "name": "Lettre (Letter)",
+    "type": "toggle",
+    "img": "images/items/letter.png",
+    "codes": "letter"
+  },
+  {
+    "name": "Clé Ascenseur (Lift Key)",
+    "type": "toggle",
+    "img": "images/items/lift_key.png",
+    "codes": "lift_key"
+  },
+  {
+    "name": "Partie de machine (Machine Part)",
+    "type": "toggle",
+    "img": "images/items/machine_part.png",
+    "codes": "machine_part"
+  },
+  {
+    "name": "Badge Marais (Marsh Badge)",
+    "type": "toggle",
+    "img": "images/items/marsh_badge.png",
+    "codes": "marsh_badge"
+  },
+  {
+    "name": "Météorite (Meteorite)",
+    "type": "toggle",
+    "img": "images/items/meteorite.png",
+    "codes": "meteorite"
+  },
+  {
+    "name": "Ticket Mystik (Mystic Ticket)",
+    "type": "toggle",
+    "img": "images/items/mystic_ticket.png",
+    "codes": "mystic_ticket"
+  },
+  {
+    "name": "Colis de Chen (Oak's Parcel)",
+    "type": "toggle",
+    "img": "images/items/oaks_parcel.png",
+    "codes": "oaks_parcel"
+  },
+  {
+    "name": "Vieil Ambre (Old Amber)",
+    "type": "toggle",
+    "img": "images/items/old_amber.png",
+    "codes": "old_amber"
+  },
+  {
+    "name": "Canne (Old Rod)",
+    "type": "toggle",
+    "img": "images/items/old_rod.png",
+    "codes": "old_rod"
+  },
+  {
+    "name": "Vol vers Île 1 (One Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_one_island.png",
+    "codes": "one_island_fly_unlock"
+  },
+  {
+    "name": "Passe de l’Île 1 (One Pass)",
+    "type": "toggle",
+    "img": "images/items/tri_pass.png",
+    "img_mods": "overlay|images/overlays/item_numbers/1.png",
+    "codes": "one_pass"
+  },
+  {
+    "name": "Vol vers Bourg Palette (Pallet Town Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_pallet.png",
+    "codes": "pallet_fly_unlock"
+  },
+  {
+    "name": "Vol vers Argenta (Pewter City Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_pewter.png",
+    "codes": "pewter_fly_unlock"
+  },
+  {
+    "name": "Clé de Argenta (Pewter Key)",
+    "type": "toggle",
+    "img": "images/items/pewter_key.png",
+    "codes": "pewter_key"
+  },
+  {
+    "name": "Poké Flûte (Poké Flute)",
+    "type": "toggle",
+    "img": "images/items/poke_flute.png",
+    "codes": "poke_flute"
+  },
+  {
+    "name": "Thé violet (Purple Tea)",
+    "type": "toggle",
+    "img": "images/items/purple_tea.png",
+    "codes": "purple_tea"
+  },
+  {
+    "name": "Badge Prisme (Rainbow Badge)",
+    "type": "toggle",
+    "img": "images/items/rainbow_badge.png",
+    "codes": "rainbow_badge"
+  },
+  {
+    "name": "Passe Prisme (Rainbow Pass)",
+    "type": "toggle",
+    "img": "images/items/rainbow_pass.png",
+    "codes": "rainbow_pass"
+  },
+  {
+    "name": "Thé rouge (Red Tea)",
+    "type": "toggle",
+    "img": "images/items/red_tea.png",
+    "codes": "red_tea"
+  },
+  {
+    "name": "Vol vers Route 4 (Route 4 Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_route_4.png",
+    "codes": "route_4_fly_unlock"
+  },
+  {
+    "name": "Vol vers Route 10 (Route 10 Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_route_10.png",
+    "codes": "route_10_fly_unlock"
+  },
+  {
+    "name": "Rubis (Ruby)",
+    "type": "toggle",
+    "img": "images/items/ruby.png",
+    "codes": "ruby"
+  },
+  {
+    "name": "Chaussures de course (Running Shoes)",
+    "type": "toggle",
+    "img": "images/items/running_shoes.png",
+    "codes": "running_shoes"
+  },
+  {
+    "name": "Passe Safari (Safari Pass)",
+    "type": "toggle",
+    "img": "images/items/safari_pass.png",
+    "codes": "safari_pass"
+  },
+  {
+    "name": "Vol vers Safrania (Saffron City Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_saffron.png",
+    "codes": "saffron_fly_unlock"
+  },
+  {
+    "name": "Clé de Safrania (Saffron Key)",
+    "type": "toggle",
+    "img": "images/items/saffron_key.png",
+    "codes": "saffron_key"
+  },
+  {
+    "name": "Saphir (Sapphire)",
+    "type": "toggle",
+    "img": "images/items/sapphire.png",
+    "codes": "sapphire"
+  },
+  {
+    "name": "Scanner",
+    "type": "toggle",
+    "img": "images/items/scanner.png",
+    "codes": "scanner"
+  },
+  {
+    "name": "Clé Secrète (Secret Key)",
+    "type": "toggle",
+    "img": "images/items/secret_key.png",
+    "codes": "secret_key"
+  },
+  {
+    "name": "Vol vers Île 7 (Seven Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_seven_island.png",
+    "codes": "seven_island_fly_unlock"
+  },
+  {
+    "name": "Passe de l’Île 7 (Seven Pass)",
+    "type": "toggle",
+    "img": "images/items/rainbow_pass.png",
+    "img_mods": "overlay|images/overlays/item_numbers/7.png",
+    "codes": "seven_pass"
+  },
+  {
+    "name": "Scope Sylphe (Silph Scope)",
+    "type": "toggle",
+    "img": "images/items/silph_scope.png",
+    "codes": "silph_scope"
+  },
+  {
+    "name": "Vol vers Île 6 (Six Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_six_island.png",
+    "codes": "six_island_fly_unlock"
+  },
+  {
+    "name": "Passe de l’Île 6 (Six Pass)",
+    "type": "toggle",
+    "img": "images/items/rainbow_pass.png",
+    "img_mods": "overlay|images/overlays/item_numbers/6.png",
+    "codes": "six_pass"
+  },
+  {
+    "name": "Soda Cool (Soda Pop)",
+    "type": "toggle",
+    "img": "images/items/soda_pop.png",
+    "codes": "soda_pop"
+  },
+  {
+    "name": "Badge Âme (Soul Badge)",
+    "type": "toggle",
+    "img": "images/items/soul_badge.png",
+    "codes": "soul_badge"
+  },
+  {
+    "name": "Passe Bateau (S.S. Ticket)",
+    "type": "toggle",
+    "img": "images/items/ss_ticket.png",
+    "codes": "ss_ticket"
+  },
+  {
+    "name": "Méga Canne (Super Rod)",
+    "type": "toggle",
+    "img": "images/items/super_rod.png",
+    "codes": "super_rod"
+  },
+  {
+    "name": "Thé (Tea)",
+    "type": "toggle",
+    "img": "images/items/tea.png",
+    "codes": "tea"
+  },
+  {
+    "name": "TV ABC (Teachy TV)",
+    "type": "toggle",
+    "img": "images/items/teachy_tv.png",
+    "codes": "teachy_tv"
+  },
+  {
+    "name": "Vol vers Île 3 (Three Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_three_island.png",
+    "codes": "three_island_fly_unlock"
+  },
+  {
+    "name": "Passe de l’Île 3 (Three Pass)",
+    "type": "toggle",
+    "img": "images/items/tri_pass.png",
+    "img_mods": "overlay|images/overlays/item_numbers/3.png",
+    "codes": "three_pass"
+  },
+  {
+    "name": "Badge Foudre (Thunder Badge)",
+    "type": "toggle",
+    "img": "images/items/thunder_badge.png",
+    "codes": "thunder_badge"
+  },
+  {
+    "name": "Boîte CT (TM Case)",
+    "type": "toggle",
+    "img": "images/items/tm_case.png",
+    "codes": "tm_case"
+  },
+  {
+    "name": "Carte (Town Map)",
+    "type": "toggle",
+    "img": "images/items/town_map.png",
+    "codes": "town_map"
+  },
+  {
+    "name": "Passe Îles 1-2-3 (Tri Pass)",
+    "type": "toggle",
+    "img": "images/items/tri_pass.png",
+    "codes": "tri_pass"
+  },
+  {
+    "name": "Vol vers Île 2 (Two Island Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_two_island.png",
+    "codes": "two_island_fly_unlock"
+  },
+  {
+    "name": "Passe de l’Île 2 (Two Pass)",
+    "type": "toggle",
+    "img": "images/items/tri_pass.png",
+    "img_mods": "overlay|images/overlays/item_numbers/2.png",
+    "codes": "two_pass"
+  },
+  {
+    "name": "Vol vers Carmin sur Mer (Vermilion City Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_vermilion.png",
+    "codes": "vermilion_fly_unlock"
+  },
+  {
+    "name": "Clé de Carmin sur Mer (Vermilion Key)",
+    "type": "toggle",
+    "img": "images/items/vermilion_key.png",
+    "codes": "vermilion_key"
+  },
+  {
+    "name": "Vol vers Jadielle (Viridian City Fly Unlock)",
+    "type": "toggle",
+    "img": "images/items/fly_viridian.png",
+    "codes": "viridian_fly_unlock"
+  },
+  {
+    "name": "Clé de Jadielle (Viridian Key)",
+    "type": "toggle",
+    "img": "images/items/viridian_key.png",
+    "codes": "viridian_key"
+  },
+  {
+    "name": "Badge Volcan (Volcano Badge)",
+    "type": "toggle",
+    "img": "images/items/volcano_badge.png",
+    "codes": "volcano_badge"
+  },
+  {
+    "name": "Cherche VS (Vs. Seeker)",
+    "type": "toggle",
+    "img": "images/items/vs_seeker.png",
+    "codes": "vs_seeker"
+  }
+]

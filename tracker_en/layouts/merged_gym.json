@@ -1,0 +1,95 @@
+{
+  "item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "0,0",
+            "h_alignment": "center",
+            "rows": [
+              [
+                "boulder_badge",
+                "cascade_badge",
+                "thunder_badge",
+                "rainbow_badge",
+                "soul_badge",
+                "marsh_badge",
+                "volcano_badge",
+                "earth_badge",
+                "hm01_cut",
+                "hm02_fly",
+                "hm03_surf",
+                "hm04_strength",
+                "hm05_flash",
+                "hm06_rock_smash"
+              ],
+              [
+                "hm07_waterfall",
+                "berry_pouch",
+                "tm_case",
+                "oaks_parcel",
+                "ss_ticket",
+                "bike_voucher",
+                "bicycle",
+                "fame_checker",
+                "itemfinder",
+                "running_shoes",
+                "jumping_shoes",
+                "lift_key",
+                "silph_scope",
+                "tea"
+              ],
+              [
+                "fresh_water",
+                "soda_pop",
+                "lemonade",
+                "coin_case",
+                "poke_flute",
+                "gold_teeth",
+                "card_key",
+                "dome_fossil",
+                "helix_fossil",
+                "old_amber",
+                "town_map",
+                "vs_seeker",
+                "tri_pass",
+                "rainbow_pass"
+              ],
+              [
+                "meteorite",
+                "ruby",
+                "sapphire",
+                "pokedex",
+                "old_rod",
+                "good_rod",
+                "super_rod",
+                "scanner",
+                "mystic_ticket",
+                "aurora_ticket",
+                "pewter_key",
+                "cerulean_key",
+                "vermilion_key",
+                "celadon_key"
+              ],
+              [
+                "fuchsia_key",
+                "saffron_key",
+                "cinnabar_key",
+                "viridian_key"
+              ]
+            ],
+            "item_size": "24,24",
+            "margin": "0,0"
+          }
+        ]
+      }
+    ]
+  }
+}

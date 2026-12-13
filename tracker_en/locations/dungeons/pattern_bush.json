@@ -1,0 +1,367 @@
+[
+  {
+    "name": "Pattern Bush",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 920,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Garret",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Bug Catcher Garret Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Bug Catcher Garret Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 824,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Jonah",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Bug Catcher Jonah Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Bug Catcher Garret Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 200,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Vance",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Bug Catcher Vance Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Bug Catcher Garret Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 600,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Camper Riley",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Camper Riley Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Camper Riley Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 56,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Lass Dalia",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Lass Dalia Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Lass Joana Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 136,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Lass Joana",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Lass Joana Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Lass Joana Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 632,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Marcy",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Picnicker Marcy Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Picnicker Marcy Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 312,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Breeder Allison",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Pok\u00e9mon Breeder Allison Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Pokemon Breeder Bethany Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 168,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Breeder Bethany",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Pok\u00e9mon Breeder Bethany Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Pokemon Breeder Bethany Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 776,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Ruin Maniac Layton",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Ruin Maniac Layton Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Ruin Maniac Layton Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 488,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Youngster Cordell",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Youngster Cordell Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Youngster Cordell Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 840,
+            "y": 328
+          }
+        ]
+      },
+      {
+        "name": "Youngster Nash",
+        "sections": [
+          {
+            "ref": "Dungeons/Pattern Bush/Youngster Nash Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32795"
+            ],
+            "access_rules": [
+              "^$location_access|Pattern Bush - Youngster Cordell Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "x": 520,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Pattern Bush East Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pattern Bush/Pattern Bush East Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "shape": "diamond",
+            "x": 888,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Pattern Bush West Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pattern Bush/Pattern Bush West Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pattern_bush",
+            "shape": "diamond",
+            "x": 72,
+            "y": 424
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,464 @@
+[
+  {
+    "name": "Nuzlocke : Altering Cave",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32768"
+  },
+  {
+    "name": "Nuzlocke : Berry Forest",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32769"
+  },
+  {
+    "name": "Nuzlocke : Bond Bridge",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32770"
+  },
+  {
+    "name": "Nuzlocke : Canyon Entrance",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32771"
+  },
+  {
+    "name": "Nuzlocke : Cape Brink",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32772"
+  },
+  {
+    "name": "Nuzlocke : Celadon City",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32773"
+  },
+  {
+    "name": "Nuzlocke : Cerulean Cave",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32774"
+  },
+  {
+    "name": "Nuzlocke : Cerulean City",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32775"
+  },
+  {
+    "name": "Nuzlocke : Cinnabar Island",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32776"
+  },
+  {
+    "name": "Nuzlocke : Diglett's Cave",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32777"
+  },
+  {
+    "name": "Nuzlocke : Dilford Chamber",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32778"
+  },
+  {
+    "name": "Nuzlocke : Five Island Town",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32779"
+  },
+  {
+    "name": "Nuzlocke : Five Isle Meadow",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32780"
+  },
+  {
+    "name": "Nuzlocke : Four Island Town",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32781"
+  },
+  {
+    "name": "Nuzlocke : Fuchsia City",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32782"
+  },
+  {
+    "name": "Nuzlocke : Green Path",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32783"
+  },
+  {
+    "name": "Nuzlocke : Icefall Cave",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32784"
+  },
+  {
+    "name": "Nuzlocke : Kindle Road",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32785"
+  },
+  {
+    "name": "Nuzlocke : Liptoo Chamber",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32786"
+  },
+  {
+    "name": "Nuzlocke : Lost Cave",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32787"
+  },
+  {
+    "name": "Nuzlocke : Memorial Pillar",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32788"
+  },
+  {
+    "name": "Nuzlocke : Monean Chamber",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32789"
+  },
+  {
+    "name": "Nuzlocke : Mt. Ember",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32790"
+  },
+  {
+    "name": "Nuzlocke : Mt. Moon",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32791"
+  },
+  {
+    "name": "Nuzlocke : One Island Town",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32792"
+  },
+  {
+    "name": "Nuzlocke : Outcast Island",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32793"
+  },
+  {
+    "name": "Nuzlocke : Pallet Town",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32794"
+  },
+  {
+    "name": "Nuzlocke : Pattern Bush",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32795"
+  },
+  {
+    "name": "Nuzlocke : Pokemon Mansion",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32796"
+  },
+  {
+    "name": "Nuzlocke : Pokemon Tower",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32797"
+  },
+  {
+    "name": "Nuzlocke : Power Plant",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32798"
+  },
+  {
+    "name": "Nuzlocke : Resort Gorgeous",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32799"
+  },
+  {
+    "name": "Nuzlocke : Rixy Chamber",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32800"
+  },
+  {
+    "name": "Nuzlocke : Rock Tunnel",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32801"
+  },
+  {
+    "name": "Nuzlocke : Route 1",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32802"
+  },
+  {
+    "name": "Nuzlocke : Route 10",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32803"
+  },
+  {
+    "name": "Nuzlocke : Route 11",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32804"
+  },
+  {
+    "name": "Nuzlocke : Route 12",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32805"
+  },
+  {
+    "name": "Nuzlocke : Route 13",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32806"
+  },
+  {
+    "name": "Nuzlocke : Route 14",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32807"
+  },
+  {
+    "name": "Nuzlocke : Route 15",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32808"
+  },
+  {
+    "name": "Nuzlocke : Route 16",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32809"
+  },
+  {
+    "name": "Nuzlocke : Route 17",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32810"
+  },
+  {
+    "name": "Nuzlocke : Route 18",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32811"
+  },
+  {
+    "name": "Nuzlocke : Route 19",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32812"
+  },
+  {
+    "name": "Nuzlocke : Route 2",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32813"
+  },
+  {
+    "name": "Nuzlocke : Route 20",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32814"
+  },
+  {
+    "name": "Nuzlocke : Route 21",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32815"
+  },
+  {
+    "name": "Nuzlocke : Route 22",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32816"
+  },
+  {
+    "name": "Nuzlocke : Route 23",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32817"
+  },
+  {
+    "name": "Nuzlocke : Route 24",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32818"
+  },
+  {
+    "name": "Nuzlocke : Route 25",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32819"
+  },
+  {
+    "name": "Nuzlocke : Route 3",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32820"
+  },
+  {
+    "name": "Nuzlocke : Route 4",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32821"
+  },
+  {
+    "name": "Nuzlocke : Route 5",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32822"
+  },
+  {
+    "name": "Nuzlocke : Route 6",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32823"
+  },
+  {
+    "name": "Nuzlocke : Route 7",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32824"
+  },
+  {
+    "name": "Nuzlocke : Route 8",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32825"
+  },
+  {
+    "name": "Nuzlocke : Route 9",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32826"
+  },
+  {
+    "name": "Nuzlocke : Ruin Valley",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32827"
+  },
+  {
+    "name": "Nuzlocke : S.S. Anne Exterior",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32828"
+  },
+  {
+    "name": "Nuzlocke : Safari Zone",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32829"
+  },
+  {
+    "name": "Nuzlocke : Scufib Chamber",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32830"
+  },
+  {
+    "name": "Nuzlocke : Seafoam Islands",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32831"
+  },
+  {
+    "name": "Nuzlocke : Sevault Canyon",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32832"
+  },
+  {
+    "name": "Nuzlocke : Tanoby Ruins",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32833"
+  },
+  {
+    "name": "Nuzlocke : Three Isle Port",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32834"
+  },
+  {
+    "name": "Nuzlocke : Trainer Tower Exterior",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32835"
+  },
+  {
+    "name": "Nuzlocke : Treasure Beach",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32836"
+  },
+  {
+    "name": "Nuzlocke : Vermilion City",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32837"
+  },
+  {
+    "name": "Nuzlocke : Viapois Chamber",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32838"
+  },
+  {
+    "name": "Nuzlocke : Victory Road",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32839"
+  },
+  {
+    "name": "Nuzlocke : Viridian City",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32840"
+  },
+  {
+    "name": "Nuzlocke : Viridian Forest",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32841"
+  },
+  {
+    "name": "Nuzlocke : Water Labyrinth",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32842"
+  },
+  {
+    "name": "Nuzlocke : Water Path",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32843"
+  },
+  {
+    "name": "Nuzlocke : Weepth Chamber",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_zone_32844"
+  }
+]

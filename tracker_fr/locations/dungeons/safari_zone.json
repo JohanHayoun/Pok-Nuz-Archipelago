@@ -1,0 +1,900 @@
+[
+  {
+    "name": "Safari Zone Lobby",
+    "children": [
+      {
+        "name": "Safari Zone Lobby Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Lobby Exit",
+            "name": "Sortie · Safari Zone Lobby (Safari Zone Lobby Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_entrance",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone Center Area",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/Center Area - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/Center Area - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/Center Area - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/Center Area - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/Center Area - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center",
+            "x": 776,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Island Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/Center Area - Island Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center",
+            "x": 392,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/Center Area - Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center",
+            "x": 440,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone Center Area Rest House Entrance",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Center Area Rest House Entrance",
+            "name": "Entrée · Safari Zone Center Area Rest House (Safari Zone Center Area Rest House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center",
+            "shape": "diamond",
+            "x": 472,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone Center Area East Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Center Area East Exit",
+            "name": "Sortie · Safari Zone Center Area East (Safari Zone Center Area East Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center",
+            "shape": "diamond",
+            "x": 696,
+            "y": 256
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone Center Area North Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Center Area North Exit",
+            "name": "Sortie · Safari Zone Center Area North (Safari Zone Center Area North Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center",
+            "shape": "diamond",
+            "x": 416,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone Center Area West Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Center Area West Exit",
+            "name": "Sortie · Safari Zone Center Area West (Safari Zone Center Area West Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center",
+            "shape": "diamond",
+            "x": 136,
+            "y": 288
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone East Area",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "x": 824,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Southeast Plateau Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Southeast Plateau Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "x": 584,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Tall Grass Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "x": 504,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Item Near Bush",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Item Near Bush",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "x": 216,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Item Near Rest House",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/East Area - Item Near Rest House",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "x": 600,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Rest House",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/East Area Rest House - Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "x": 648,
+            "y": 232,
+            "force_invisibility_rules": [
+              "$shuffle_interiors"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone East Area Northwest Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone East Area Northwest Exit",
+            "name": "Sortie · Safari Zone East Area Northwest (Safari Zone East Area Northwest Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "shape": "diamond",
+            "x": 136,
+            "y": 160
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone East Area Southwest Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone East Area Southwest Exit",
+            "name": "Sortie · Safari Zone East Area Southwest (Safari Zone East Area Southwest Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "shape": "diamond",
+            "x": 136,
+            "y": 432
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone East Area Rest House Entrance",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone East Area Rest House Entrance",
+            "name": "Entrée · Safari Zone East Area Rest House (Safari Zone East Area Rest House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east",
+            "shape": "diamond",
+            "x": 648,
+            "y": 232
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone North Area",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/North Area - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/North Area - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/North Area - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/North Area - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/North Area - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "x": 872,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "South Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/North Area - South Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "x": 472,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Center Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/North Area - Center Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "x": 456,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "North Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/North Area - North Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "x": 536,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Rest House",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/North Area Rest House - Balding Man Info",
+            "name": "Information de l’homme chauve (Balding Man Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "x": 696,
+            "y": 136,
+            "force_invisibility_rules": [
+              "$shuffle_interiors"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone North Area Southwest Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone North Area Southwest Exit",
+            "name": "Sortie · Safari Zone North Area Southwest (Safari Zone North Area Southwest Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "shape": "diamond",
+            "x": 176,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone North Area South Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone North Area South Exit",
+            "name": "Sortie · Safari Zone North Area South (Safari Zone North Area South Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "shape": "diamond",
+            "x": 336,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone North Area East Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone North Area East Exit",
+            "name": "Sortie · Safari Zone North Area East (Safari Zone North Area East Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "shape": "diamond",
+            "x": 776,
+            "y": 512
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone North Area Southeast Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone North Area Southeast Exit",
+            "name": "Sortie · Safari Zone North Area Southeast (Safari Zone North Area Southeast Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "shape": "diamond",
+            "x": 496,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone North Area Rest House Entrance",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone North Area Rest House Entrance",
+            "name": "Entrée · Safari Zone North Area Rest House (Safari Zone North Area Rest House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north",
+            "shape": "diamond",
+            "x": 696,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone West Area",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "x": 728,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Southeast Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Southeast Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "x": 440,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Southwest Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Southwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "x": 264,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Northeast Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Northeast Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "x": 456,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Northwest Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Northwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "x": 280,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Secret House",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/West Area - Hidden Item Near Secret House",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "x": 216,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Secret House",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/Secret House - Campaign Prize",
+            "name": "Prix de la campagne (Campaign Prize)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "x": 200,
+            "y": 120,
+            "force_invisibility_rules": [
+              "$shuffle_interiors"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone West Area Northeast Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone West Area Northeast Exit",
+            "name": "Sortie · Safari Zone West Area Northeast (Safari Zone West Area Northeast Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "shape": "diamond",
+            "x": 608,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone West Area East Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone West Area East Exit",
+            "name": "Sortie · Safari Zone West Area East (Safari Zone West Area East Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "shape": "diamond",
+            "x": 648,
+            "y": 432
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone West Area Rest House Entrance",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone West Area Rest House Entrance",
+            "name": "Entrée · Safari Zone West Area Rest House (Safari Zone West Area Rest House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "shape": "diamond",
+            "x": 312,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone West Area Northwest Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone West Area Northwest Exit",
+            "name": "Sortie · Safari Zone West Area Northwest (Safari Zone West Area Northwest Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "shape": "diamond",
+            "x": 496,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone Secret House Entrance",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Secret House Entrance",
+            "name": "Entrée · Safari Zone Secret House (Safari Zone Secret House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west",
+            "shape": "diamond",
+            "x": 200,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone Center Rest House",
+    "children": [
+      {
+        "name": "Safari Zone Center Area Rest House Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Center Area Rest House Exit",
+            "name": "Sortie · Safari Zone Center Area Rest House (Safari Zone Center Area Rest House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_center_rest_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone East Rest House",
+    "children": [
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/East Area Rest House - Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east_rest_house",
+            "x": 136,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone East Area Rest House Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone East Area Rest House Exit",
+            "name": "Sortie · Safari Zone East Area Rest House (Safari Zone East Area Rest House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_east_rest_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone North Rest House",
+    "children": [
+      {
+        "name": "Balding Man",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/North Area Rest House - Balding Man Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north_rest_house",
+            "x": 184,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone North Area Rest House Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone North Area Rest House Exit",
+            "name": "Sortie · Safari Zone North Area Rest House (Safari Zone North Area Rest House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_north_rest_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone West Rest House",
+    "children": [
+      {
+        "name": "Safari Zone West Area Rest House Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone West Area Rest House Exit",
+            "name": "Sortie · Safari Zone West Area Rest House (Safari Zone West Area Rest House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_west_rest_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Safari Zone Secret House",
+    "children": [
+      {
+        "name": "Attendant",
+        "sections": [
+          {
+            "ref": "Dungeons/Safari Zone/Secret House - Campaign Prize",
+            "name": "Prix de la campagne (Campaign Prize)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_secret_house",
+            "x": 104,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Safari Zone Secret House Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Safari Zone/Safari Zone Secret House Exit",
+            "name": "Sortie · Safari Zone Secret House (Safari Zone Secret House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "safari_zone_secret_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  }
+]

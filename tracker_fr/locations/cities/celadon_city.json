@@ -1,0 +1,2182 @@
+[
+  {
+    "name": "Celadon City",
+    "children": [
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Unlock Fly Destination",
+            "name": "Débloquer la destination de Vol (Unlock Fly Destination)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Cities/Celadon City/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Cities/Celadon City/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Cities/Celadon City/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 920,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Center",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/PC Item",
+            "name": "Objet du PC (PC Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 776,
+            "y": 184,
+            "force_invisibility_rules": [
+              "$shuffle_pokemon_centers"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northwest Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Northwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 88,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums (Front)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Tea Woman Gift",
+            "name": "Cadeau · Tea Woman (Tea Woman Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Tea Woman Info",
+            "name": "Information · Tea Woman (Tea Woman Info)"
+          },
+          {
+            "ref": "Cities/Celadon City/Brock Gift",
+            "name": "Cadeau · Brock (Brock Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Misty Gift",
+            "name": "Cadeau · Misty (Misty Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Erika Gift",
+            "name": "Cadeau · Erika (Erika Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Bookshelf Info",
+            "name": "Information sur l’étagère (Bookshelf Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 488,
+            "y": 184,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums (Back)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Roof Room Pokémon",
+            "name": "Pokémon sur le toit (Roof Room Pokémon)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 488,
+            "y": 72,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/TM Shop Items",
+            "name": "Boutique de CT (TMs) (TM Shop Items)"
+          },
+          {
+            "ref": "Cities/Celadon City/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          },
+          {
+            "ref": "Cities/Celadon City/Woman Info",
+            "name": "Information · Femme (Woman Info)"
+          },
+          {
+            "ref": "Cities/Celadon City/Evo Shop Items",
+            "name": "Boutique d’évolution (Evo Shop Items)"
+          },
+          {
+            "ref": "Cities/Celadon City/Vitamin Shop Items",
+            "name": "Boutique de vitamines (Vitamin Shop Items)"
+          },
+          {
+            "ref": "Cities/Celadon City/Battle Shop Items",
+            "name": "Boutique de combat (Battle Shop Items)"
+          },
+          {
+            "ref": "Cities/Celadon City/Buy Fresh Water (Event)",
+            "name": "Acheter · Eau Fraîche · événement (Fresh Water (Event)) (Buy Fresh Water (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Buy Soda Pop (Event)",
+            "name": "Acheter · Soda Cool · événement (Soda Pop (Event)) (Buy Soda Pop (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Buy Lemonade (Event)",
+            "name": "Acheter · Limonade · événement (Lemonade (Event)) (Buy Lemonade (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Vending Machine Items",
+            "name": "Objets du distributeur (Vending Machine Items)"
+          },
+          {
+            "ref": "Cities/Celadon City/Thirsty Girl Gift (Give Fresh Water)",
+            "name": "Cadeau · Fillette assoiffée · donner une Eau Fraîche (Fresh Water) (Thirsty Girl Gift (Give Fresh Water))"
+          },
+          {
+            "ref": "Cities/Celadon City/Thirsty Girl Gift (Give Soda Pop)",
+            "name": "Cadeau · Fillette assoiffée · donner un Soda Cool (Soda Pop) (Thirsty Girl Gift (Give Soda Pop))"
+          },
+          {
+            "ref": "Cities/Celadon City/Thirsty Girl Gift (Give Lemonade)",
+            "name": "Cadeau · Fillette assoiffée · donner une Limonade (Lemonade) (Thirsty Girl Gift (Give Lemonade))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 184,
+            "y": 232,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          },
+          {
+            "map": "celadon_city",
+            "x": 248,
+            "y": 232,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon Restaurant",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Coin Case Man Gift",
+            "name": "Cadeau · Coin Case Man (Coin Case Man Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 600,
+            "y": 472,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon Rocket House",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Rocket House Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 664,
+            "y": 472,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon Hotel",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Hotel Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 792,
+            "y": 472,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Cuttable Tree",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Hidden Item Near Cuttable Tree",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 888,
+            "y": 328
+          }
+        ]
+      },
+      {
+        "name": "Celadon Game Corner",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Fisherman Gift",
+            "name": "Cadeau · Pêcheur (Fisherman Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Scientist Gift",
+            "name": "Cadeau · Scientist (Scientist Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Gentleman Gift",
+            "name": "Cadeau · Gentleman (Gentleman Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Southwest Hidden Item",
+            "name": "Objet caché · Sud-ouest (Southwest Hidden Item)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner South Hidden Item (Left)",
+            "name": "Objet caché · Sud · gauche (South Hidden Item (Left))"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner South Hidden Item (Right)",
+            "name": "Objet caché · Sud · droite (South Hidden Item (Right))"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Southeast Hidden Item",
+            "name": "Objet caché · Sud-est (Southeast Hidden Item)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner West Hidden Item",
+            "name": "Objet caché · Ouest (West Hidden Item)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Center Hidden Item",
+            "name": "Objet caché · Centre (Center Hidden Item)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner East Hidden Item (Left)",
+            "name": "Objet caché · Est · gauche (East Hidden Item (Left))"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner East Hidden Item (Right)",
+            "name": "Objet caché · Est · droite (East Hidden Item (Right))"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Northwest Hidden Item",
+            "name": "Objet caché · Nord-ouest (Northwest Hidden Item)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner North Hidden Item (Left)",
+            "name": "Objet caché · Nord · gauche (North Hidden Item (Left))"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner North Hidden Item (Right)",
+            "name": "Objet caché · Nord · droite (North Hidden Item (Right))"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Northeast Hidden Item",
+            "name": "Objet caché · Nord-est (Northeast Hidden Item)"
+          },
+          {
+            "ref": "Cities/Celadon City/Team Rocket Grunt Reward",
+            "name": "Récompense · Sbire Rocket (Team Rocket Grunt Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 544,
+            "y": 344,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon Game Corner Prize Room",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Items",
+            "name": "Lots du Casino (Prize Items)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize TMs",
+            "name": "CT du Casino (TMs) (Prize TMs)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 1",
+            "name": "Pokémon du Casino 1 (Prize Pokémon 1)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 2",
+            "name": "Pokémon du Casino 2 (Prize Pokémon 2)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 3",
+            "name": "Pokémon du Casino 3 (Prize Pokémon 3)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 4",
+            "name": "Pokémon du Casino 4 (Prize Pokémon 4)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 5",
+            "name": "Pokémon du Casino 5 (Prize Pokémon 5)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 632,
+            "y": 328,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gym Sign",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Gym Sign Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 264,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Celadon Gym",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Lass Kay Reward",
+            "name": "Récompense · Lass Kay (Lass Kay Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Beauty Bridget Reward",
+            "name": "Récompense · Beauty Bridget (Beauty Bridget Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Beauty Tamia Reward",
+            "name": "Récompense · Beauty Tamia (Beauty Tamia Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Beauty Tamia Info",
+            "name": "Information · Beauty Tamia (Beauty Tamia Info)"
+          },
+          {
+            "ref": "Cities/Celadon City/Picnicker Tina Reward",
+            "name": "Récompense · Picnicker Tina (Picnicker Tina Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Cooltrainer Mary Reward",
+            "name": "Récompense · Cooltrainer Mary (Cooltrainer Mary Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Beauty Lori Reward",
+            "name": "Récompense · Beauty Lori (Beauty Lori Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Lass Lisa Reward",
+            "name": "Récompense · Lass Lisa (Lass Lisa Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Lass Lisa Info",
+            "name": "Information · Lass Lisa (Lass Lisa Info)"
+          },
+          {
+            "ref": "Cities/Celadon City/Defeat Erika (Event)",
+            "name": "Vaincre Erika · événement (Defeat Erika (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Leader Erika Reward",
+            "name": "Récompense · Leader Erika (Leader Erika Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Erika Info 1",
+            "name": "Erika · Information 1 (Erika Info 1)"
+          },
+          {
+            "ref": "Cities/Celadon City/Celadon Gym Prize",
+            "name": "Prix · Celadon Gym (Celadon Gym Prize)"
+          },
+          {
+            "ref": "Cities/Celadon City/Erika TM",
+            "name": "CT · Erika (Erika TM)"
+          },
+          {
+            "ref": "Cities/Celadon City/Erika Info 2",
+            "name": "Erika · Information 2 (Erika Info 2)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "x": 184,
+            "y": 488,
+            "force_invisibility_rules": [
+              "$shuffle_gyms"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon Game Corner Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Game Corner Entrance",
+            "name": "Entrée · Celadon Game Corner (Celadon Game Corner Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 552,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store West Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store West Entrance",
+            "name": "Entrée · Celadon Department Store West (Celadon Department Store West Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 184,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store East Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store East Entrance",
+            "name": "Entrée · Celadon Department Store East (Celadon Department Store East Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 248,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums Front Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums Front Entrance",
+            "name": "Entrée · Celadon Condominiums Front (Celadon Condominiums Front Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 488,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Celadon Game Corner Prize Room Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Game Corner Prize Room Entrance",
+            "name": "Entrée · Celadon Game Corner Prize Room (Celadon Game Corner Prize Room Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 632,
+            "y": 328
+          }
+        ]
+      },
+      {
+        "name": "Celadon Restaurant Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Restaurant Entrance",
+            "name": "Entrée · Celadon Restaurant (Celadon Restaurant Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 600,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Celadon Rocket House Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Rocket House Entrance",
+            "name": "Entrée · Celadon Rocket House (Celadon Rocket House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 664,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Celadon Hotel Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Hotel Entrance",
+            "name": "Entrée · Celadon Hotel (Celadon Hotel Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 792,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums Back Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums Back Entrance",
+            "name": "Entrée · Celadon Condominiums Back (Celadon Condominiums Back Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 488,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Celadon Gym Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Gym Entrance",
+            "name": "Entrée · Celadon Gym (Celadon Gym Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 184,
+            "y": 488
+          }
+        ]
+      },
+      {
+        "name": "Celadon Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Pokemon Center Entrance",
+            "name": "Entrée · Celadon Pokemon Center (Celadon Pokemon Center Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_city",
+            "shape": "diamond",
+            "x": 776,
+            "y": 184
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Pokémon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/PC Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_pokemon_center_1f",
+            "x": 184,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Celadon Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Pokemon Center 1F Exit",
+            "name": "Sortie · Celadon Pokemon Center 1F (Celadon Pokemon Center 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Department Store 1F",
+    "children": [
+      {
+        "name": "Celadon Department Store 1F West Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 1F West Exit",
+            "name": "Sortie · Celadon Department Store 1F West (Celadon Department Store 1F West Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_1f",
+            "shape": "diamond",
+            "x": 40,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 1F East Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 1F East Exit",
+            "name": "Sortie · Celadon Department Store 1F East (Celadon Department Store 1F East Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_1f",
+            "shape": "diamond",
+            "x": 168,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 1F Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 1F Stairs",
+            "name": "Escalier · Celadon Department Store 1F (Celadon Department Store 1F Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_1f",
+            "shape": "diamond",
+            "x": 64,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Department Store 2F",
+    "children": [
+      {
+        "name": "TM Shop Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/TM Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_2f",
+            "x": 24,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Item Shop Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_2f",
+            "x": 24,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Woman",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Woman Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_2f",
+            "x": 184,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 2F West Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 2F West Stairs",
+            "name": "Escalier · Celadon Department Store 2F West (Celadon Department Store 2F West Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_2f",
+            "shape": "diamond",
+            "x": 48,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 2F East Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 2F East Stairs",
+            "name": "Escalier · Celadon Department Store 2F East (Celadon Department Store 2F East Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_2f",
+            "shape": "diamond",
+            "x": 160,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Department Store 3F",
+    "children": [
+      {
+        "name": "Celadon Department Store 3F East Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 3F East Stairs",
+            "name": "Escalier · Celadon Department Store 3F East (Celadon Department Store 3F East Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_3f",
+            "shape": "diamond",
+            "x": 160,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 3F West Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 3F West Stairs",
+            "name": "Escalier · Celadon Department Store 3F West (Celadon Department Store 3F West Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_3f",
+            "shape": "diamond",
+            "x": 48,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Department Store 4F",
+    "children": [
+      {
+        "name": "Evo Shop Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Evo Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_4f",
+            "x": 56,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 4F West Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 4F West Stairs",
+            "name": "Escalier · Celadon Department Store 4F West (Celadon Department Store 4F West Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_4f",
+            "shape": "diamond",
+            "x": 48,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 4F East Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 4F East Stairs",
+            "name": "Escalier · Celadon Department Store 4F East (Celadon Department Store 4F East Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_4f",
+            "shape": "diamond",
+            "x": 160,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Department Store 5F",
+    "children": [
+      {
+        "name": "Vitamin Shop Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Vitamin Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_5f",
+            "x": 24,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Battle Shop Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Battle Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_5f",
+            "x": 24,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 5F East Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 5F East Stairs",
+            "name": "Escalier · Celadon Department Store 5F East (Celadon Department Store 5F East Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_5f",
+            "shape": "diamond",
+            "x": 160,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store 5F West Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store 5F West Stairs",
+            "name": "Escalier · Celadon Department Store 5F West (Celadon Department Store 5F West Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_5f",
+            "shape": "diamond",
+            "x": 48,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Department Store Roof",
+    "children": [
+      {
+        "name": "Vending Machines",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Buy Fresh Water (Event)",
+            "name": "Acheter · Eau Fraîche · événement (Fresh Water (Event)) (Buy Fresh Water (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Buy Soda Pop (Event)",
+            "name": "Acheter · Soda Cool · événement (Soda Pop (Event)) (Buy Soda Pop (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Buy Lemonade (Event)",
+            "name": "Acheter · Limonade · événement (Lemonade (Event)) (Buy Lemonade (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Vending Machine Items",
+            "name": "Objets du distributeur (Vending Machine Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_roof",
+            "x": 184,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Thirsty Girl",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Thirsty Girl Gift (Give Fresh Water)",
+            "name": "Cadeau · donner une Eau Fraîche (Fresh Water) (Gift (Give Fresh Water))"
+          },
+          {
+            "ref": "Cities/Celadon City/Thirsty Girl Gift (Give Soda Pop)",
+            "name": "Cadeau · donner un Soda Cool (Soda Pop) (Gift (Give Soda Pop))"
+          },
+          {
+            "ref": "Cities/Celadon City/Thirsty Girl Gift (Give Lemonade)",
+            "name": "Cadeau · donner une Limonade (Lemonade) (Gift (Give Lemonade))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_roof",
+            "x": 88,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Celadon Department Store Roof Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Department Store Roof Exit",
+            "name": "Sortie · Celadon Department Store Roof (Celadon Department Store Roof Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_department_store_roof",
+            "shape": "diamond",
+            "x": 248,
+            "y": 104
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Condominiums 1F",
+    "children": [
+      {
+        "name": "Tea Woman",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Tea Woman Gift",
+            "name": "Cadeau (Gift)"
+          },
+          {
+            "ref": "Cities/Celadon City/Tea Woman Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "x": 40,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Brock",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Brock Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "x": 8,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Misty",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Misty Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "x": 88,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Erika",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Erika Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "x": 56,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 1F Front Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 1F Front Exit",
+            "name": "Sortie · Celadon Condominiums 1F Front (Celadon Condominiums 1F Front Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "shape": "diamond",
+            "x": 200,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 1F Back Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 1F Back Exit",
+            "name": "Sortie · Celadon Condominiums 1F Back (Celadon Condominiums 1F Back Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "shape": "diamond",
+            "x": 40,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 1F Northeast Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 1F Northeast Stairs",
+            "name": "Escalier · Celadon Condominiums 1F Northeast (Celadon Condominiums 1F Northeast Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "shape": "diamond",
+            "x": 208,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 1F Northwest Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 1F Northwest Stairs",
+            "name": "Escalier · Celadon Condominiums 1F Northwest (Celadon Condominiums 1F Northwest Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_1f",
+            "shape": "diamond",
+            "x": 80,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Condominiums 2F",
+    "children": [
+      {
+        "name": "Bookshelf",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Bookshelf Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_2f",
+            "x": 96,
+            "y": 112
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 2F Northeast Stairs (Left)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 2F Northeast Stairs (Left)",
+            "name": "Escalier · Celadon Condominiums 2F Northeast · gauche (Celadon Condominiums 2F Northeast Stairs (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_2f",
+            "shape": "diamond",
+            "x": 176,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 2F Northeast Stairs (Right)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 2F Northeast Stairs (Right)",
+            "name": "Escalier · Celadon Condominiums 2F Northeast · droite (Celadon Condominiums 2F Northeast Stairs (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_2f",
+            "shape": "diamond",
+            "x": 208,
+            "y": 44
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 2F Northwest Stairs (Right)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 2F Northwest Stairs (Right)",
+            "name": "Escalier · Celadon Condominiums 2F Northwest · droite (Celadon Condominiums 2F Northwest Stairs (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_2f",
+            "shape": "diamond",
+            "x": 80,
+            "y": 44
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 2F Northwest Stairs (Left)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 2F Northwest Stairs (Left)",
+            "name": "Escalier · Celadon Condominiums 2F Northwest · gauche (Celadon Condominiums 2F Northwest Stairs (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_2f",
+            "shape": "diamond",
+            "x": 32,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Condominiums 3F",
+    "children": [
+      {
+        "name": "Celadon Condominiums 3F Northeast Stairs (Right)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 3F Northeast Stairs (Right)",
+            "name": "Escalier · Celadon Condominiums 3F Northeast · droite (Celadon Condominiums 3F Northeast Stairs (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_3f",
+            "shape": "diamond",
+            "x": 208,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 3F Northeast Stairs (Left)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 3F Northeast Stairs (Left)",
+            "name": "Escalier · Celadon Condominiums 3F Northeast · gauche (Celadon Condominiums 3F Northeast Stairs (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_3f",
+            "shape": "diamond",
+            "x": 176,
+            "y": 44
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 3F Northwest Stairs (Left)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 3F Northwest Stairs (Left)",
+            "name": "Escalier · Celadon Condominiums 3F Northwest · gauche (Celadon Condominiums 3F Northwest Stairs (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_3f",
+            "shape": "diamond",
+            "x": 32,
+            "y": 44
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums 3F Northwest Stairs (Right)",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums 3F Northwest Stairs (Right)",
+            "name": "Escalier · Celadon Condominiums 3F Northwest · droite (Celadon Condominiums 3F Northwest Stairs (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_3f",
+            "shape": "diamond",
+            "x": 80,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Condominiums Roof",
+    "children": [
+      {
+        "name": "Celadon Condominiums Roof Northeast Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums Roof Northeast Stairs",
+            "name": "Escalier · Celadon Condominiums Roof Northeast (Celadon Condominiums Roof Northeast Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_roof",
+            "shape": "diamond",
+            "x": 176,
+            "y": 44
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums Roof Northwest Stairs",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums Roof Northwest Stairs",
+            "name": "Escalier · Celadon Condominiums Roof Northwest (Celadon Condominiums Roof Northwest Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_roof",
+            "shape": "diamond",
+            "x": 80,
+            "y": 44
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums Roof Room Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums Roof Room Entrance",
+            "name": "Entrée · Celadon Condominiums Roof Room (Celadon Condominiums Roof Room Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_roof",
+            "shape": "diamond",
+            "x": 40,
+            "y": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Condominiums Roof Room",
+    "children": [
+      {
+        "name": "Pokémon",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Roof Room Pokémon",
+            "name": "Pokémon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_roof_room",
+            "x": 120,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Celadon Condominiums Roof Room Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Condominiums Roof Room Exit",
+            "name": "Sortie · Celadon Condominiums Roof Room (Celadon Condominiums Roof Room Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_condominiums_roof_room",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Game Corner",
+    "children": [
+      {
+        "name": "Fisherman",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Fisherman Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Scientist",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Scientist Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 216,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Gentleman",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Gentleman Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 264,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Southwest Hidden Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Southwest Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 40,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "South Hidden Item (Left)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner South Hidden Item (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 104,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "South Hidden Item (Right)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner South Hidden Item (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 200,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Southeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Southeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 248,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "West Hidden Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner West Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 56,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Center Hidden Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Center Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 152,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "East Hidden Item (Left)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner East Hidden Item (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 248,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "East Hidden Item (Right)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner East Hidden Item (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 280,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Northwest Hidden Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Northwest Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 40,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "North Hidden Item (Left)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner North Hidden Item (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 136,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "North Hidden Item (Right)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner North Hidden Item (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 168,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Northeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Northeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 216,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "x": 184,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Game Corner Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Game Corner Exit",
+            "name": "Sortie · Celadon Game Corner (Celadon Game Corner Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "shape": "diamond",
+            "x": 152,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Rocket Hideout Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Rocket Hideout Entrance",
+            "name": "Entrée · Repaire Rocket (Rocket Hideout Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner",
+            "shape": "diamond",
+            "x": 256,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Game Corner Prize Room",
+    "children": [
+      {
+        "name": "Worker (Left)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Items",
+            "name": "Lots du Casino (Prize Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner_prize_room",
+            "x": 40,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Worker (Right)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize TMs",
+            "name": "CT du Casino (TMs) (Prize TMs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner_prize_room",
+            "x": 104,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Worker (Middle)",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 1",
+            "name": "Pokémon du Casino 1 (Prize Pokémon 1)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 2",
+            "name": "Pokémon du Casino 2 (Prize Pokémon 2)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 3",
+            "name": "Pokémon du Casino 3 (Prize Pokémon 3)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 4",
+            "name": "Pokémon du Casino 4 (Prize Pokémon 4)"
+          },
+          {
+            "ref": "Cities/Celadon City/Game Corner Prize Pokémon 5",
+            "name": "Pokémon du Casino 5 (Prize Pokémon 5)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner_prize_room",
+            "x": 72,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Game Corner Prize Room Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Game Corner Prize Room Exit",
+            "name": "Sortie · Celadon Game Corner Prize Room (Celadon Game Corner Prize Room Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_game_corner_prize_room",
+            "shape": "diamond",
+            "x": 72,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Gym",
+    "children": [
+      {
+        "name": "Lass Kay",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Lass Kay Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 56,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Beauty Bridget",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Beauty Bridget Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 152,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Beauty Tamia",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Beauty Tamia Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Beauty Tamia Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 40,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Tina",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Picnicker Tina Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 168,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Cooltrainer Mary",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Cooltrainer Mary Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 136,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Beauty Lori",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Beauty Lori Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 88,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Lass Lisa",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Lass Lisa Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Lass Lisa Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 120,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Erika",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Defeat Erika (Event)",
+            "name": "Vaincre Erika · événement (Defeat Erika (Event))"
+          },
+          {
+            "ref": "Cities/Celadon City/Leader Erika Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Cities/Celadon City/Erika Info 1",
+            "name": "Information 1 (Info 1)"
+          },
+          {
+            "ref": "Cities/Celadon City/Celadon Gym Prize",
+            "name": "Prix de l’Arène (Gym Prize)"
+          },
+          {
+            "ref": "Cities/Celadon City/Erika TM",
+            "name": "CT (TM)"
+          },
+          {
+            "ref": "Cities/Celadon City/Erika Info 2",
+            "name": "Information 2 (Info 2)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "x": 104,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Celadon Gym Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Gym Exit",
+            "name": "Sortie · Celadon Gym (Celadon Gym Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_gym",
+            "shape": "diamond",
+            "x": 104,
+            "y": 296
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Restaurant",
+    "children": [
+      {
+        "name": "Coin Case Man",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Coin Case Man Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_restaurant",
+            "x": 24,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Celadon Restaurant Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Restaurant Exit",
+            "name": "Sortie · Celadon Restaurant (Celadon Restaurant Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_restaurant",
+            "shape": "diamond",
+            "x": 104,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Rocket House",
+    "children": [
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Rocket House Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_rocket_house",
+            "x": 88,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Celadon Rocket House Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Rocket House Exit",
+            "name": "Sortie · Celadon Rocket House (Celadon Rocket House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_rocket_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celadon Hotel",
+    "children": [
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Cities/Celadon City/Hotel Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_hotel",
+            "x": 216,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Celadon Hotel Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Celadon City/Celadon Hotel Exit",
+            "name": "Sortie · Celadon Hotel (Celadon Hotel Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "celadon_hotel",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  }
+]

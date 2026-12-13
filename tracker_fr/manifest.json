@@ -1,0 +1,16 @@
+{
+  "name": "Nuz’ (FR bilingue — C227)",
+  "game_name": "Pokemon Nuz'",
+  "package_version": "4.1.227.0",
+  "package_uid": "pokemon_nuz_fr",
+  "author": "Vyneras",
+  "min_poptracker_version": "0.36.0",
+  "variants": {
+    "standard": {
+      "display_name": "Carte (horizontale)",
+      "flags": [
+        "ap"
+      ]
+    }
+  }
+}

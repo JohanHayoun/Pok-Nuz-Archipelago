@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Route 1",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 1/Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_1",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9 Mart Employee",
+        "sections": [
+          {
+            "ref": "Routes/Route 1/Free Sample"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_1",
+            "x": 104,
+            "y": 456
+          }
+        ]
+      }
+    ]
+  }
+]

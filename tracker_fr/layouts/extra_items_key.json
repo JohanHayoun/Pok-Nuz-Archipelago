@@ -1,0 +1,60 @@
+{
+  "extra_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "0,0",
+            "h_alignment": "center",
+            "rows": [
+              [
+                "hideout_key",
+                "machine_part",
+                "safari_pass",
+                "letter"
+              ]
+            ],
+            "item_size": "28,28",
+            "margin": "0,0"
+          }
+        ]
+      }
+    ]
+  },
+  "extra_item_grid_vertical": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "0,0",
+            "h_alignment": "center",
+            "rows": [
+              [
+                "hideout_key",
+                "machine_part",
+                "safari_pass",
+                "letter"
+              ]
+            ],
+            "item_size": "28,28",
+            "margin": "0,0"
+          }
+        ]
+      }
+    ]
+  }
+}

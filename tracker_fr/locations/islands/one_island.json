@@ -1,0 +1,330 @@
+[
+  {
+    "name": "One Island Town",
+    "children": [
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Islands/One Island Town/Unlock Fly Destination",
+            "name": "Débloquer la destination de Vol (Unlock Fly Destination)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/One Island Town/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/One Island Town/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/One Island Town/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/One Island Town/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Center",
+        "sections": [
+          {
+            "ref": "Islands/One Island Town/PC Item",
+            "name": "Objet du PC (PC Item)"
+          },
+          {
+            "ref": "Islands/One Island Town/Delivery for Lostelle's Dad",
+            "name": "Livraison au père de Lostelle (Delivery for Lostelle's Dad)"
+          },
+          {
+            "ref": "Islands/One Island Town/Meet Celio",
+            "name": "Rencontrer Ciléo (Celio) (Meet Celio)"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Gift (Deliver Ruby)",
+            "name": "Cadeau · Ciléo · donner le Rubis (Ruby) (Celio Gift (Deliver Ruby))"
+          },
+          {
+            "ref": "Islands/One Island Town/Restore Pokémon Network Machine (Event)",
+            "name": "Restaurer la machine réseau Pokémon · événement (Restore Pokémon Network Machine (Event))"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Gift (Deliver Sapphire)",
+            "name": "Cadeau · Ciléo · donner le Saphir (Sapphire) (Celio Gift (Deliver Sapphire))"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Info 1",
+            "name": "Ciléo · Information 1 (Celio Info 1)"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Info 2",
+            "name": "Ciléo · Information 2 (Celio Info 2)"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Info 3",
+            "name": "Ciléo · Information 3 (Celio Info 3)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island",
+            "x": 232,
+            "y": 88,
+            "force_invisibility_rules": [
+              "$shuffle_pokemon_centers"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "One Island Old Couple's House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Old Couple's House Entrance",
+            "name": "Entrée · One Island Old Couple's House (One Island Old Couple's House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island",
+            "shape": "diamond",
+            "x": 312,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "One Island Lass' House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Lass' House Entrance",
+            "name": "Entrée · One Island Lass' House (One Island Lass' House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island",
+            "shape": "diamond",
+            "x": 136,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "One Island Harbor Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Harbor Entrance",
+            "name": "Entrée · One Island Harbor (One Island Harbor Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island",
+            "shape": "diamond",
+            "x": 200,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "One Island Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Pokemon Center Entrance",
+            "name": "Entrée · One Island Pokemon Center (One Island Pokemon Center Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island",
+            "shape": "diamond",
+            "x": 232,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "One Island Pokémon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Islands/One Island Town/PC Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island_pokemon_center_1f",
+            "x": 152,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Bill",
+        "sections": [
+          {
+            "ref": "Islands/One Island Town/Delivery for Lostelle's Dad",
+            "name": "Livraison au père de Lostelle (Delivery for Lostelle's Dad)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island_pokemon_center_1f",
+            "x": 232,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Celio",
+        "sections": [
+          {
+            "ref": "Islands/One Island Town/Meet Celio",
+            "name": "Rencontre (Meet)"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Gift (Deliver Ruby)",
+            "name": "Cadeau · donner le Rubis (Ruby) (Gift (Deliver Ruby))"
+          },
+          {
+            "ref": "Islands/One Island Town/Restore Pokémon Network Machine (Event)",
+            "name": "Restaurer la machine réseau Pokémon · événement (Restore Pokémon Network Machine (Event))"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Gift (Deliver Sapphire)",
+            "name": "Cadeau · donner le Saphir (Sapphire) (Gift (Deliver Sapphire))"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Info 1",
+            "name": "Information 1 (Info 1)"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Info 2",
+            "name": "Information 2 (Info 2)"
+          },
+          {
+            "ref": "Islands/One Island Town/Celio Info 3",
+            "name": "Information 3 (Info 3)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island_pokemon_center_1f",
+            "x": 248,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "One Island Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Pokemon Center 1F Exit",
+            "name": "Sortie · One Island Pokemon Center 1F (One Island Pokemon Center 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 152,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "One Island Old Couple's House",
+    "children": [
+      {
+        "name": "One Island Old Couple's House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Old Couple's House Exit",
+            "name": "Sortie · One Island Old Couple's House (One Island Old Couple's House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island_old_couples_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "One Island Lass' House",
+    "children": [
+      {
+        "name": "One Island Lass' House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Lass' House Exit",
+            "name": "Sortie · One Island Lass' House (One Island Lass' House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island_lass_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "One Island Harbor",
+    "children": [
+      {
+        "name": "One Island Harbor Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/One Island Town/One Island Harbor Exit",
+            "name": "Sortie · One Island Harbor (One Island Harbor Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "one_island_harbor",
+            "shape": "diamond",
+            "x": 136,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  }
+]

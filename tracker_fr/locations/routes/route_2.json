@@ -1,0 +1,379 @@
+[
+  {
+    "name": "Route 2",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 2/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_2_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "North Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 2/North Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_south",
+            "x": 280,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "South Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 2/South Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_south",
+            "x": 280,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Gate",
+        "sections": [
+          {
+            "ref": "Routes/Route 2/Oak's Aide Gift (Pokédex Progress)",
+            "name": "Cadeau de l’assistant du Prof. Chen (Oak's Aide Gift (Pokédex Progress))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_south",
+            "x": 304,
+            "y": 104,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          },
+          {
+            "map": "route_2_south",
+            "x": 304,
+            "y": 24,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trade House",
+        "sections": [
+          {
+            "ref": "Routes/Route 2/GBA Kid Trade Pokémon",
+            "name": "Échange · Enfant à la GBA (GBA Kid Trade Pokémon)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_north",
+            "x": 280,
+            "y": 360,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Viridian Forest South Gate Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Viridian Forest South Gate Entrance",
+            "name": "Entrée · Viridian Forest South Gate (Viridian Forest South Gate Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_south",
+            "shape": "diamond",
+            "x": 96,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Viridian Forest North Gate Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Viridian Forest North Gate Entrance",
+            "name": "Entrée · Viridian Forest North Gate (Viridian Forest North Gate Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_north",
+            "shape": "diamond",
+            "x": 96,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Route 2 Trade House Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Route 2 Trade House Entrance",
+            "name": "Entrée · Route 2 Trade House (Route 2 Trade House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_north",
+            "shape": "diamond",
+            "x": 280,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Route 2 Gate North Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Route 2 Gate North Entrance",
+            "name": "Entrée · Route 2 Gate North (Route 2 Gate North Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_south",
+            "shape": "diamond",
+            "x": 304,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Route 2 Gate South Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Route 2 Gate South Entrance",
+            "name": "Entrée · Route 2 Gate South (Route 2 Gate South Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_south",
+            "shape": "diamond",
+            "x": 304,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Diglett's Cave North Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Diglett's Cave North Entrance",
+            "name": "Entrée · Diglett's Cave North (Diglett's Cave North Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_north",
+            "shape": "diamond",
+            "x": 280,
+            "y": 184
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Route 2 Gate",
+    "children": [
+      {
+        "name": "Oak's Aide",
+        "sections": [
+          {
+            "ref": "Routes/Route 2/Oak's Aide Gift (Pokédex Progress)",
+            "name": "Cadeau selon le Pokédex (Gift (Pokédex Progress))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_gate",
+            "x": 72,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Route 2 Gate North Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Route 2 Gate North Exit",
+            "name": "Sortie · Route 2 Gate North (Route 2 Gate North Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_gate",
+            "shape": "diamond",
+            "x": 120,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Route 2 Gate South Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Route 2 Gate South Exit",
+            "name": "Sortie · Route 2 Gate South (Route 2 Gate South Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_gate",
+            "shape": "diamond",
+            "x": 120,
+            "y": 168
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Viridian Forest South Entrance",
+    "children": [
+      {
+        "name": "Viridian Forest South Gate South Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Viridian Forest South Gate South Exit",
+            "name": "Sortie · Viridian Forest South Gate South (Viridian Forest South Gate South Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "viridian_forest_south_entrance",
+            "shape": "diamond",
+            "x": 120,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Viridian Forest South Gate North Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Viridian Forest South Gate North Exit",
+            "name": "Sortie · Viridian Forest South Gate North (Viridian Forest South Gate North Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "viridian_forest_south_entrance",
+            "shape": "diamond",
+            "x": 120,
+            "y": 24
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Viridian Forest North Entrance",
+    "children": [
+      {
+        "name": "Viridian Forest North Gate North Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Viridian Forest North Gate North Exit",
+            "name": "Sortie · Viridian Forest North Gate North (Viridian Forest North Gate North Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "viridian_forest_north_entrance",
+            "shape": "diamond",
+            "x": 120,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Viridian Forest North Gate South Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Viridian Forest North Gate South Exit",
+            "name": "Sortie · Viridian Forest North Gate South (Viridian Forest North Gate South Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "viridian_forest_north_entrance",
+            "shape": "diamond",
+            "x": 120,
+            "y": 168
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Route 2 Trade House",
+    "children": [
+      {
+        "name": "GBA Kid",
+        "sections": [
+          {
+            "ref": "Routes/Route 2/GBA Kid Trade Pokémon",
+            "name": "Échange de Pokémon (Trade Pokémon)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_trade_house",
+            "x": 120,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Route 2 Trade House Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 2/Route 2 Trade House Exit",
+            "name": "Sortie · Route 2 Trade House (Route 2 Trade House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_2_trade_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

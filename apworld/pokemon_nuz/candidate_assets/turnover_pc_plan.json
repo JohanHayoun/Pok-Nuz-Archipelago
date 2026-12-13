@@ -1,0 +1,44 @@
+{
+  "diagnostic_only": true,
+  "installed": false,
+  "mode": "turnover seeds only",
+  "base_sha256": "6370d7290751394b2676dc722f6ae4b81bb30976cc46558a94d7f384150df7aa",
+  "patches": [
+    {
+      "offset": "0x1ad8e8",
+      "expected": "76d91a08",
+      "replacement": "0080f108"
+    },
+    {
+      "offset": "0x1ad930",
+      "expected": "76d91a08",
+      "replacement": "0080f108"
+    },
+    {
+      "offset": "0xf18000",
+      "expected": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "replacement": "0f000e80f108090405c2d81a0802cae3dfd9e1e3e200e7e8e3e6d5dbd900dde700d8dde7d5d6e0d9d8adff"
+    }
+  ],
+  "original_routes": {
+    "pokemon_storage": "0x081ad976",
+    "item_pc": "0x081ad961",
+    "main_menu": "0x081ad8c2",
+    "global_pc_flag": "0x841",
+    "storage_special": "0x0808fa29",
+    "item_pc_special": "0x080f133d"
+  },
+  "candidate_script_special_refs": [
+    "0x81ad993"
+  ],
+  "candidate_native_pointer_refs": [
+    "0x81678d4"
+  ],
+  "limitations": [
+    "no full control flow proof",
+    "no alternate entry coverage",
+    "no in-game menu execution",
+    "selection remains visible, denied with dialogue",
+    "not installed"
+  ]
+}

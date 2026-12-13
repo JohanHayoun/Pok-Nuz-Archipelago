@@ -1,0 +1,101 @@
+{
+  "tracker_default": {
+    "type": "container",
+    "background": "#000000",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "dock",
+          "dock": "left",
+          "content": [
+            {
+              "type": "layout",
+              "key": "item_layout_vertical"
+            }
+          ]
+        },
+        {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "map_layout_vertical"
+          }
+        }
+      ]
+    }
+  },
+  "settings_popup": {
+    "type": "dock",
+    "content": {
+      "type": "tabbed",
+      "tabs": [
+        {
+          "title": "Paramètres",
+          "content": {
+            "type": "array",
+            "orientation": "vertical",
+            "h_alignment": "left",
+            "content": [
+              {
+                "type": "group",
+                "header": "Ligue et après-Ligue",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "shuffle_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Logique",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "logic_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Grottes sombres supplémentaires",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "dark_cave_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Entrées",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "entrance_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Prérequis",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "requirement_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Ville de départ",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "start_town_grid"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

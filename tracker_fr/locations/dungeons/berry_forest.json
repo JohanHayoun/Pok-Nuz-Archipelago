@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Berry Forest",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Berry Forest/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Berry Forest/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Berry Forest/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Berry Forest/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 872,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Center Hidden Item (Right)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Center Hidden Item (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 504,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "East Hidden Item (Left)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/East Hidden Item (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 600,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Southeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Southeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 744,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "East Hidden Item (Right)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/East Hidden Item (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 696,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Northeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Northeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 760,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Item Near North Pond",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Item Near North Pond",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 440,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Center Hidden Item (Left)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Center Hidden Item (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 408,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near West Pond (Right)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Hidden Item Near West Pond (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 232,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near West Pond (Left)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Hidden Item Near West Pond (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 184,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Northwest Hidden Item (Bottom)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Northwest Hidden Item (Bottom)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 248,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Northwest Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Northwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 200,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Northwest Hidden Item (Top)",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Northwest Hidden Item (Top)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 264,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "North Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/North Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 408,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Southwest Pond",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Hidden Item Near Southwest Pond",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 120,
+            "y": 488
+          }
+        ]
+      },
+      {
+        "name": "Item Past Southwest Pond",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Item Past Southwest Pond",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 200,
+            "y": 696
+          }
+        ]
+      },
+      {
+        "name": "Lostelle",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Rescue Lostelle (Event)",
+            "name": "Sauver Lostelle · événement (Rescue Lostelle (Event))"
+          },
+          {
+            "ref": "Dungeons/Berry Forest/Scary Pokémon",
+            "name": "Pokémon effrayant (Scary Pokémon)"
+          },
+          {
+            "ref": "Dungeons/Berry Forest/Lostelle Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 72,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Lostelle",
+        "sections": [
+          {
+            "ref": "Dungeons/Berry Forest/Hidden Item Near Lostelle",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "x": 136,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Berry Forest Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Berry Forest/Berry Forest Exit",
+            "name": "Sortie · Berry Forest (Berry Forest Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_forest",
+            "shape": "diamond",
+            "x": 696,
+            "y": 664
+          }
+        ]
+      }
+    ]
+  }
+]

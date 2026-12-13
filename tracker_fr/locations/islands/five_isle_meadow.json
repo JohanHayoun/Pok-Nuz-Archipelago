@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Five Isle Meadow",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Five Isle Meadow/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Islands/Five Isle Meadow/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Five Isle Meadow/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Five Isle Meadow/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Five Isle Meadow/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "five_isle_meadow",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item Behind Cuttable Tree",
+        "sections": [
+          {
+            "ref": "Islands/Five Isle Meadow/Item Behind Cuttable Tree",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "five_isle_meadow",
+            "x": 200,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Southwest Island Item",
+        "sections": [
+          {
+            "ref": "Islands/Five Isle Meadow/Southwest Island Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "five_isle_meadow",
+            "x": 56,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "North Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Islands/Five Isle Meadow/North Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "five_isle_meadow",
+            "x": 280,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Center Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Islands/Five Isle Meadow/Center Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "five_isle_meadow",
+            "x": 296,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "South Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Islands/Five Isle Meadow/South Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "five_isle_meadow",
+            "x": 184,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Rocket Warehouse Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Five Isle Meadow/Rocket Warehouse Entrance",
+            "name": "Entrée · Rocket Warehouse (Rocket Warehouse Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "five_isle_meadow",
+            "shape": "diamond",
+            "x": 200,
+            "y": 344
+          }
+        ]
+      }
+    ]
+  }
+]

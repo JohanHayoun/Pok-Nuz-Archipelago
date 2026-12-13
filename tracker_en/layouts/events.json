@@ -1,0 +1,44 @@
+{
+  "event_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "0,0",
+            "h_alignment": "center",
+            "item_size": "48,40",
+            "rows": [
+              [
+                "defeat_brock",
+                "defeat_misty",
+                "defeat_lt_surge",
+                "defeat_erika",
+                "defeat_koga",
+                "defeat_sabrina",
+                "defeat_blaine",
+                "defeat_giovanni"
+              ],
+              [
+                "deliver_oaks_parcel",
+                "defeat_route_22_rival",
+                "miguel_takes_fossil",
+                "save_bill",
+                "rescue_mr_fuji",
+                "liberate_silph_co",
+                "defeat_champion"
+              ]
+            ],
+            "margin": "0,0"
+          }
+        ]
+      }
+    ]
+  }
+}

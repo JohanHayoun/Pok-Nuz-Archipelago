@@ -1,0 +1,547 @@
+[
+  {
+    "name": "Four Island Town",
+    "children": [
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Unlock Fly Destination",
+            "name": "Débloquer la destination de Vol (Unlock Fly Destination)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Four Island Town/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Four Island Town/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encountes)"
+          },
+          {
+            "ref": "Islands/Four Island Town/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 728,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Center",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/PC Item",
+            "name": "Objet du PC (PC Item)"
+          },
+          {
+            "ref": "Islands/Four Island Town/Bookshelf Info",
+            "name": "Information sur l’étagère (Bookshelf Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 296,
+            "y": 328,
+            "force_invisibility_rules": [
+              "$shuffle_pokemon_centers"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Beach Southeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Beach Southeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 360,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Beach Northwest Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Beach Northwest Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 104,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Beach Item",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Beach Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 88,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Northeast Island Item",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Northeast Island Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 520,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Poké Mart",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Old Man Info",
+            "name": "Information du vieil homme (Old Man Info)"
+          },
+          {
+            "ref": "Islands/Four Island Town/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 360,
+            "y": 424,
+            "force_invisibility_rules": [
+              "$shuffle_marts"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Little Girl",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Little Girl Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 504,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Old Woman",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Old Woman Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "x": 424,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Four Island Pokemon Day Care Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Pokemon Day Care Entrance",
+            "name": "Entrée · Four Island Pokemon Day Care (Four Island Pokemon Day Care Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 200,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Move Tutor's House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Move Tutor's House Entrance",
+            "name": "Entrée · Move Tutor's House (Move Tutor's House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 408,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Lorelei's House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Lorelei's House Entrance",
+            "name": "Entrée · Lorelei's House (Lorelei's House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 536,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Sticker Man's House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Sticker Man's House Entrance",
+            "name": "Entrée · Sticker Man's House (Sticker Man's House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 408,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Icefall Cave Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Icefall Cave Entrance",
+            "name": "Entrée · Icefall Cave (Icefall Cave Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 616,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Four Island Harbor Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Harbor Entrance",
+            "name": "Entrée · Four Island Harbor (Four Island Harbor Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 168,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Four Island Poke Mart Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Poke Mart Entrance",
+            "name": "Entrée · Four Island Poke Mart (Four Island Poke Mart Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 360,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Four Island Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Pokemon Center Entrance",
+            "name": "Entrée · Four Island Pokemon Center (Four Island Pokemon Center Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island",
+            "shape": "diamond",
+            "x": 296,
+            "y": 328
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Four Island Pokémon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/PC Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_pokemon_center_1f",
+            "x": 184,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Bookshelf",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Bookshelf Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_pokemon_center_1f",
+            "x": 48,
+            "y": 32
+          }
+        ]
+      },
+      {
+        "name": "Four Island Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Pokemon Center 1F Exit",
+            "name": "Sortie · Four Island Pokemon Center 1F (Four Island Pokemon Center 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Four Island Mart",
+    "children": [
+      {
+        "name": "Old Man",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Old Man Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_mart",
+            "x": 104,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Poké Mart Clerk",
+        "sections": [
+          {
+            "ref": "Islands/Four Island Town/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_mart",
+            "x": 40,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Four Island Poke Mart Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Poke Mart Exit",
+            "name": "Sortie · Four Island Poke Mart (Four Island Poke Mart Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_mart",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Four Island Pokemon Day Care",
+    "children": [
+      {
+        "name": "Four Island Pokemon Day Care Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Pokemon Day Care Exit",
+            "name": "Sortie · Four Island Pokemon Day Care (Four Island Pokemon Day Care Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_pokemon_day_care",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Move Tutor's House",
+    "children": [
+      {
+        "name": "Move Tutor's House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Move Tutor's House Exit",
+            "name": "Sortie · Move Tutor's House (Move Tutor's House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_move_tutors_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lorelei's House",
+    "children": [
+      {
+        "name": "Lorelei's House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Lorelei's House Exit",
+            "name": "Sortie · Lorelei's House (Lorelei's House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "loreleis_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sticker Man's House",
+    "children": [
+      {
+        "name": "Sticker Man's House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Sticker Man's House Exit",
+            "name": "Sortie · Sticker Man's House (Sticker Man's House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sticker_mans_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Four Island Harbor",
+    "children": [
+      {
+        "name": "Four Island Harbor Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Four Island Town/Four Island Harbor Exit",
+            "name": "Sortie · Four Island Harbor (Four Island Harbor Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "four_island_harbor",
+            "shape": "diamond",
+            "x": 136,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  }
+]

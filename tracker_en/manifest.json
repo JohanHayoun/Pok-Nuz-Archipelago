@@ -1,0 +1,16 @@
+{
+  "name": "Nuz’ (English beta)",
+  "game_name": "Pokemon Nuz'",
+  "package_version": "4.1.222.0",
+  "package_uid": "pokemon_nuz_en",
+  "author": "Vyneras",
+  "min_poptracker_version": "0.36.0",
+  "variants": {
+    "standard": {
+      "display_name": "Map Tracker (Horizontal)",
+      "flags": [
+        "ap"
+      ]
+    }
+  }
+}

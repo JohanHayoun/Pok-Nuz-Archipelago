@@ -1,0 +1,277 @@
+[
+  {
+    "name": "Route 24",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Routes/Route 24/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Routes/Route 24/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 24/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 24/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 24/Clear Nugget Bridge",
+            "name": "Traverser le Pont Pépite (Nugget Bridge) (Clear Nugget Bridge)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32818"
+            ],
+            "access_rules": [
+              "^$location_access|Route 24 - Team Rocket Grunt"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 200,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Northwest Ledge Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Northwest Ledge Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 184,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Northeast Ledge Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Northeast Ledge Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 312,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Cale",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Bug Catcher Cale Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32818"
+            ],
+            "access_rules": [
+              "^$location_access|Route 24 - Bug Catcher Cale Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 200,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Camper Ethan",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Camper Ethan Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32818"
+            ],
+            "access_rules": [
+              "^$location_access|Route 24 - Camper Ethan Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 200,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Camper Shane",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Camper Shane Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32818"
+            ],
+            "access_rules": [
+              "^$location_access|Route 24 - Camper Ethan Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 88,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Lass Ali",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Lass Ali Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32818"
+            ],
+            "access_rules": [
+              "^$location_access|Route 24 - Lass Ali Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 168,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Lass Reli",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Lass Reli Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 24/Lass Reli Rematch Reward",
+            "name": "Récompense de revanche (Rematch Reward)"
+          },
+          {
+            "ref": "Routes/Route 24/Lass Reli Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32818"
+            ],
+            "access_rules": [
+              "^$location_access|Route 24 - Lass Ali Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 168,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Youngster Timmy",
+        "sections": [
+          {
+            "ref": "Routes/Route 24/Youngster Timmy Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 24/Youngster Timmy Rematch Reward",
+            "name": "Récompense de revanche (Rematch Reward)"
+          },
+          {
+            "ref": "Routes/Route 24/Youngster Timmy Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "ref": "Routes/Route 24/Youngster Timmy Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32818"
+            ],
+            "access_rules": [
+              "^$location_access|Route 24 - Youngster Timmy Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_24",
+            "x": 200,
+            "y": 408
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "name": "Exploration exit 1",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_1"
+  },
+  {
+    "name": "Exploration exit 2",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_2"
+  },
+  {
+    "name": "Exploration exit 3",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_3"
+  },
+  {
+    "name": "Exploration exit 4",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_4"
+  },
+  {
+    "name": "Exploration exit 5",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_5"
+  },
+  {
+    "name": "Exploration exit 6",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_6"
+  },
+  {
+    "name": "Exploration exit 7",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_7"
+  },
+  {
+    "name": "Exploration exit 8",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_8"
+  },
+  {
+    "name": "Exploration exit 9",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_9"
+  },
+  {
+    "name": "Exploration exit 10",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_10"
+  },
+  {
+    "name": "Exploration exit 11",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_11"
+  },
+  {
+    "name": "Exploration exit 12",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_12"
+  },
+  {
+    "name": "Exploration exit 13",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_13"
+  },
+  {
+    "name": "Exploration exit 14",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_14"
+  },
+  {
+    "name": "Exploration exit 15",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_15"
+  },
+  {
+    "name": "Exploration exit 16",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_16"
+  },
+  {
+    "name": "Exploration exit 17",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_17"
+  },
+  {
+    "name": "Exploration exit 18",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_18"
+  },
+  {
+    "name": "Exploration exit 19",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_19"
+  },
+  {
+    "name": "Exploration exit 20",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_20"
+  },
+  {
+    "name": "Exploration exit 21",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_21"
+  },
+  {
+    "name": "Exploration exit 22",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_22"
+  },
+  {
+    "name": "Exploration exit 23",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_23"
+  },
+  {
+    "name": "Exploration exit 24",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_24"
+  },
+  {
+    "name": "Exploration exit 25",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_25"
+  },
+  {
+    "name": "Exploration exit 26",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_26"
+  },
+  {
+    "name": "Exploration exit 27",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_27"
+  },
+  {
+    "name": "Exploration exit 28",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_28"
+  },
+  {
+    "name": "Exploration exit 29",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_29"
+  },
+  {
+    "name": "Exploration exit 30",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_30"
+  },
+  {
+    "name": "Exploration exit 31",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_31"
+  },
+  {
+    "name": "Exploration exit 32",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_32"
+  },
+  {
+    "name": "Exploration exit 33",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_33"
+  },
+  {
+    "name": "Exploration exit 34",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_34"
+  },
+  {
+    "name": "Exploration exit 35",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_35"
+  },
+  {
+    "name": "Exploration exit 36",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_36"
+  },
+  {
+    "name": "Exploration exit 37",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_37"
+  },
+  {
+    "name": "Exploration exit 38",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_38"
+  },
+  {
+    "name": "Exploration exit 39",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_39"
+  },
+  {
+    "name": "Exploration exit 40",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_40"
+  },
+  {
+    "name": "Exploration exit 41",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_41"
+  },
+  {
+    "name": "Exploration exit 42",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_42"
+  },
+  {
+    "name": "Exploration exit 43",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_43"
+  },
+  {
+    "name": "Exploration exit 44",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_44"
+  },
+  {
+    "name": "Exploration exit 45",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_45"
+  },
+  {
+    "name": "Exploration exit 46",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_46"
+  },
+  {
+    "name": "Exploration exit 47",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_47"
+  },
+  {
+    "name": "Exploration exit 48",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_48"
+  },
+  {
+    "name": "Exploration exit 49",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_49"
+  },
+  {
+    "name": "Exploration exit 50",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_50"
+  },
+  {
+    "name": "Exploration exit 51",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_51"
+  },
+  {
+    "name": "Exploration exit 52",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_52"
+  },
+  {
+    "name": "Exploration exit 53",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_53"
+  },
+  {
+    "name": "Exploration exit 54",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_54"
+  },
+  {
+    "name": "Exploration exit 55",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_55"
+  },
+  {
+    "name": "Exploration exit 56",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_56"
+  },
+  {
+    "name": "Exploration exit 57",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_57"
+  },
+  {
+    "name": "Exploration exit 58",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_58"
+  },
+  {
+    "name": "Exploration exit 59",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_59"
+  },
+  {
+    "name": "Exploration exit 60",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_60"
+  },
+  {
+    "name": "Exploration exit 61",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_61"
+  },
+  {
+    "name": "Exploration exit 62",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_62"
+  },
+  {
+    "name": "Exploration exit 63",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_63"
+  },
+  {
+    "name": "Exploration exit 64",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_64"
+  },
+  {
+    "name": "Exploration exit 65",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_65"
+  },
+  {
+    "name": "Exploration exit 66",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_66"
+  },
+  {
+    "name": "Exploration exit 67",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_67"
+  },
+  {
+    "name": "Exploration exit 68",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_68"
+  },
+  {
+    "name": "Exploration exit 69",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_69"
+  },
+  {
+    "name": "Exploration exit 70",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_70"
+  },
+  {
+    "name": "Exploration exit 71",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_71"
+  },
+  {
+    "name": "Exploration exit 72",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_72"
+  },
+  {
+    "name": "Exploration exit 73",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_73"
+  },
+  {
+    "name": "Exploration exit 74",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_74"
+  },
+  {
+    "name": "Exploration exit 75",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_75"
+  },
+  {
+    "name": "Exploration exit 76",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_76"
+  },
+  {
+    "name": "Exploration exit 77",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_77"
+  },
+  {
+    "name": "Exploration exit 78",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_78"
+  },
+  {
+    "name": "Exploration exit 79",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_79"
+  },
+  {
+    "name": "Exploration exit 80",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_80"
+  },
+  {
+    "name": "Exploration exit 81",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_81"
+  },
+  {
+    "name": "Exploration exit 82",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_82"
+  },
+  {
+    "name": "Exploration exit 83",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_83"
+  },
+  {
+    "name": "Exploration exit 84",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_84"
+  },
+  {
+    "name": "Exploration exit 85",
+    "type": "toggle",
+    "initial_active_state": false,
+    "codes": "nz_exit_marker_85"
+  }
+]

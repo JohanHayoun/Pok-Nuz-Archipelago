@@ -1,0 +1,230 @@
+[
+  {
+    "name": "Memorial Pillar",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Islands/Memorial Pillar/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Memorial Pillar/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Memorial Pillar/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Memorial Pillar/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "memorial_pillar_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass North Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Tall Grass North Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_north",
+            "x": 248,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass South Hidden Item (Left)",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Tall Grass South Hidden Item (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_north",
+            "x": 232,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass South Hidden Item (Right)",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Tall Grass South Hidden Item (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_north",
+            "x": 280,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Memorial Man",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Memorial Man Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_south",
+            "x": 136,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "South Island Item",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/South Island Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_south",
+            "x": 72,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "South Beach Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/South Beach Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_south",
+            "x": 136,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Bird Keeper Chaz",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Bird Keeper Chaz Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Memorial Pillar/Bird Keeper Chaz Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32788"
+            ],
+            "access_rules": [
+              "^$location_access|Memorial Pillar - Bird Keeper Milo Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_north",
+            "x": 232,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Bird Keeper Harold",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Bird Keeper Harold Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Memorial Pillar/Bird Keeper Harold Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32788"
+            ],
+            "access_rules": [
+              "^$location_access|Memorial Pillar - Bird Keeper Milo Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_north",
+            "x": 280,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Bird Keeper Milo",
+        "sections": [
+          {
+            "ref": "Islands/Memorial Pillar/Bird Keeper Milo Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Memorial Pillar/Bird Keeper Milo Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32788"
+            ],
+            "access_rules": [
+              "^$location_access|Memorial Pillar - Bird Keeper Milo Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "memorial_pillar_north",
+            "x": 200,
+            "y": 104
+          }
+        ]
+      }
+    ]
+  }
+]

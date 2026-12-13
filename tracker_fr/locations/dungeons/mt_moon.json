@@ -1,0 +1,929 @@
+[
+  {
+    "name": "Mt. Moon 1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 728,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Southwest Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Southwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 184,
+            "y": 568
+          }
+        ]
+      },
+      {
+        "name": "West Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - West Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 40,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "South Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - South Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 424,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Southeast Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Southeast Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 680,
+            "y": 568
+          }
+        ]
+      },
+      {
+        "name": "East Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - East Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 712,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Northwest Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Northwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 56,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Balding Man",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Balding Man Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 680,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Kent",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Bug Catcher Kent Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon 1F - Bug Catcher Kent Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 120,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Lass Iris",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Lass Iris Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon 1F - Lass Iris Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 328,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Super Nerd Jovan",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Super Nerd Jovan Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon 1F - Super Nerd Jovan Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 488,
+            "y": 568
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Robby",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Bug Catcher Robby Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon 1F - Bug Catcher Kent Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 584,
+            "y": 488
+          }
+        ]
+      },
+      {
+        "name": "Lass Miriam",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Lass Miriam Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon 1F - Lass Iris Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 536,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Youngster Josh",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Youngster Josh Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon 1F - Youngster Josh Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 216,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Hiker Marcos",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/1F - Hiker Marcos Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon 1F - Hiker Marcos Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "x": 120,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon 1F Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon 1F Exit",
+            "name": "Sortie · Mt. Moon 1F (Mt. Moon 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "shape": "diamond",
+            "x": 296,
+            "y": 616
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon 1F Northwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon 1F Northwest Ladder",
+            "name": "Échelle · Mt. Moon 1F Northwest (Mt. Moon 1F Northwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "shape": "diamond",
+            "x": 88,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon 1F Center Ladder (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon 1F Center Ladder (Left)",
+            "name": "Échelle · Mt. Moon 1F Center · gauche (Mt. Moon 1F Center Ladder (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "shape": "diamond",
+            "x": 312,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon 1F Center Ladder (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon 1F Center Ladder (Right)",
+            "name": "Échelle · Mt. Moon 1F Center · droite (Mt. Moon 1F Center Ladder (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_1f",
+            "shape": "diamond",
+            "x": 504,
+            "y": 264
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mt. Moon B1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "x": 744,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "First Tunnel East Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B1F - First Tunnel East Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "x": 632,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "First Tunnel West Rock Hidden Item (Right)",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B1F - First Tunnel West Rock Hidden Item (Right)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "x": 408,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "First Tunnel West Rock Hidden Item (Left)",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B1F - First Tunnel West Rock Hidden Item (Left)",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "x": 392,
+            "y": 568
+          }
+        ]
+      },
+      {
+        "name": "Second Tunnel Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B1F - Second Tunnel Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "x": 424,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Third Tunnel Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B1F - Third Tunnel Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "x": 104,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Fourth Tunnel Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B1F - Fourth Tunnel Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "x": 744,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F East Ladder (Fourth Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F East Ladder (Fourth Tunnel)",
+            "name": "Échelle · Mt. Moon B1F East · tunnel 4 (Mt. Moon B1F East Ladder (Fourth Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 728,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F Northeast Ladder (First Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F Northeast Ladder (First Tunnel)",
+            "name": "Échelle · Mt. Moon B1F Northeast · tunnel 1 (Mt. Moon B1F Northeast Ladder (First Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 696,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F Southwest Ladder (First Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F Southwest Ladder (First Tunnel)",
+            "name": "Échelle · Mt. Moon B1F Southwest · tunnel 1 (Mt. Moon B1F Southwest Ladder (First Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 424,
+            "y": 584
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F East Ladder (Second Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F East Ladder (Second Tunnel)",
+            "name": "Échelle · Mt. Moon B1F East · tunnel 2 (Mt. Moon B1F East Ladder (Second Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 408,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F West Ladder (Second Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F West Ladder (Second Tunnel)",
+            "name": "Échelle · Mt. Moon B1F West · tunnel 2 (Mt. Moon B1F West Ladder (Second Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 280,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F Northwest Ladder (Third Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F Northwest Ladder (Third Tunnel)",
+            "name": "Échelle · Mt. Moon B1F Northwest · tunnel 3 (Mt. Moon B1F Northwest Ladder (Third Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 56,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F Southeast Ladder (Third Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F Southeast Ladder (Third Tunnel)",
+            "name": "Échelle · Mt. Moon B1F Southeast · tunnel 3 (Mt. Moon B1F Southeast Ladder (Third Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 360,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B1F West Ladder (Fourth Tunnel)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B1F West Ladder (Fourth Tunnel)",
+            "name": "Échelle · Mt. Moon B1F West · tunnel 4 (Mt. Moon B1F West Ladder (Fourth Tunnel))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b1f",
+            "shape": "diamond",
+            "x": 632,
+            "y": 72
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mt. Moon B2F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 728,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Isolated Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Isolated Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 488,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Northeast Plateau Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Northeast Plateau Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 568,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Northeast Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Northeast Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 632,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "North Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - North Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 392,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Rock Near Fossils Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Rock Near Fossils Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 328,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Fossil",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Fossil",
+            "name": "Fossile (Fossil)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 224,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Northwest Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Northwest Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 56,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Super Nerd Miguel",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Super Nerd Miguel Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32791"
+            ],
+            "access_rules": [
+              "^$location_access|Mt. Moon B2F - Super Nerd Miguel Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 216,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "East Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - East Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 600,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "West Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - West Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 200,
+            "y": 328
+          }
+        ]
+      },
+      {
+        "name": "Isolated Room Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Isolated Room Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 296,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Northeast Room Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Dungeons/Mt. Moon/B2F - Northeast Room Team Rocket Grunt Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "x": 568,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B2F South Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B2F South Ladder",
+            "name": "Échelle · Mt. Moon B2F South (Mt. Moon B2F South Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "shape": "diamond",
+            "x": 280,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B2F Northeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B2F Northeast Ladder",
+            "name": "Échelle · Mt. Moon B2F Northeast (Mt. Moon B2F Northeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "shape": "diamond",
+            "x": 504,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B2F Center Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B2F Center Ladder",
+            "name": "Échelle · Mt. Moon B2F Center (Mt. Moon B2F Center Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "shape": "diamond",
+            "x": 408,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon B2F Northwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Mt. Moon/Mt. Moon B2F Northwest Ladder",
+            "name": "Échelle · Mt. Moon B2F Northwest (Mt. Moon B2F Northwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "mt_moon_b2f",
+            "shape": "diamond",
+            "x": 88,
+            "y": 168
+          }
+        ]
+      }
+    ]
+  }
+]

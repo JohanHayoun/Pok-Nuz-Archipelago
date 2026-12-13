@@ -1,0 +1,618 @@
+[
+  {
+    "name": "Zone tooltip state Altering Cave",
+    "type": "consumable",
+    "codes": "nz_tip_0",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Berry Forest",
+    "type": "consumable",
+    "codes": "nz_tip_1",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Bond Bridge",
+    "type": "consumable",
+    "codes": "nz_tip_2",
+    "min_quantity": 0,
+    "max_quantity": 12,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Canyon Entrance",
+    "type": "consumable",
+    "codes": "nz_tip_3",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Cape Brink",
+    "type": "consumable",
+    "codes": "nz_tip_4",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Celadon City",
+    "type": "consumable",
+    "codes": "nz_tip_5",
+    "min_quantity": 0,
+    "max_quantity": 9,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Cerulean Cave",
+    "type": "consumable",
+    "codes": "nz_tip_6",
+    "min_quantity": 0,
+    "max_quantity": 12,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Cerulean City",
+    "type": "consumable",
+    "codes": "nz_tip_7",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Cinnabar Island",
+    "type": "consumable",
+    "codes": "nz_tip_8",
+    "min_quantity": 0,
+    "max_quantity": 9,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Diglett's Cave",
+    "type": "consumable",
+    "codes": "nz_tip_9",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Dilford Chamber",
+    "type": "consumable",
+    "codes": "nz_tip_10",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Five Island Town",
+    "type": "consumable",
+    "codes": "nz_tip_11",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Five Isle Meadow",
+    "type": "consumable",
+    "codes": "nz_tip_12",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Four Island Town",
+    "type": "consumable",
+    "codes": "nz_tip_13",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Fuchsia City",
+    "type": "consumable",
+    "codes": "nz_tip_14",
+    "min_quantity": 0,
+    "max_quantity": 10,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Green Path",
+    "type": "consumable",
+    "codes": "nz_tip_15",
+    "min_quantity": 0,
+    "max_quantity": 7,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Icefall Cave",
+    "type": "consumable",
+    "codes": "nz_tip_16",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Kindle Road",
+    "type": "consumable",
+    "codes": "nz_tip_17",
+    "min_quantity": 0,
+    "max_quantity": 18,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Liptoo Chamber",
+    "type": "consumable",
+    "codes": "nz_tip_18",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Lost Cave",
+    "type": "consumable",
+    "codes": "nz_tip_19",
+    "min_quantity": 0,
+    "max_quantity": 8,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Memorial Pillar",
+    "type": "consumable",
+    "codes": "nz_tip_20",
+    "min_quantity": 0,
+    "max_quantity": 9,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Monean Chamber",
+    "type": "consumable",
+    "codes": "nz_tip_21",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Mt. Ember",
+    "type": "consumable",
+    "codes": "nz_tip_22",
+    "min_quantity": 0,
+    "max_quantity": 9,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Mt. Moon",
+    "type": "consumable",
+    "codes": "nz_tip_23",
+    "min_quantity": 0,
+    "max_quantity": 16,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state One Island Town",
+    "type": "consumable",
+    "codes": "nz_tip_24",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Outcast Island",
+    "type": "consumable",
+    "codes": "nz_tip_25",
+    "min_quantity": 0,
+    "max_quantity": 10,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Pallet Town",
+    "type": "consumable",
+    "codes": "nz_tip_26",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Pattern Bush",
+    "type": "consumable",
+    "codes": "nz_tip_27",
+    "min_quantity": 0,
+    "max_quantity": 18,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Pokemon Mansion",
+    "type": "consumable",
+    "codes": "nz_tip_28",
+    "min_quantity": 0,
+    "max_quantity": 14,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Pokemon Tower",
+    "type": "consumable",
+    "codes": "nz_tip_29",
+    "min_quantity": 0,
+    "max_quantity": 20,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Power Plant",
+    "type": "consumable",
+    "codes": "nz_tip_30",
+    "min_quantity": 0,
+    "max_quantity": 12,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Resort Gorgeous",
+    "type": "consumable",
+    "codes": "nz_tip_31",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Rixy Chamber",
+    "type": "consumable",
+    "codes": "nz_tip_32",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Rock Tunnel",
+    "type": "consumable",
+    "codes": "nz_tip_33",
+    "min_quantity": 0,
+    "max_quantity": 23,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 1",
+    "type": "consumable",
+    "codes": "nz_tip_34",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 10",
+    "type": "consumable",
+    "codes": "nz_tip_35",
+    "min_quantity": 0,
+    "max_quantity": 14,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 11",
+    "type": "consumable",
+    "codes": "nz_tip_36",
+    "min_quantity": 0,
+    "max_quantity": 18,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 12",
+    "type": "consumable",
+    "codes": "nz_tip_37",
+    "min_quantity": 0,
+    "max_quantity": 17,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 13",
+    "type": "consumable",
+    "codes": "nz_tip_38",
+    "min_quantity": 0,
+    "max_quantity": 18,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 14",
+    "type": "consumable",
+    "codes": "nz_tip_39",
+    "min_quantity": 0,
+    "max_quantity": 19,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 15",
+    "type": "consumable",
+    "codes": "nz_tip_40",
+    "min_quantity": 0,
+    "max_quantity": 19,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 16",
+    "type": "consumable",
+    "codes": "nz_tip_41",
+    "min_quantity": 0,
+    "max_quantity": 15,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 17",
+    "type": "consumable",
+    "codes": "nz_tip_42",
+    "min_quantity": 0,
+    "max_quantity": 18,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 18",
+    "type": "consumable",
+    "codes": "nz_tip_43",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 19",
+    "type": "consumable",
+    "codes": "nz_tip_44",
+    "min_quantity": 0,
+    "max_quantity": 19,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 2",
+    "type": "consumable",
+    "codes": "nz_tip_45",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 20",
+    "type": "consumable",
+    "codes": "nz_tip_46",
+    "min_quantity": 0,
+    "max_quantity": 18,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 21",
+    "type": "consumable",
+    "codes": "nz_tip_47",
+    "min_quantity": 0,
+    "max_quantity": 17,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 22",
+    "type": "consumable",
+    "codes": "nz_tip_48",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 23",
+    "type": "consumable",
+    "codes": "nz_tip_49",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 24",
+    "type": "consumable",
+    "codes": "nz_tip_50",
+    "min_quantity": 0,
+    "max_quantity": 15,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 25",
+    "type": "consumable",
+    "codes": "nz_tip_51",
+    "min_quantity": 0,
+    "max_quantity": 16,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 3",
+    "type": "consumable",
+    "codes": "nz_tip_52",
+    "min_quantity": 0,
+    "max_quantity": 16,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 4",
+    "type": "consumable",
+    "codes": "nz_tip_53",
+    "min_quantity": 0,
+    "max_quantity": 9,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 5",
+    "type": "consumable",
+    "codes": "nz_tip_54",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 6",
+    "type": "consumable",
+    "codes": "nz_tip_55",
+    "min_quantity": 0,
+    "max_quantity": 14,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 7",
+    "type": "consumable",
+    "codes": "nz_tip_56",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 8",
+    "type": "consumable",
+    "codes": "nz_tip_57",
+    "min_quantity": 0,
+    "max_quantity": 20,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Route 9",
+    "type": "consumable",
+    "codes": "nz_tip_58",
+    "min_quantity": 0,
+    "max_quantity": 17,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Ruin Valley",
+    "type": "consumable",
+    "codes": "nz_tip_59",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state S.S. Anne Exterior",
+    "type": "consumable",
+    "codes": "nz_tip_60",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Safari Zone",
+    "type": "consumable",
+    "codes": "nz_tip_61",
+    "min_quantity": 0,
+    "max_quantity": 7,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Scufib Chamber",
+    "type": "consumable",
+    "codes": "nz_tip_62",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Seafoam Islands",
+    "type": "consumable",
+    "codes": "nz_tip_63",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Sevault Canyon",
+    "type": "consumable",
+    "codes": "nz_tip_64",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Tanoby Ruins",
+    "type": "consumable",
+    "codes": "nz_tip_65",
+    "min_quantity": 0,
+    "max_quantity": 10,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Three Isle Port",
+    "type": "consumable",
+    "codes": "nz_tip_66",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Trainer Tower Exterior",
+    "type": "consumable",
+    "codes": "nz_tip_67",
+    "min_quantity": 0,
+    "max_quantity": 8,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Treasure Beach",
+    "type": "consumable",
+    "codes": "nz_tip_68",
+    "min_quantity": 0,
+    "max_quantity": 7,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Vermilion City",
+    "type": "consumable",
+    "codes": "nz_tip_69",
+    "min_quantity": 0,
+    "max_quantity": 9,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Viapois Chamber",
+    "type": "consumable",
+    "codes": "nz_tip_70",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Victory Road",
+    "type": "consumable",
+    "codes": "nz_tip_71",
+    "min_quantity": 0,
+    "max_quantity": 20,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Viridian City",
+    "type": "consumable",
+    "codes": "nz_tip_72",
+    "min_quantity": 0,
+    "max_quantity": 10,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Viridian Forest",
+    "type": "consumable",
+    "codes": "nz_tip_73",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Water Labyrinth",
+    "type": "consumable",
+    "codes": "nz_tip_74",
+    "min_quantity": 0,
+    "max_quantity": 7,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Water Path",
+    "type": "consumable",
+    "codes": "nz_tip_75",
+    "min_quantity": 0,
+    "max_quantity": 12,
+    "initial_quantity": 0
+  },
+  {
+    "name": "Zone tooltip state Weepth Chamber",
+    "type": "consumable",
+    "codes": "nz_tip_76",
+    "min_quantity": 0,
+    "max_quantity": 11,
+    "initial_quantity": 0
+  }
+]

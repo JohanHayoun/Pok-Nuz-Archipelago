@@ -1,0 +1,759 @@
+[
+  {
+    "name": "Vermilion City",
+    "children": [
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Unlock Fly Destination",
+            "name": "Débloquer la destination de Vol (Unlock Fly Destination)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 728,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Pokémon Center",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Hidden Item Near Pokémon Center",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 232,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Gym Sign",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Gym Sign Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 168,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Center",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/PC Item",
+            "name": "Objet du PC (PC Item)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Vs. Seeker Woman Gift",
+            "name": "Cadeau · Vs. Seeker Woman (Vs. Seeker Woman Gift)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Bookshelf Info",
+            "name": "Information sur l’étagère (Bookshelf Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 248,
+            "y": 104,
+            "force_invisibility_rules": [
+              "$shuffle_pokemon_centers"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Fishing House",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Fishing Guru Gift",
+            "name": "Cadeau du maître pêcheur (Fishing Guru Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 152,
+            "y": 104,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Poké Mart",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 472,
+            "y": 280,
+            "force_invisibility_rules": [
+              "$shuffle_marts"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Fan Club",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Pokémon Fan Club Chairman Gift",
+            "name": "Cadeau · Chairman (Chairman Gift)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Pokémon Fan Club Worker Info",
+            "name": "Information · Worker (Worker Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 200,
+            "y": 280,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Gym",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Sailor Dwayne Reward",
+            "name": "Récompense · Sailor Dwayne (Sailor Dwayne Reward)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Sailor Dwayne Info",
+            "name": "Information · Sailor Dwayne (Sailor Dwayne Info)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Engineer Baily Reward",
+            "name": "Récompense · Engineer Baily (Engineer Baily Reward)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Gentleman Tucker Reward",
+            "name": "Récompense · Gentleman Tucker (Gentleman Tucker Reward)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Gentleman Tucker Info 1",
+            "name": "Gentleman Tucker · Information 1 (Gentleman Tucker Info 1)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Gentleman Tucker Info 2",
+            "name": "Gentleman Tucker · Information 2 (Gentleman Tucker Info 2)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Defeat Lt. Surge (Event)",
+            "name": "Vaincre Major Bob · événement (Defeat Lt. Surge (Event))"
+          },
+          {
+            "ref": "Cities/Vermilion City/Lt. Surge Info",
+            "name": "Information · Lt. Surge (Lt. Surge Info)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Leader Lt. Surge Reward",
+            "name": "Récompense · Leader Lt. Surge (Leader Lt. Surge Reward)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Vermilion Gym Prize",
+            "name": "Prix · Vermilion Gym (Vermilion Gym Prize)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Lt. Surge TM",
+            "name": "CT · Lt. Surge (Lt. Surge TM)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 232,
+            "y": 408,
+            "force_invisibility_rules": [
+              "$shuffle_gyms"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trade House",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Little Girl Trade Pokémon",
+            "name": "Échange · Fillette (Little Girl Trade Pokémon)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "x": 312,
+            "y": 280,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Fishing House Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Fishing House Entrance",
+            "name": "Entrée · Vermilion Fishing House (Vermilion Fishing House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 152,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Fan Club Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Pokemon Fan Club Entrance",
+            "name": "Entrée · Pokemon Fan Club (Pokemon Fan Club Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 200,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Trade House Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Trade House Entrance",
+            "name": "Entrée · Vermilion Trade House (Vermilion Trade House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 312,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Pidgey House Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Pidgey House Entrance",
+            "name": "Entrée · Vermilion Pidgey House (Vermilion Pidgey House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 456,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Harbor Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Harbor Entrance",
+            "name": "Entrée · Vermilion Harbor (Vermilion Harbor Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 376,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Gym Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Gym Entrance",
+            "name": "Entrée · Vermilion Gym (Vermilion Gym Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 232,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Poke Mart Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Poke Mart Entrance",
+            "name": "Entrée · Vermilion Poke Mart (Vermilion Poke Mart Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 472,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Pokemon Center Entrance",
+            "name": "Entrée · Vermilion Pokemon Center (Vermilion Pokemon Center Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_city",
+            "shape": "diamond",
+            "x": 248,
+            "y": 104
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vermilion Fishing House",
+    "children": [
+      {
+        "name": "Fishing Guru",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Fishing Guru Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_fishing_house",
+            "x": 72,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Fishing House Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Fishing House Exit",
+            "name": "Sortie · Vermilion Fishing House (Vermilion Fishing House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_fishing_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vermilion Pokémon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/PC Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_pokemon_center_1f",
+            "x": 184,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Vs. Seeker Woman",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Vs. Seeker Woman Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_pokemon_center_1f",
+            "x": 104,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Bookshelf",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Bookshelf Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_pokemon_center_1f",
+            "x": 48,
+            "y": 32
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Pokemon Center 1F Exit",
+            "name": "Sortie · Vermilion Pokemon Center 1F (Vermilion Pokemon Center 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pokémon Fan Club",
+    "children": [
+      {
+        "name": "Chairman",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Pokémon Fan Club Chairman Gift",
+            "name": "Cadeau (Gift)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_fan_club",
+            "x": 88,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Worker",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Pokémon Fan Club Worker Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_fan_club",
+            "x": 104,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Fan Club Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Pokemon Fan Club Exit",
+            "name": "Sortie · Pokemon Fan Club (Pokemon Fan Club Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_fan_club",
+            "shape": "diamond",
+            "x": 88,
+            "y": 168
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vermilion Gym",
+    "children": [
+      {
+        "name": "Sailor Dwayne",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Sailor Dwayne Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Sailor Dwayne Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_gym",
+            "x": 136,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Engineer Baily",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Engineer Baily Reward",
+            "name": "Récompense (Reward)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_gym",
+            "x": 40,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Gentleman Tucker",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Gentleman Tucker Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Gentleman Tucker Info 1",
+            "name": "Information 1 (Info 1)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Gentleman Tucker Info 2",
+            "name": "Information 2 (Info 2)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_gym",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Lt. Surge",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Defeat Lt. Surge (Event)",
+            "name": "Vaincre Major Bob · événement (Defeat Lt. Surge (Event))"
+          },
+          {
+            "ref": "Cities/Vermilion City/Lt. Surge Info",
+            "name": "Information (Info)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Leader Lt. Surge Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Vermilion Gym Prize",
+            "name": "Prix de l’Arène (Gym Prize)"
+          },
+          {
+            "ref": "Cities/Vermilion City/Lt. Surge TM",
+            "name": "CT (TM)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_gym",
+            "x": 88,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Gym Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Gym Exit",
+            "name": "Sortie · Vermilion Gym (Vermilion Gym Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_gym",
+            "shape": "diamond",
+            "x": 88,
+            "y": 312
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vermilion Mart",
+    "children": [
+      {
+        "name": "Poké Mart Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_mart",
+            "x": 40,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Poke Mart Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Poke Mart Exit",
+            "name": "Sortie · Vermilion Poke Mart (Vermilion Poke Mart Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_mart",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vermilion Trade House",
+    "children": [
+      {
+        "name": "Little Girl",
+        "sections": [
+          {
+            "ref": "Cities/Vermilion City/Little Girl Trade Pokémon",
+            "name": "Échange de Pokémon (Trade Pokémon)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_trade_house",
+            "x": 72,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Vermilion Trade House Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Trade House Exit",
+            "name": "Sortie · Vermilion Trade House (Vermilion Trade House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_trade_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vermilion Pidgey House",
+    "children": [
+      {
+        "name": "Vermilion Pidgey House Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Vermilion City/Vermilion Pidgey House Exit",
+            "name": "Sortie · Vermilion Pidgey House (Vermilion Pidgey House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "vermilion_pidgey_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

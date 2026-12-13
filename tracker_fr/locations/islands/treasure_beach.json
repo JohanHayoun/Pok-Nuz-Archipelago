@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Treasure Beach",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Islands/Treasure Beach/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Treasure Beach/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Treasure Beach/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Treasure Beach/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Beach West Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Beach West Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 136,
+            "y": 328
+          }
+        ]
+      },
+      {
+        "name": "Beach East Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Beach East Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 248,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Northwest Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Tall Grass Northwest Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 136,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Northeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Tall Grass Northeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 216,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Center Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Tall Grass Center Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 184,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass East Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Tall Grass East Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 248,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Southwest Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Tall Grass Southwest Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 152,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Southeast Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Tall Grass Southeast Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 264,
+            "y": 536
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Amara",
+        "sections": [
+          {
+            "ref": "Islands/Treasure Beach/Swimmer Amara Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32836"
+            ],
+            "access_rules": [
+              "^$location_access|Treasure Beach - Swimmer Amara Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "treasure_beach",
+            "x": 136,
+            "y": 184
+          }
+        ]
+      }
+    ]
+  }
+]

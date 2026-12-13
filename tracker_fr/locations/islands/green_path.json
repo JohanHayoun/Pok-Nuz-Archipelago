@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Green Path",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Green Path/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Green Path/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Green Path/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Green Path/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "green_path_west",
+            "x": 536,
+            "y": 12
+          },
+          {
+            "map": "green_path_east",
+            "x": 536,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "West Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Green Path/West Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "green_path_west",
+            "x": 200,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Psychic Jaclyn",
+        "sections": [
+          {
+            "ref": "Islands/Green Path/Psychic Jaclyn Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Green Path/Psychic Jaclyn Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32783"
+            ],
+            "access_rules": [
+              "^$location_access|Green Path - Psychic Jaclyn Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "green_path_west",
+            "x": 184,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Pattern Bush East Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Green Path/Pattern Bush East Entrance",
+            "name": "Entrée · Pattern Bush East (Pattern Bush East Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "green_path_east",
+            "shape": "diamond",
+            "x": 448,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Pattern Bush West Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Green Path/Pattern Bush West Entrance",
+            "name": "Entrée · Pattern Bush West (Pattern Bush West Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "green_path_east",
+            "shape": "diamond",
+            "x": 160,
+            "y": 168
+          }
+        ]
+      }
+    ]
+  }
+]

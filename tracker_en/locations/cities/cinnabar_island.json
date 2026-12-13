@@ -1,0 +1,858 @@
+[
+  {
+    "name": "Cinnabar Island",
+    "children": [
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Unlock Fly Destination"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Surf Encounters",
+            "name": "Surf Encounters"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Old Rod Encounters",
+            "name": "Old Rod Encounters"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Good Rod Encounters",
+            "name": "Good Rod Encounters"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Super Rod Encounters",
+            "name": "Super Rod Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Gym Sign",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Gym Sign Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 360,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Woman",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Woman Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 232,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Center",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/PC Item",
+            "name": "PC Item"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Bill Gift",
+            "name": "Bill Gift"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Bookshelf Info",
+            "name": "Bookshelf Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 232,
+            "y": 184,
+            "force_invisibility_rules": [
+              "$shuffle_pokemon_centers"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Lab",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Old Man Trade Pok\u00e9mon",
+            "name": "Old Man Trade Pok\u00e9mon"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Woman Trade Pok\u00e9mon",
+            "name": "Woman Trade Pok\u00e9mon"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Scientist Gift",
+            "name": "Scientist Gift"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Fossil",
+            "name": "Fossil"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Boy Trade Pok\u00e9mon",
+            "name": "Boy Trade Pok\u00e9mon"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Revive Dome Fossil",
+            "name": "Revive Dome Fossil"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Revive Helix Fossil",
+            "name": "Revive Helix Fossil"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Revive Old Amber",
+            "name": "Revive Old Amber"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 136,
+            "y": 152,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Gym",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Burglar Quinn Reward",
+            "name": "Burglar Quinn Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Erik Reward",
+            "name": "Super Nerd Erik Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Avery Reward",
+            "name": "Super Nerd Avery Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Burglar Ramon Reward",
+            "name": "Burglar Ramon Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Derek Reward",
+            "name": "Super Nerd Derek Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Derek Info",
+            "name": "Super Nerd Derek Info"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Burglar Dusty Reward",
+            "name": "Burglar Dusty Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Zac Reward",
+            "name": "Super Nerd Zac Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Defeat Blaine (Event)",
+            "name": "Defeat Blaine (Event)"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Leader Blaine Reward",
+            "name": "Leader Blaine Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Blaine Info",
+            "name": "Blaine Info"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Cinnabar Gym Prize",
+            "name": "Cinnabar Gym Prize"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Blaine TM",
+            "name": "Blaine TM"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Photo Info 1",
+            "name": "Photo Info 1"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Photo Info 2",
+            "name": "Photo Info 2"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 328,
+            "y": 72,
+            "force_invisibility_rules": [
+              "$shuffle_gyms"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9 Mart",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Shop Items"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "x": 312,
+            "y": 184,
+            "force_invisibility_rules": [
+              "$shuffle_marts"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Lab Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "shape": "diamond",
+            "x": 136,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Mansion Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "shape": "diamond",
+            "x": 136,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Gym Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Cinnabar Gym Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "shape": "diamond",
+            "x": 328,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Poke Mart Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Cinnabar Poke Mart Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "shape": "diamond",
+            "x": 312,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Cinnabar Pokemon Center Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_island",
+            "shape": "diamond",
+            "x": 232,
+            "y": 184
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cinnabar Gym",
+    "children": [
+      {
+        "name": "Burglar Quinn",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Burglar Quinn Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 408,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Super Nerd Erik",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Erik Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 408,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Super Nerd Avery",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Avery Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 280,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Burglar Ramon",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Burglar Ramon Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 264,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Super Nerd Derek",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Derek Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Derek Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 264,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Burglar Dusty",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Burglar Dusty Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 72,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Super Nerd Zac",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Super Nerd Zac Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 72,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Blaine",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Defeat Blaine (Event)",
+            "name": "Defeat Blaine (Event)"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Leader Blaine Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Blaine Info",
+            "name": "Info"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Cinnabar Gym Prize",
+            "name": "Gym Prize"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Blaine TM",
+            "name": "TM"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 88,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Photo",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Photo Info 1",
+            "name": "Info 1"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Photo Info 2",
+            "name": "Info 2"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "x": 56,
+            "y": 16
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Gym Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Cinnabar Gym Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_gym",
+            "shape": "diamond",
+            "x": 408,
+            "y": 376
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pok\u00e9mon Lab",
+    "children": [
+      {
+        "name": "Pokemon Lab Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_entrance",
+            "shape": "diamond",
+            "x": 72,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Lab Lounge Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Lounge Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_entrance",
+            "shape": "diamond",
+            "x": 216,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Lab Research Room Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Research Room Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_entrance",
+            "shape": "diamond",
+            "x": 312,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Lab Experiment Room Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Experiment Room Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_entrance",
+            "shape": "diamond",
+            "x": 408,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pok\u00e9mon Lab Lounge",
+    "children": [
+      {
+        "name": "Old Man",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Old Man Trade Pok\u00e9mon",
+            "name": "Trade Pok\u00e9mon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_lounge",
+            "x": 72,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Woman",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Woman Trade Pok\u00e9mon",
+            "name": "Trade Pok\u00e9mon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_lounge",
+            "x": 168,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Lab Lounge Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Lounge Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_lounge",
+            "shape": "diamond",
+            "x": 120,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pok\u00e9mon Lab Research Room",
+    "children": [
+      {
+        "name": "Scientist",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Scientist Gift",
+            "name": "Gift"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_research_room",
+            "x": 168,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Lab Research Room Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Research Room Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_research_room",
+            "shape": "diamond",
+            "x": 120,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pok\u00e9mon Lab Experiment Room",
+    "children": [
+      {
+        "name": "Boy",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Boy Trade Pok\u00e9mon",
+            "name": "Trade Pok\u00e9mon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_experiment_room",
+            "x": 184,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Fossil",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Fossil"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_experiment_room",
+            "x": 184,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Scientist",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Revive Dome Fossil",
+            "name": "Revive Dome Fossil"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Revive Helix Fossil",
+            "name": "Revive Helix Fossil"
+          },
+          {
+            "ref": "Cities/Cinnabar Island/Revive Old Amber",
+            "name": "Revive Old Amber"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_experiment_room",
+            "x": 200,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Lab Experiment Room Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Pokemon Lab Experiment Room Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_lab_experiment_room",
+            "shape": "diamond",
+            "x": 120,
+            "y": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cinnabar Pok\u00e9mon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/PC Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_pokemon_center_1f",
+            "x": 184,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Bill",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Bill Gift",
+            "name": "Gift"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_pokemon_center_1f",
+            "x": 184,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Bookshelf",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Bookshelf Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_pokemon_center_1f",
+            "x": 48,
+            "y": 32
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Cinnabar Pokemon Center 1F Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cinnabar Mart",
+    "children": [
+      {
+        "name": "Pok\u00e9 Mart Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Cinnabar Island/Shop Items"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_mart",
+            "x": 40,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Poke Mart Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cinnabar Island/Cinnabar Poke Mart Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cinnabar_mart",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

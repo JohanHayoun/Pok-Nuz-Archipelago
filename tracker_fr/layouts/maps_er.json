@@ -1,0 +1,3726 @@
+{
+  "overworld": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Kanto",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Objets et rencontres",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "kanto"
+                ]
+              }
+            },
+            {
+              "title": "Entrées",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "kanto_er"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cities": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Kanto I",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Bourg Palette (Pallet Town)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pallet_town"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du joueur",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "players_house_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "players_house_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du rival",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "rivals_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Laboratoire du Prof. Chen",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "oaks_lab"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Jadielle (Viridian City)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "viridian_city"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "viridian_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "viridian_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "École",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "viridian_school"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "viridian_mart"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "viridian_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "viridian_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Argenta (Pewter City)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pewter_city"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Musée",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pewter_museum_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pewter_museum_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pewter_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pewter_mart"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de Nidoran",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pewter_nidoran_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pewter_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pewter_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison d’information",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pewter_info_house"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Azuria (Cerulean City)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cerulean_city"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du spécialiste des badges",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "badge_guys_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison cambriolée",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "robbed_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison des échanges",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cerulean_trade_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "cerulean_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "cerulean_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cerulean_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Magasin de vélos",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "bike_shop"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cerulean_mart"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison des actualités",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "wonder_news_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poudre Baie",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "berry_powder_mans_house"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Carmin sur Mer (Vermilion City)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "vermilion_city"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du pêcheur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "vermilion_fishing_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "vermilion_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "vermilion_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Fan Club Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_fan_club"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison des échanges",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "vermilion_trade_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "vermilion_mart"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "vermilion_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de Roucool",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "vermilion_pidgey_house"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Lavanville (Lavender Town)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "lavender_town"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "lavender_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "lavender_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "volunteer_pokemon_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison d’Osselait",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "lavender_cubone_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du Spécialiste des Noms",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "name_raters_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "lavender_mart"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Kanto II",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Céladopole (Celadon City)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadon_city"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre commercial",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_department_store_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_department_store_2f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "3F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_department_store_3f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "4F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_department_store_4f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "5F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_department_store_5f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Toit",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_department_store_roof"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Ascenseur",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_department_store_elevator"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Résidence",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_condominiums_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_condominiums_2f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "3F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_condominiums_3f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Toit",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_condominiums_roof"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Pièce sur le toit",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_condominiums_roof_room"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "celadon_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Casino",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadon_game_corner"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Comptoir des prix du Casino",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadon_game_corner_prize_room"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadon_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Restaurant",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadon_restaurant"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de la Team Rocket",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadon_rocket_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Hôtel",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadon_hotel"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Parmanie (Fuchsia City)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "fuchsia_city"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "fuchsia_mart"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Bureau du Parc Safari",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "safari_zone_office"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "fuchsia_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du grand-père de Léo",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "bills_grandpas_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "fuchsia_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "fuchsia_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du gardien du Parc Safari",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "safari_zone_wardens_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du pêcheur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "fuchsia_fishing_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de l’Effaceur de Capacités",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "move_deleters_house"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Safrania (Saffron City)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "saffron_city"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de la Copieuse",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "copycats_house_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "copycats_house_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Dojo",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "saffron_dojo"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "saffron_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de Roucool",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "saffron_pidgey_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "saffron_mart"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "saffron_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "saffron_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de M. Psy",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "mr_psychics_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Fan Club des Dresseurs",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_trainer_fan_club"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Cramois’Île (Cinnabar Island)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cinnabar_island"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Arène",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cinnabar_gym"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Laboratoire Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "Entrée",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pokemon_lab_entrance"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Salon",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pokemon_lab_lounge"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Salle de recherche",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pokemon_lab_research_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Salle d’expérimentation",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "pokemon_lab_experiment_room"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "cinnabar_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "cinnabar_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boutique Pokémon",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cinnabar_mart"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Plateau Indigo (Indigo Plateau)",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "indigo_plateau"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "indigo_plateau_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "indigo_plateau_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Ligue Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "Salle d’Olga",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "loreleis_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Salle d’Aldo",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "brunos_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Salle d’Agatha",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "agathas_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Salle de Peter",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "lances_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Salle du Maître",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "champions_room"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Panthéon",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "hall_of_fame"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "routes": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "R. 1–6",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route 1",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route_1"
+                ]
+              }
+            },
+            {
+              "title": "Route 2",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Nord",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_2_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Sud",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_2_south"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_2_gate"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison des échanges",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_2_trade_house"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 3",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Ouest",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_3_west"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Est",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_3_east"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 4",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Ouest",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_4_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Est",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_4_east"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_4_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_4_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 5",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_5"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Pension",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_5_pokemon_day_care"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_5_gate"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 6",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_6"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_6_gate"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "R. 7–12",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route 7",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_7"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_7_gate"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 8",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Ouest",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_8_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Est",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_8_east"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_8_gate"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 9",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Ouest",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_9_west"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Est",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_9_east"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 10",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Nord",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_10_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Sud",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_10_south"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre Pokémon",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_10_pokemon_center_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_10_pokemon_center_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 11",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Ouest",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_11_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Est",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_11_east"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_11_gate_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_11_gate_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 12",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Nord",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_12_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Centre",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_12_center"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Sud",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_12_south"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_12_gate_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_12_gate_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison du pêcheur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_12_fishing_house"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "R. 13–18",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route 13",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Ouest",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_13_west"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Est",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_13_east"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 14",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_14_north"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_14_south"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 15",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Ouest",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_15_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Est",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_15_east"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_15_gate_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_15_gate_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 16",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_16"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de Vol",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_16_house"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_16_gate_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_16_gate_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 17",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_17_north"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre (haut)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_17_center_top"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre (bas)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_17_center_bottom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_17_south"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 18",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Ouest",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_18_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Est",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_18_east"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_18_gate_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_18_gate_2f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "R. 19–24",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route 19",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_19_north"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_19_south"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 20",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Ouest",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_20_west"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_20_center"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Est",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_20_east"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 21",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_21_north"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_21_south"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 22",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_22"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Poste de garde",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_22_gate"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 23",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_23_north"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre (haut)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_23_center_top"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre (bas)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_23_center_bottom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "route_23_south"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route 24",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route_24"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "R. 25",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route 25",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Route",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Ouest",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_25_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Est",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "route_25_east"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Maison de Léo (Sea Cottage)",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "sea_cottage"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dungeons": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "I",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Forêt de Jade (Viridian Forest)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Entrée nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "viridian_forest_north_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Entrée sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "viridian_forest_south_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Forêt",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Nord",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "viridian_forest_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Sud",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "viridian_forest_south"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Mont Sélénite (Mt. Moon)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "mt_moon_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "mt_moon_b1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "mt_moon_b2f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Souterrain N-S (Underground Path (N-S))",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Entrée nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "underground_path_north_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Entrée sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "underground_path_south_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Tunnel",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Nord",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "underground_path_north_south_tunnel_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Sud",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "underground_path_north_south_tunnel_south"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Océane (S.S. Anne)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ss_anne_exterior"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Couloir",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_corridor"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cuisine",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_kitchen"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 1",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_room_1"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 2",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_room_2"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 3",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_room_3"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 4",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_room_4"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 5",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_room_5"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 6",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_room_6"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 7",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_1f_room_7"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Couloir",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_b1f_corridor"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 1",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_b1f_room_1"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 2",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_b1f_room_2"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 3",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_b1f_room_3"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 4",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_b1f_room_4"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 5",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_b1f_room_5"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Couloir",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_2f_corridor"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 1",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_2f_room_1"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 2",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_2f_room_2"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 3",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_2f_room_3"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 4",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_2f_room_4"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 5",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_2f_room_5"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabine 6",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "ss_anne_2f_room_6"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Couloir du 3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ss_anne_3f_corridor"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Pont",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ss_anne_deck"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Bureau du capitaine",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ss_anne_captains_office"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Cave Taupiqueur (Diglett's Cave)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Entrée nord",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "digletts_cave_north_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Entrée sud",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "digletts_cave_south_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Nord",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "digletts_cave_b1f_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Sud",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "digletts_cave_b1f_south"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Grotte Sombre (Rock Tunnel)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "rock_tunnel_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "rock_tunnel_b1f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "II",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Centrale (Power Plant)",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "power_plant"
+                ]
+              }
+            },
+            {
+              "title": "Tour Pokémon (Pokémon Tower)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_tower_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_tower_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_tower_3f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "4F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_tower_4f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "5F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_tower_5f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "6F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_tower_6f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "7F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_tower_7f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Souterrain E-O (Underground Path (E-W))",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Entrée ouest",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "underground_path_west_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Entrée est",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "underground_path_east_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Tunnel",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Ouest",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "underground_path_east_west_tunnel_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Est",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "underground_path_east_west_tunnel_east"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Repaire Rocket (Rocket Hideout)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "rocket_hideout_b1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "rocket_hideout_b2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "rocket_hideout_b3f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B4F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "rocket_hideout_b4f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Parc Safari (Safari Zone)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "Entrée",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "safari_zone_entrance"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Centre",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Zone",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_center"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Maison de repos",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_center_rest_house"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Est",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Zone",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_east"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Maison de repos",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_east_rest_house"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Nord",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Zone",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Maison de repos",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_north_rest_house"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Ouest",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Zone",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_west"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Maison de repos",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_west_rest_house"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Cabane Secrète",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "safari_zone_secret_house"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Sylphe SARL (Silph Co.)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F–6F",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "1F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_1f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "2F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_2f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "3F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_3f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "4F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_4f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "5F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_5f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "6F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_6f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "7F–11F",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "7F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_7f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "8F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_8f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "9F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_9f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "10F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_10f"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "11F",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "silph_co_11f"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "III",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Îles Écume (Seafoam Islands)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "seafoam_islands_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "seafoam_islands_b1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "seafoam_islands_b2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "seafoam_islands_b3f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B4F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "seafoam_islands_b4f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Manoir Pokémon (Pokémon Mansion)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_mansion_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_mansion_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_mansion_3f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "pokemon_mansion_b1f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Route Victoire (Victory Road)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "victory_road_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "victory_road_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "victory_road_3f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Grotte Azurée (Cerulean Cave)",
+              "content": {
+                "type": "tabbed",
+                "dock": "top",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cerulean_cave_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cerulean_cave_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "cerulean_cave_b1f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "islands": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Roc Nombri (Navel Rock)",
+        "content": {
+          "type": "tabbed",
+          "dock": "top",
+          "tabs": [
+            {
+              "title": "Accès",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Extérieur",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_exterior"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_b1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Embranchement",
+                    "content": {
+                      "type": "tabbed",
+                      "dock": "top",
+                      "tabs": [
+                        {
+                          "title": "Nord",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "navel_rock_fork_north"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Centre",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "navel_rock_fork_center"
+                            ]
+                          }
+                        },
+                        {
+                          "title": "Sud",
+                          "content": {
+                            "type": "map",
+                            "maps": [
+                              "navel_rock_fork_south"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sommet · 2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_summit_path_2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sommet · 3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_summit_path_3f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Sommet et base",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Sommet · 4F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_summit_path_4f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sommet · 5F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_summit_path_5f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Sommet",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_summit"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b3f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Base I",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Base · B4F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b4f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B5F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b5f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B6F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b6f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B7F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b7f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B8F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b8f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B9F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b9f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Base II",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Base · B10F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b10f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base · B11F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base_path_b11f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Base",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "navel_rock_base"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Île Aurore (Birth Island)",
+        "content": {
+          "type": "tabbed",
+          "dock": "top",
+          "tabs": [
+            {
+              "title": "Extérieur",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "birth_island"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+[
+  {
+    "name": "Power Plant",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 744,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item Near Entrance",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Item Near Entrance",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 120,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Long Center Room Item (Right)",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Long Center Room Item (Right)",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 648,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Long Center Room Item (Left)",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Long Center Room Item (Left)",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 424,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "South Room Pokémon Trap",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/South Room Pokémon Trap",
+            "name": "Pokémon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 488,
+            "y": 616
+          }
+        ]
+      },
+      {
+        "name": "Southeast Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Southeast Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 744,
+            "y": 600
+          }
+        ]
+      },
+      {
+        "name": "Northeast Room Item (Right)",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Northeast Room Item (Right)",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 728,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Northeast Room Pokémon Trap (Left)",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Northeast Room Pokémon Trap (Left)",
+            "name": "Pokémon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 584,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Center Machine Room Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Center Machine Room Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 472,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Legendary Pokémon",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Legendary Pokémon",
+            "name": "Pokémon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 88,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Zapdos",
+        "sections": [
+          {
+            "ref": "Dungeons/Power Plant/Hidden Item Near Zapdos",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "x": 136,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Power Plant Front Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Power Plant/Power Plant Front Exit",
+            "name": "Sortie · Power Plant Front (Power Plant Front Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "shape": "diamond",
+            "x": 88,
+            "y": 616
+          }
+        ]
+      },
+      {
+        "name": "Power Plant Back Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Power Plant/Power Plant Back Exit",
+            "name": "Sortie · Power Plant Back (Power Plant Back Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "power_plant",
+            "shape": "diamond",
+            "x": 24,
+            "y": 184
+          }
+        ]
+      }
+    ]
+  }
+]

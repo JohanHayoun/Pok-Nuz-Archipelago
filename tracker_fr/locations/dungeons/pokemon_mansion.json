@@ -1,0 +1,746 @@
+[
+  {
+    "name": "Pokémon Mansion 1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "West Rubble Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/1F - West Rubble Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "x": 40,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Item Between North Pillars",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/1F - Item Between North Pillars",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "x": 360,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Item Behind Gate",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/1F - Item Behind Gate",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "x": 440,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Item Near B1F Stairs",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/1F - Item Near B1F Stairs",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "x": 472,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Youngster Johnson",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/1F - Youngster Johnson Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32796"
+            ],
+            "access_rules": [
+              "^$location_access|Pokemon Mansion 1F - Youngster Johnson Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "x": 136,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Scientist Ted",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/1F - Scientist Ted Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32796"
+            ],
+            "access_rules": [
+              "^$location_access|Pokemon Mansion 1F - Scientist Ted Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "x": 360,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 1F West Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 1F West Exit",
+            "name": "Sortie · Pokemon Mansion 1F West (Pokemon Mansion 1F West Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "shape": "diamond",
+            "x": 136,
+            "y": 536
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 1F East Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 1F East Exit",
+            "name": "Sortie · Pokemon Mansion 1F East (Pokemon Mansion 1F East Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "shape": "diamond",
+            "x": 552,
+            "y": 536
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 1F West Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 1F West Stairs",
+            "name": "Escalier · Pokemon Mansion 1F West (Pokemon Mansion 1F West Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "shape": "diamond",
+            "x": 176,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 1F South Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 1F South Stairs",
+            "name": "Escalier · Pokemon Mansion 1F South (Pokemon Mansion 1F South Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_1f",
+            "shape": "diamond",
+            "x": 400,
+            "y": 444
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pokémon Mansion 2F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/2F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item Near East Balcony",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/2F - Item Near East Balcony",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "x": 568,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "West Balcony Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/2F - West Balcony Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "x": 296,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Northeast Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/2F - Northeast Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "x": 584,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Burglar Arnie",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/2F - Burglar Arnie Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32796"
+            ],
+            "access_rules": [
+              "^$location_access|Pokemon Mansion 2F - Burglar Arnie Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "x": 88,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 2F Northwest Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 2F Northwest Stairs",
+            "name": "Escalier · Pokemon Mansion 2F Northwest (Pokemon Mansion 2F Northwest Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "shape": "diamond",
+            "x": 160,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 2F West Stairs (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 2F West Stairs (Left)",
+            "name": "Escalier · Pokemon Mansion 2F West · gauche (Pokemon Mansion 2F West Stairs (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "shape": "diamond",
+            "x": 96,
+            "y": 236
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 2F West Stairs (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 2F West Stairs (Right)",
+            "name": "Escalier · Pokemon Mansion 2F West · droite (Pokemon Mansion 2F West Stairs (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "shape": "diamond",
+            "x": 160,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 2F East Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 2F East Stairs",
+            "name": "Escalier · Pokemon Mansion 2F East (Pokemon Mansion 2F East Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_2f",
+            "shape": "diamond",
+            "x": 560,
+            "y": 360
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pokémon Mansion 3F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/3F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Southwest Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/3F - Southwest Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "x": 152,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Northeast Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/3F - Northeast Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "x": 520,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "East Hallway Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/3F - East Hallway Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "x": 584,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Burglar Simon",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/3F - Burglar Simon Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32796"
+            ],
+            "access_rules": [
+              "^$location_access|Pokemon Mansion 3F - Burglar Simon Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "x": 120,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Scientist Braydon",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/3F - Scientist Braydon Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32796"
+            ],
+            "access_rules": [
+              "^$location_access|Pokemon Mansion 3F - Scientist Braydon Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "x": 360,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 3F Southwest Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 3F Southwest Stairs",
+            "name": "Escalier · Pokemon Mansion 3F Southwest (Pokemon Mansion 3F Southwest Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "shape": "diamond",
+            "x": 176,
+            "y": 188
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 3F Northwest Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 3F Northwest Stairs",
+            "name": "Escalier · Pokemon Mansion 3F Northwest (Pokemon Mansion 3F Northwest Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "shape": "diamond",
+            "x": 128,
+            "y": 60
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 3F Southeast Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 3F Southeast Stairs",
+            "name": "Escalier · Pokemon Mansion 3F Southeast (Pokemon Mansion 3F Southeast Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "shape": "diamond",
+            "x": 544,
+            "y": 300
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 3F Drop (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 3F Drop (Left)",
+            "name": "Chute · Pokemon Mansion 3F · gauche (Pokemon Mansion 3F Drop (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "shape": "diamond",
+            "x": 312,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion 3F Drop (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion 3F Drop (Right)",
+            "name": "Chute · Pokemon Mansion 3F · droite (Pokemon Mansion 3F Drop (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_3f",
+            "shape": "diamond",
+            "x": 384,
+            "y": 296
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pokémon Mansion B1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Southwest Hallway Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - Southwest Hallway Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 40,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Northeast Room Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - Northeast Room Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 568,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "North Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - North Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 376,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Northwest Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - Northwest Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 88,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "West Room Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - West Room Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 104,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Burglar Lewis",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - Burglar Lewis Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32796"
+            ],
+            "access_rules": [
+              "^$location_access|Pokemon Mansion B1F - Burglar Lewis Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 328,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Scientist Ivan",
+        "sections": [
+          {
+            "ref": "Dungeons/Pokémon Mansion/B1F - Scientist Ivan Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32796"
+            ],
+            "access_rules": [
+              "^$location_access|Pokemon Mansion B1F - Scientist Ivan Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "x": 552,
+            "y": 216
+          }
+        ]
+      },
+      {
+        "name": "Pokemon Mansion B1F Stairs",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Pokémon Mansion/Pokemon Mansion B1F Stairs",
+            "name": "Escalier · Pokemon Mansion B1F (Pokemon Mansion B1F Stairs)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pokemon_mansion_b1f",
+            "shape": "diamond",
+            "x": 560,
+            "y": 472
+          }
+        ]
+      }
+    ]
+  }
+]

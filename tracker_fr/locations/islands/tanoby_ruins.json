@@ -1,0 +1,486 @@
+[
+  {
+    "name": "Tanoby Ruins",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Tanoby Ruins/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Tanoby Ruins/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Tanoby Ruins/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "x": 568,
+            "y": 12
+          },
+          {
+            "map": "tanoby_ruins_center_left",
+            "x": 456,
+            "y": 12
+          },
+          {
+            "map": "tanoby_ruins_center_right",
+            "x": 408,
+            "y": 12
+          },
+          {
+            "map": "tanoby_ruins_east",
+            "x": 520,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Island Item",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Island Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_right",
+            "x": 56,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Viapois Chamber Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Viapois Chamber Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "x": 136,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Scufib Chamber Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Scufib Chamber Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "x": 536,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Weepth Chamber Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Weepth Chamber Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_right",
+            "x": 280,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Monean Chamber Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Monean Chamber Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_east",
+            "x": 456,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Ruin Maniac Brandon",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Ruin Maniac Brandon Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32833"
+            ],
+            "access_rules": [
+              "^$location_access|Tanoby Ruins - Ruin Maniac Brandon Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "x": 568,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Gentleman Clifford",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Gentleman Clifford Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32833"
+            ],
+            "access_rules": [
+              "^$location_access|Tanoby Ruins - Gentleman Clifford Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_right",
+            "x": 264,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Painter Edna",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Painter Edna Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32833"
+            ],
+            "access_rules": [
+              "^$location_access|Tanoby Ruins - Painter Edna Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_right",
+            "x": 264,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Ruin Maniac Benjamin",
+        "sections": [
+          {
+            "ref": "Islands/Tanoby Ruins/Ruin Maniac Benjamin Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32833"
+            ],
+            "access_rules": [
+              "^$location_access|Tanoby Ruins - Ruin Maniac Benjamin Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_east",
+            "x": 392,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Monean Chamber",
+        "sections": [
+          {
+            "ref": "Dungeons/Tanoby Chambers/Monean Chamber - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_east",
+            "x": 376,
+            "y": 168,
+            "force_invisibility_rules": [
+              "$shuffle_dungeons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Liptoo Chamber",
+        "sections": [
+          {
+            "ref": "Dungeons/Tanoby Chambers/Liptoo Chamber - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_east",
+            "x": 104,
+            "y": 168,
+            "force_invisibility_rules": [
+              "$shuffle_dungeons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Weepth Chamber",
+        "sections": [
+          {
+            "ref": "Dungeons/Tanoby Chambers/Weepth Chamber - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_right",
+            "x": 312,
+            "y": 136,
+            "force_invisibility_rules": [
+              "$shuffle_dungeons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dilford Chamber",
+        "sections": [
+          {
+            "ref": "Dungeons/Tanoby Chambers/Dilford Chamber - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_left",
+            "x": 104,
+            "y": 184,
+            "force_invisibility_rules": [
+              "$shuffle_dungeons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scufib Chamber",
+        "sections": [
+          {
+            "ref": "Dungeons/Tanoby Chambers/Scufib Chamber - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "x": 520,
+            "y": 152,
+            "force_invisibility_rules": [
+              "$shuffle_dungeons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rixy Chamber",
+        "sections": [
+          {
+            "ref": "Dungeons/Tanoby Chambers/Rixy Chamber - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "x": 200,
+            "y": 248,
+            "force_invisibility_rules": [
+              "$shuffle_dungeons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Viapois Chamber",
+        "sections": [
+          {
+            "ref": "Dungeons/Tanoby Chambers/Viapois Chamber - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "x": 184,
+            "y": 104,
+            "force_invisibility_rules": [
+              "$shuffle_dungeons"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Monean Chamber Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Tanoby Ruins/Monean Chamber Entrance",
+            "name": "Entrée · Monean Chamber (Monean Chamber Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_east",
+            "shape": "diamond",
+            "x": 376,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Liptoo Chamber Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Tanoby Ruins/Liptoo Chamber Entrance",
+            "name": "Entrée · Liptoo Chamber (Liptoo Chamber Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_east",
+            "shape": "diamond",
+            "x": 104,
+            "y": 168
+          }
+        ]
+      },
+      {
+        "name": "Weepth Chamber Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Tanoby Ruins/Weepth Chamber Entrance",
+            "name": "Entrée · Weepth Chamber (Weepth Chamber Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_right",
+            "shape": "diamond",
+            "x": 312,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Dilford Chamber Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Tanoby Ruins/Dilford Chamber Entrance",
+            "name": "Entrée · Dilford Chamber (Dilford Chamber Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_center_left",
+            "shape": "diamond",
+            "x": 104,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Scufib Chamber Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Tanoby Ruins/Scufib Chamber Entrance",
+            "name": "Entrée · Scufib Chamber (Scufib Chamber Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "shape": "diamond",
+            "x": 520,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Rixy Chamber Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Tanoby Ruins/Rixy Chamber Entrance",
+            "name": "Entrée · Rixy Chamber (Rixy Chamber Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "shape": "diamond",
+            "x": 200,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Viapois Chamber Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Tanoby Ruins/Viapois Chamber Entrance",
+            "name": "Entrée · Viapois Chamber (Viapois Chamber Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "tanoby_ruins_west",
+            "shape": "diamond",
+            "x": 184,
+            "y": 104
+          }
+        ]
+      }
+    ]
+  }
+]

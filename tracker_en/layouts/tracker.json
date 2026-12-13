@@ -1,0 +1,101 @@
+{
+  "tracker_default": {
+    "type": "container",
+    "background": "#000000",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "dock",
+          "dock": "left",
+          "content": [
+            {
+              "type": "layout",
+              "key": "item_layout_vertical"
+            }
+          ]
+        },
+        {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "map_layout_vertical"
+          }
+        }
+      ]
+    }
+  },
+  "settings_popup": {
+    "type": "dock",
+    "content": {
+      "type": "tabbed",
+      "tabs": [
+        {
+          "title": "Settings",
+          "content": {
+            "type": "array",
+            "orientation": "vertical",
+            "h_alignment": "left",
+            "content": [
+              {
+                "type": "group",
+                "header": "League and postgame",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "shuffle_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Logic",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "logic_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Additional Dark Caves",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "dark_cave_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Entrances",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "entrance_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Requirements",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "requirement_grid"
+                }
+              },
+              {
+                "type": "group",
+                "header": "Starting Town",
+                "dock": "top",
+                "content": {
+                  "type": "layout",
+                  "key": "start_town_grid"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

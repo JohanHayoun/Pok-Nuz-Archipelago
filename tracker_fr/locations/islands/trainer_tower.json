@@ -1,0 +1,217 @@
+[
+  {
+    "name": "Trainer Tower Exterior",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower Exterior/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Islands/Trainer Tower Exterior/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Trainer Tower Exterior/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Islands/Trainer Tower Exterior/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "x": 632,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Fence",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower Exterior/Hidden Item Near Fence",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "x": 344,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Beach West Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower Exterior/Beach West Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "x": 152,
+            "y": 488
+          }
+        ]
+      },
+      {
+        "name": "Beach North Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower Exterior/Beach North Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "x": 184,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Psychic Dario",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower Exterior/Psychic Dario Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Trainer Tower Exterior/Psychic Dario Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32835"
+            ],
+            "access_rules": [
+              "^$location_access|Trainer Tower Exterior - Psychic Dario Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "x": 296,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Psychic Rodette",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower Exterior/Psychic Rodette Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Trainer Tower Exterior/Psychic Rodette Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32835"
+            ],
+            "access_rules": [
+              "^$location_access|Trainer Tower Exterior - Psychic Rodette Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "x": 296,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Trainer Tower",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "x": 328,
+            "y": 120,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trainer Tower Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Trainer Tower Exterior/Trainer Tower Entrance",
+            "name": "Entrée · Trainer Tower (Trainer Tower Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_exterior",
+            "shape": "diamond",
+            "x": 328,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Trainer Tower Lobby",
+    "children": [
+      {
+        "name": "Shop Clerk",
+        "sections": [
+          {
+            "ref": "Islands/Trainer Tower/Shop Items",
+            "name": "Objets de la boutique (Shop Items)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_lobby",
+            "x": 232,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Trainer Tower Lobby Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Trainer Tower/Trainer Tower Lobby Exit",
+            "name": "Sortie · Trainer Tower Lobby (Trainer Tower Lobby Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "trainer_tower_lobby",
+            "shape": "diamond",
+            "x": 152,
+            "y": 248
+          }
+        ]
+      }
+    ]
+  }
+]

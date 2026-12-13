@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Route 23",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Routes/Route 23/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Routes/Route 23/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 23/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 23/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_23_center_top",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_23_center_bottom",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_23_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item After Second Checkpoint",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Hidden Item After Second Checkpoint",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_south",
+            "x": 56,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Island Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Island Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_center_bottom",
+            "x": 184,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Between Statues",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Hidden Item Between Statues",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_center_top",
+            "x": 328,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Before Sixth Checkpoint",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Hidden Item Before Sixth Checkpoint",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_center_top",
+            "x": 168,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Northeast Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Northeast Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_center_top",
+            "x": 312,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Victory Road Entrance",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Hidden Item Near Victory Road Entrance",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_north",
+            "x": 40,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item After Victory Road",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Hidden Item After Victory Road",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_north",
+            "x": 56,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Stone Maze Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 23/Stone Maze Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_north",
+            "x": 152,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Route 22 Gate North Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 23/Route 22 Gate North Entrance",
+            "name": "Entrée · Route 22 Gate North (Route 22 Gate North Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_south",
+            "shape": "diamond",
+            "x": 136,
+            "y": 536
+          }
+        ]
+      },
+      {
+        "name": "Victory Road West Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 23/Victory Road West Entrance",
+            "name": "Entrée · Victory Road West (Victory Road West Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_north",
+            "shape": "diamond",
+            "x": 88,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Victory Road East Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 23/Victory Road East Entrance",
+            "name": "Entrée · Victory Road East (Victory Road East Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_23_north",
+            "shape": "diamond",
+            "x": 296,
+            "y": 456
+          }
+        ]
+      }
+    ]
+  }
+]

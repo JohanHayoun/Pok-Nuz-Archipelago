@@ -1,0 +1,92 @@
+{
+  "extra_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "0,0",
+            "h_alignment": "center",
+            "rows": [
+              [
+                "hideout_key",
+                "machine_part",
+                "safari_pass",
+                "letter",
+                "green_tea",
+                "red_tea",
+                "blue_tea",
+                "purple_tea",
+                "card_key_2f",
+                "card_key_3f",
+                "card_key_4f",
+                "card_key_5f",
+                "card_key_6f",
+                "card_key_7f",
+                "card_key_8f"
+              ],
+              [
+                "card_key_9f",
+                "card_key_10f",
+                "card_key_11f"
+              ]
+            ],
+            "item_size": "28,28",
+            "margin": "0,0"
+          }
+        ]
+      }
+    ]
+  },
+  "extra_item_grid_vertical": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "0,0",
+            "h_alignment": "center",
+            "rows": [
+              [
+                "hideout_key",
+                "machine_part",
+                "safari_pass",
+                "letter",
+                "green_tea",
+                "red_tea",
+                "blue_tea",
+                "purple_tea",
+                "card_key_2f",
+                "card_key_3f",
+                "card_key_4f",
+                "card_key_5f",
+                "card_key_6f",
+                "card_key_7f",
+                "card_key_8f"
+              ],
+              [
+                "card_key_9f",
+                "card_key_10f",
+                "card_key_11f"
+              ]
+            ],
+            "item_size": "28,28",
+            "margin": "0,0"
+          }
+        ],
+        "margin": "0,0"
+      }
+    ]
+  }
+}

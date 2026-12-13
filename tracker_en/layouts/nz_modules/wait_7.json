@@ -1,0 +1,302 @@
+{
+  "main_item_layout": {
+    "type": "dock",
+    "dock": "top",
+    "h_alignment": "stretch",
+    "v_alignment": "top",
+    "content": [
+      {
+        "type": "group",
+        "header": "Settings",
+        "dock": "top",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "0,0",
+          "rows": [
+            [
+              "auto_tab_setting",
+              "split_map_setting",
+              "pokemon_tabs_setting",
+              "item_locations_setting",
+              "entrance_locations_setting",
+              "pokemon_locations_setting",
+              "encounter_tracking_setting"
+            ]
+          ],
+          "item_width": 60,
+          "item_height": 30,
+          "h_alignment": "center",
+          "margin": "0,0"
+        },
+        "h_alignment": "stretch",
+        "margin": "0,0"
+      },
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "dock": "top",
+        "h_alignment": "stretch",
+        "v_alignment": "top",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "group",
+            "header": "Level Cap",
+            "content": {
+              "type": "itemgrid",
+              "item_width": 96,
+              "item_height": 54,
+              "rows": [
+                [
+                  "nz_current_cap"
+                ]
+              ],
+              "margin": "0,0",
+              "item_margin": "0,0"
+            },
+            "h_alignment": "left",
+            "margin": "0,0"
+          },
+          {
+            "type": "group",
+            "header": "Party by seniority",
+            "content": {
+              "type": "array",
+              "orientation": "vertical",
+              "content": [
+                {
+                  "type": "itemgrid",
+                  "item_width": 324,
+                  "item_height": 34,
+                  "item_margin": "0,0",
+                  "rows": [
+                    [
+                      "nz_turnover_status"
+                    ]
+                  ],
+                  "margin": "0,0"
+                },
+                {
+                  "type": "itemgrid",
+                  "item_width": 324,
+                  "item_height": 20,
+                  "item_margin": "0,0",
+                  "rows": [
+                    [
+                      "nz_turnover_oldest_label"
+                    ]
+                  ],
+                  "margin": "0,0"
+                }
+              ],
+              "margin": "0,0"
+            },
+            "h_alignment": "stretch",
+            "margin": "0,0"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "header": "Zone objective",
+        "dock": "top",
+        "content": {
+          "type": "array",
+          "orientation": "vertical",
+          "content": [
+            {
+              "type": "itemgrid",
+              "item_width": 420,
+              "item_height": 106,
+              "rows": [
+                [
+                  "nz_zone_goal"
+                ]
+              ],
+              "margin": "0,0",
+              "item_margin": "0,0"
+            }
+          ],
+          "margin": "0,0"
+        },
+        "h_alignment": "stretch",
+        "margin": "0,0"
+      },
+      {
+        "type": "group",
+        "header": "Items",
+        "dock": "top",
+        "h_alignment": "stretch",
+        "content": {
+          "type": "layout",
+          "key": "item_grid",
+          "margin": "0,0"
+        },
+        "margin": "0,0"
+      },
+      {
+        "type": "group",
+        "header": "Events",
+        "dock": "top",
+        "h_alignment": "stretch",
+        "content": {
+          "type": "layout",
+          "key": "event_grid",
+          "margin": "0,0"
+        },
+        "margin": "0,0"
+      }
+    ],
+    "margin": "0,0"
+  },
+  "main_item_layout_vertical": {
+    "type": "dock",
+    "dock": "top",
+    "h_alignment": "stretch",
+    "v_alignment": "top",
+    "content": [
+      {
+        "type": "group",
+        "header": "Settings",
+        "dock": "top",
+        "content": {
+          "type": "itemgrid",
+          "item_margin": "0,0",
+          "rows": [
+            [
+              "auto_tab_setting",
+              "split_map_setting",
+              "pokemon_tabs_setting",
+              "item_locations_setting",
+              "entrance_locations_setting",
+              "pokemon_locations_setting",
+              "encounter_tracking_setting"
+            ]
+          ],
+          "item_width": 60,
+          "item_height": 30,
+          "h_alignment": "center",
+          "margin": "0,0"
+        },
+        "h_alignment": "stretch",
+        "margin": "0,0"
+      },
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "dock": "top",
+        "h_alignment": "stretch",
+        "v_alignment": "top",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "group",
+            "header": "Level Cap",
+            "content": {
+              "type": "itemgrid",
+              "item_width": 96,
+              "item_height": 54,
+              "rows": [
+                [
+                  "nz_current_cap"
+                ]
+              ],
+              "margin": "0,0",
+              "item_margin": "0,0"
+            },
+            "h_alignment": "left",
+            "margin": "0,0"
+          },
+          {
+            "type": "group",
+            "header": "Party by seniority",
+            "content": {
+              "type": "array",
+              "orientation": "vertical",
+              "content": [
+                {
+                  "type": "itemgrid",
+                  "item_width": 324,
+                  "item_height": 34,
+                  "item_margin": "0,0",
+                  "rows": [
+                    [
+                      "nz_turnover_status"
+                    ]
+                  ],
+                  "margin": "0,0"
+                },
+                {
+                  "type": "itemgrid",
+                  "item_width": 324,
+                  "item_height": 20,
+                  "item_margin": "0,0",
+                  "rows": [
+                    [
+                      "nz_turnover_oldest_label"
+                    ]
+                  ],
+                  "margin": "0,0"
+                }
+              ],
+              "margin": "0,0"
+            },
+            "h_alignment": "stretch",
+            "margin": "0,0"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "header": "Zone objective",
+        "dock": "top",
+        "content": {
+          "type": "array",
+          "orientation": "vertical",
+          "content": [
+            {
+              "type": "itemgrid",
+              "item_width": 420,
+              "item_height": 106,
+              "rows": [
+                [
+                  "nz_zone_goal"
+                ]
+              ],
+              "margin": "0,0",
+              "item_margin": "0,0"
+            }
+          ],
+          "margin": "0,0"
+        },
+        "h_alignment": "stretch",
+        "margin": "0,0"
+      },
+      {
+        "type": "group",
+        "header": "Items",
+        "dock": "top",
+        "h_alignment": "stretch",
+        "content": {
+          "type": "layout",
+          "key": "item_grid",
+          "margin": "0,0"
+        },
+        "margin": "0,0"
+      },
+      {
+        "type": "group",
+        "header": "Events",
+        "dock": "top",
+        "h_alignment": "stretch",
+        "content": {
+          "type": "layout",
+          "key": "event_grid",
+          "margin": "0,0"
+        },
+        "margin": "0,0"
+      }
+    ],
+    "margin": "0,0"
+  }
+}

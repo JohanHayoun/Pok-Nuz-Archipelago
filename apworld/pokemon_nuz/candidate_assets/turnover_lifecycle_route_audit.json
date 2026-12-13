@@ -1,0 +1,61 @@
+{
+  "diagnostic_only": true,
+  "installed": false,
+  "alpha_sha256": "748cb718361a0ad168dc3bfedef6f35c0c9a91a2f69364f7cd7b4c3fd4d4113e",
+  "signatures": {
+    "0x80e017c": "70b50006040e04480068012808d0034904200880ff2033e0544f0003f0520003fff75afe002c01d0032c15d006480749fff772fc0006040e6df720f8044804800449002008601ae0ffff000000530003f0520003f45200030b4df82636011c20291c321cfff7defd0006040e012c06d1a9191d20321cfff7d5fd0006040e201c70bc02bc0847",
+    "0x804d1f8": "00b5fff78dfffff7cfff01bc0047",
+    "0x804d118": "30b50c490c48006834300078087000240a4d6420221c42435019074909688918383164229ff148fc0134052cf1dd30bc01bc00473d400202584f000398420202",
+    "0x807b654": "002064f091fd12480088002801d0022801d1daf7",
+    "0x807bf76": "002064f000f90f480088002801d0022801d1d9f7",
+    "0x80f2478": "0020edf77ffe08480088002801d0022801d163f7",
+    "0x80f7dfc": "0320e8f7bdf90006000e012805d080229201381c",
+    "0x80f8770": "0320e7f703fd0006000e01280cd00448b1008919",
+    "0x8118936": "0020c7f720fc0748e7f60dfe074907480860ebf6",
+    "0x8055b7c": "f0b5474680b484b06d4c21686d4d491902a8b3f76bf96c49012008706b48804600686b49401800260660e8f79dfce8f7abfcfff785fff7f7b3f945f02bfa41460868",
+    "0x804cf1c": "00b581b06946002008800449044a68469df1c6fb01b001bc004700004c550202361f0001",
+    "0x8057f20": "00b500f0c9f91bf031fffff7e7fefdf725fefff77ff9fdf743fc13f0b7fc13f01bfc094909480860094900200860094800f002fc00f0d4f90748fff7afff0748a8f7fcfa01bc0047",
+    "0x8055cd6": "381c5630007800286cd026481af005fe2b201af016fe244c4146086896300178201c1af07cfd214801211af078fd204803211af074fd7bf0bafa0004000c009601960521002200234ff003f9"
+  },
+  "direct_load_candidates": [
+    {
+      "call": "0x807b656",
+      "argument": 0,
+      "candidate": "full_load"
+    },
+    {
+      "call": "0x807bf78",
+      "argument": 0,
+      "candidate": "full_load"
+    },
+    {
+      "call": "0x80f247a",
+      "argument": 0,
+      "candidate": "full_load"
+    },
+    {
+      "call": "0x80f7dfe",
+      "argument": 3,
+      "candidate": "hall_of_fame"
+    },
+    {
+      "call": "0x80f8772",
+      "argument": 3,
+      "candidate": "hall_of_fame"
+    },
+    {
+      "call": "0x8118938",
+      "argument": 0,
+      "candidate": "full_load"
+    }
+  ],
+  "findings": [
+    "LoadGameSave 0x080e017c: type 3 bypasses party deserialization and reads sectors 28/29. Other types reach 0x0804d1f8 before status store at 0x080e01ba; status halfword at 0x030052f0. No flash branch sets 4 and returns 255. A successful deserialization is not proof of status OK.",
+    "0x0804d118 reads count from SaveBlock1+0x34, copies six 100-byte party records from +0x38 to 0x02024298. The routine has other direct callers; do not hook every invocation as LOAD.",
+    "Three full-load callers branch on status 0 or 2 into 0x08055b34; 0x08118938 does not perform that immediate check. None of these caller windows proves complete lifetime coverage.",
+    "Candidate NewGameInitData 0x08055b7c, direct call at 0x08057f2e, clears SaveBlock1 via 0x0804cf1c and has a conditional call to gift 0x080a4f28 at 0x08055d1e. A hook on function return may be too late to allow that gift; a hook at entry is before initialization. Need prove a boundary after party/PC initialization and before gift or explicitly preserve original startup route.",
+    "Do not confuse native status 1 with fresh load proof, correct flash generation, or trusted origin. No hook activated."
+  ],
+  "mutation_checks": 582,
+  "extra_bl_checks": 3
+}

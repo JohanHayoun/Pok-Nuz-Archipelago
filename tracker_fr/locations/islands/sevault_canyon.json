@@ -1,0 +1,409 @@
+[
+  {
+    "name": "Sevault Canyon",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "sevault_canyon_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "North Item",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/North Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 280,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Item",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Tall Grass Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 120,
+            "y": 616
+          }
+        ]
+      },
+      {
+        "name": "Black Belt",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Black Belt Info",
+            "name": "Information (Info)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 136,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Item Behind Smashable Rocks",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Item Behind Smashable Rocks",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_south",
+            "x": 296,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Sevault Canyon Chansey House",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Chansey House Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_south",
+            "x": 232,
+            "y": 344,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Chansey House",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Hidden Item Near Chansey House",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_south",
+            "x": 248,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Cooltrainer Leroy",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Cooltrainer Leroy Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Sevault Canyon/Cooltrainer Leroy Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32832"
+            ],
+            "access_rules": [
+              "^$location_access|Sevault Canyon - Cooltrainer Leroy Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_south",
+            "x": 120,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Cooltrainer Michelle",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Cooltrainer Michelle Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Sevault Canyon/Cooltrainer Michelle Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32832"
+            ],
+            "access_rules": [
+              "^$location_access|Sevault Canyon - Cooltrainer Michelle Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_south",
+            "x": 184,
+            "y": 376
+          }
+        ]
+      },
+      {
+        "name": "Cool Couple Lex & Nya",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Cool Couple Lex & Nya Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Sevault Canyon/Cool Couple Lex & Nya Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32832"
+            ],
+            "access_rules": [
+              "^$location_access|Sevault Canyon - Cool Couple Lex & Nya Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 232,
+            "y": 224
+          }
+        ]
+      },
+      {
+        "name": "Crush Girl Cyndy",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Crush Girl Cyndy Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Sevault Canyon/Crush Girl Cyndy Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32832"
+            ],
+            "access_rules": [
+              "^$location_access|Sevault Canyon - Crush Girl Cyndy Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_south",
+            "x": 216,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Ranger Jackson",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Pokémon Ranger Jackson Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Sevault Canyon/Pokémon Ranger Jackson Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32832"
+            ],
+            "access_rules": [
+              "^$location_access|Sevault Canyon - Pokemon Ranger Jackson Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 56,
+            "y": 568
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Ranger Katelyn",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Pokémon Ranger Katelyn Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Sevault Canyon/Pokémon Ranger Katelyn Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32832"
+            ],
+            "access_rules": [
+              "^$location_access|Sevault Canyon - Pokemon Ranger Katelyn Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 56,
+            "y": 584
+          }
+        ]
+      },
+      {
+        "name": "Tamer Evan",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Tamer Evan Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Islands/Sevault Canyon/Tamer Evan Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32832"
+            ],
+            "access_rules": [
+              "^$location_access|Sevault Canyon - Tamer Evan Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "x": 216,
+            "y": 584
+          }
+        ]
+      },
+      {
+        "name": "Tanoby Key Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Sevault Canyon/Tanoby Key Entrance",
+            "name": "Entrée · Tanoby Key (Tanoby Key Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_north",
+            "shape": "diamond",
+            "x": 120,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Sevault Canyon Chansey House Entrance",
+        "sections": [
+          {
+            "ref": "Island Entrances/Sevault Canyon/Sevault Canyon Chansey House Entrance",
+            "name": "Entrée · Sevault Canyon Chansey House (Sevault Canyon Chansey House Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_south",
+            "shape": "diamond",
+            "x": 232,
+            "y": 344
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sevault Canyon Chansey House",
+    "children": [
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Islands/Sevault Canyon/Chansey House Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_chansey_house",
+            "x": 104,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Sevault Canyon Chansey House Exit",
+        "sections": [
+          {
+            "ref": "Island Entrances/Sevault Canyon/Sevault Canyon Chansey House Exit",
+            "name": "Sortie · Sevault Canyon Chansey House (Sevault Canyon Chansey House Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "sevault_canyon_chansey_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,501 @@
+[
+  {
+    "name": "Lost Cave 1F",
+    "children": [
+      {
+        "name": "Lost Cave 1F Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Lost Cave/Lost Cave 1F Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_entrance",
+            "shape": "diamond",
+            "x": 88,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Lost Cave 1F Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Lost Cave/Lost Cave 1F Ladder"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_entrance",
+            "shape": "diamond",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 1",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 1 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_1",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Ruin Maniac Lawson",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 1 - Ruin Maniac Lawson Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32787"
+            ],
+            "access_rules": [
+              "^$location_access|Lost Cave B1F Room 1 - Ruin Maniac Lawson Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_1",
+            "x": 88,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Lost Cave B1F Room 1 Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Lost Cave/Lost Cave B1F Room 1 Ladder"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_1",
+            "shape": "diamond",
+            "x": 136,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 2",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 2 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_2",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 3",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 3 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_3",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 4",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 4 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_4",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Psychic Laura",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 4 - Psychic Laura Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32787"
+            ],
+            "access_rules": [
+              "^$location_access|Lost Cave B1F Room 4 - Psychic Laura Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_4",
+            "x": 104,
+            "y": 72
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 5",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 5 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_5",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 6",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 6 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_6",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 7",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 7 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_7",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 8",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 8 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_8",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 9",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 9 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_9",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 10",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 10 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_10",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 10 - Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_10",
+            "x": 88,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Lady Selphy",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 10 - Rescue Selphy (Event)",
+            "name": "Rescue Selphy (Event)"
+          },
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 10 - Lady Selphy Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_10",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 11",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 11 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_11",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 11 - Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_11",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 12",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 12 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_12",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 12 - Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_12",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 13",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 13 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_13",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 13 - Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_13",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lost Cave B1F Room 14",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 14 - Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_14",
+            "x": 136,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Lost Cave/B1F Room 14 - Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "lost_cave_room_14",
+            "x": 88,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  }
+]

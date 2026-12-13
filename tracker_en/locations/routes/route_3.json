@@ -1,0 +1,284 @@
+[
+  {
+    "name": "Route 3",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 632,
+            "y": 12
+          },
+          {
+            "map": "route_3_east",
+            "x": 632,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Between Ledges",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Hidden Item Between Ledges",
+            "name": "Hidden Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 424,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Colton",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Bug Catcher Colton Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Routes/Route 3/Bug Catcher Colton Rematch Reward",
+            "name": "Rematch Reward"
+          },
+          {
+            "ref": "Routes/Route 3/Bug Catcher Colton Rematch Reward (4 Badges-Gyms)",
+            "name": "Rematch Reward (4 Badges-Gyms)"
+          },
+          {
+            "ref": "Routes/Route 3/Bug Catcher Colton Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Bug Catcher Colton Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 200,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher Greg",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Bug Catcher Greg Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Bug Catcher Colton Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 408,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Bug Catcher James",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Bug Catcher James Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Bug Catcher Colton Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 520,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Lass Janice",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Lass Janice Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Routes/Route 3/Lass Janice Rematch Reward",
+            "name": "Rematch Reward"
+          },
+          {
+            "ref": "Routes/Route 3/Lass Janice Rematch Reward (4 Badges-Gyms)",
+            "name": "Rematch Reward (4 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Lass Janice Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 312,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Lass Robin",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Lass Robin Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Lass Janice Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 648,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Lass Sally",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Lass Sally Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Lass Janice Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 488,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Youngster Ben",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Youngster Ben Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Routes/Route 3/Youngster Ben Rematch Reward",
+            "name": "Rematch Reward"
+          },
+          {
+            "ref": "Routes/Route 3/Youngster Ben Rematch Reward (4 Badges-Gyms)",
+            "name": "Rematch Reward (4 Badges-Gyms)"
+          },
+          {
+            "ref": "Routes/Route 3/Youngster Ben Rematch Reward (6 Badges-Gyms)",
+            "name": "Rematch Reward (6 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Youngster Ben Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 280,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Youngster Calvin",
+        "sections": [
+          {
+            "ref": "Routes/Route 3/Youngster Calvin Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32820"
+            ],
+            "access_rules": [
+              "^$location_access|Route 3 - Youngster Calvin Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_3_west",
+            "x": 472,
+            "y": 168
+          }
+        ]
+      }
+    ]
+  }
+]

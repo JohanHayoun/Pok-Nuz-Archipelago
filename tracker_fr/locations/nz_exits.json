@@ -1,0 +1,2812 @@
+[
+  {
+    "name": "Exploration exits",
+    "children": [
+      {
+        "name": "Celadon City 1",
+        "children": [
+          {
+            "name": "Route 16",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 16",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|1"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "celadon_city",
+                "x": 12,
+                "y": 376,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_1,nz_zone_32773,$nz_exit_visible|1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Celadon City 2",
+        "children": [
+          {
+            "name": "Route 7",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 7",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|2"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "celadon_city",
+                "x": 948,
+                "y": 232,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_2,nz_zone_32773,$nz_exit_visible|2"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cerulean City 3",
+        "children": [
+          {
+            "name": "Route 24",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 24",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|3"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "cerulean_city",
+                "x": 376,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_3,nz_zone_32775,$nz_exit_visible|3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cerulean City 4",
+        "children": [
+          {
+            "name": "Route 4",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 4",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|4"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "cerulean_city",
+                "x": 12,
+                "y": 280,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_4,nz_zone_32775,$nz_exit_visible|4"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cerulean City 5",
+        "children": [
+          {
+            "name": "Route 5",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 5",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|5"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "cerulean_city",
+                "x": 392,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_5,nz_zone_32775,$nz_exit_visible|5"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cerulean City 6",
+        "children": [
+          {
+            "name": "Route 9",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 9",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|6"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "cerulean_city",
+                "x": 756,
+                "y": 312,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_6,nz_zone_32775,$nz_exit_visible|6"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Island 7",
+        "children": [
+          {
+            "name": "Route 20",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 20",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|7"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "cinnabar_island",
+                "x": 372,
+                "y": 200,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_7,nz_zone_32776,$nz_exit_visible|7"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cinnabar Island 8",
+        "children": [
+          {
+            "name": "Route 21",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 21",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|8"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "cinnabar_island",
+                "x": 232,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_8,nz_zone_32776,$nz_exit_visible|8"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diglett's Cave 9",
+        "children": [
+          {
+            "name": "Route 2",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 2",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|9"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "digletts_cave_north_entrance",
+                "x": 72,
+                "y": 104,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_9,nz_zone_32777,$nz_exit_visible|9"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diglett's Cave 10",
+        "children": [
+          {
+            "name": "Route 11",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 11",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|10"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "digletts_cave_south_entrance",
+                "x": 72,
+                "y": 104,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_10,nz_zone_32777,$nz_exit_visible|10"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fuchsia City 11",
+        "children": [
+          {
+            "name": "Route 15",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 15",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|11"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "fuchsia_city",
+                "x": 756,
+                "y": 344,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_11,nz_zone_32782,$nz_exit_visible|11"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fuchsia City 12",
+        "children": [
+          {
+            "name": "Route 18",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 18",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|12"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "fuchsia_city",
+                "x": 12,
+                "y": 312,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_12,nz_zone_32782,$nz_exit_visible|12"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fuchsia City 13",
+        "children": [
+          {
+            "name": "Route 19",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 19",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|13"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "fuchsia_city",
+                "x": 392,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_13,nz_zone_32782,$nz_exit_visible|13"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon 14",
+        "children": [
+          {
+            "name": "Route 4 (west)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 4 (ouest) (Route 4 (west))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|14"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "mt_moon_1f",
+                "x": 296,
+                "y": 600,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_14,nz_zone_32791,$nz_exit_visible|14"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mt. Moon 15",
+        "children": [
+          {
+            "name": "Route 4 (east)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 4 (est) (Route 4 (east))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|15"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "mt_moon_b1f",
+                "x": 728,
+                "y": 72,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_15,nz_zone_32791,$nz_exit_visible|15"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pallet Town 16",
+        "children": [
+          {
+            "name": "Route 1",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 1",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|16"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "pallet_town",
+                "x": 216,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_16,nz_zone_32794,$nz_exit_visible|16"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pallet Town 17",
+        "children": [
+          {
+            "name": "Route 21",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 21",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|17"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "pallet_town",
+                "x": 152,
+                "y": 308,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_17,nz_zone_32794,$nz_exit_visible|17"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rock Tunnel 18",
+        "children": [
+          {
+            "name": "Route 10 (north)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 10 (nord) (Route 10 (north))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|18"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "rock_tunnel_1f",
+                "x": 280,
+                "y": 40,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_18,nz_zone_32801,$nz_exit_visible|18"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rock Tunnel 19",
+        "children": [
+          {
+            "name": "Route 10 (south)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 10 (sud) (Route 10 (south))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|19"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "rock_tunnel_1f",
+                "x": 296,
+                "y": 600,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_19,nz_zone_32801,$nz_exit_visible|19"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 1 20",
+        "children": [
+          {
+            "name": "Pallet Town",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Bourg Palette (Pallet Town)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|20"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_1",
+                "x": 216,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_20,nz_zone_32802,$nz_exit_visible|20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 1 21",
+        "children": [
+          {
+            "name": "Viridian City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Jadielle (Viridian City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|21"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_1",
+                "x": 200,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_21,nz_zone_32802,$nz_exit_visible|21"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 10 22",
+        "children": [
+          {
+            "name": "Lavender Town",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Lavanville (Lavender Town)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|22"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_10_south",
+                "x": 168,
+                "y": 756,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_22,nz_zone_32803,$nz_exit_visible|22"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 10 23",
+        "children": [
+          {
+            "name": "Route 9",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 9",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|23"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_10_north",
+                "x": 12,
+                "y": 152,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_23,nz_zone_32803,$nz_exit_visible|23"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 11 24",
+        "children": [
+          {
+            "name": "Route 12",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 12",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|24"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_11_east",
+                "x": 548,
+                "y": 168,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_24,nz_zone_32804,$nz_exit_visible|24"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 11 25",
+        "children": [
+          {
+            "name": "Vermilion City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Carmin sur Mer (Vermilion City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|25"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_11_west",
+                "x": 12,
+                "y": 184,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_25,nz_zone_32804,$nz_exit_visible|25"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 12 26",
+        "children": [
+          {
+            "name": "Lavender Town",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Lavanville (Lavender Town)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|26"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_12_north",
+                "x": 200,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_26,nz_zone_32805,$nz_exit_visible|26"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 12 27",
+        "children": [
+          {
+            "name": "Route 11",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 11",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|27"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_12_center",
+                "x": 12,
+                "y": 456,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_27,nz_zone_32805,$nz_exit_visible|27"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 12 28",
+        "children": [
+          {
+            "name": "Route 13",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 13",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|28"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_12_south",
+                "x": 248,
+                "y": 564,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_28,nz_zone_32805,$nz_exit_visible|28"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 13 29",
+        "children": [
+          {
+            "name": "Route 12",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 12",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|29"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_13_east",
+                "x": 456,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_29,nz_zone_32806,$nz_exit_visible|29"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 13 30",
+        "children": [
+          {
+            "name": "Route 14",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 14",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|30"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_13_west",
+                "x": 12,
+                "y": 88,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_30,nz_zone_32806,$nz_exit_visible|30"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 14 31",
+        "children": [
+          {
+            "name": "Route 13",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 13",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|31"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_14_north",
+                "x": 372,
+                "y": 88,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_31,nz_zone_32807,$nz_exit_visible|31"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 14 32",
+        "children": [
+          {
+            "name": "Route 15",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 15",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|32"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_14_south",
+                "x": 12,
+                "y": 360,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_32,nz_zone_32807,$nz_exit_visible|32"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 15 33",
+        "children": [
+          {
+            "name": "Fuchsia City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Parmanie (Fuchsia City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|33"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_15_west",
+                "x": 12,
+                "y": 184,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_33,nz_zone_32808,$nz_exit_visible|33"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 15 34",
+        "children": [
+          {
+            "name": "Route 14",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 14",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|34"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_15_east",
+                "x": 564,
+                "y": 200,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_34,nz_zone_32808,$nz_exit_visible|34"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 16 35",
+        "children": [
+          {
+            "name": "Celadon City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Céladopole (Celadon City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|35"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_16",
+                "x": 756,
+                "y": 216,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_35,nz_zone_32809,$nz_exit_visible|35"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 16 36",
+        "children": [
+          {
+            "name": "Route 17",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 17",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|36"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_16",
+                "x": 136,
+                "y": 308,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_36,nz_zone_32809,$nz_exit_visible|36"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 17 37",
+        "children": [
+          {
+            "name": "Route 16",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 16",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|37"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_17_north",
+                "x": 136,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_37,nz_zone_32810,$nz_exit_visible|37"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 17 38",
+        "children": [
+          {
+            "name": "Route 18",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 18",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|38"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_17_south",
+                "x": 200,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_38,nz_zone_32810,$nz_exit_visible|38"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 18 39",
+        "children": [
+          {
+            "name": "Fuchsia City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Parmanie (Fuchsia City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|39"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_18_east",
+                "x": 468,
+                "y": 152,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_39,nz_zone_32811,$nz_exit_visible|39"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 18 40",
+        "children": [
+          {
+            "name": "Route 17",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 17",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|40"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_18_west",
+                "x": 200,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_40,nz_zone_32811,$nz_exit_visible|40"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 19 41",
+        "children": [
+          {
+            "name": "Fuchsia City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Parmanie (Fuchsia City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|41"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_19_north",
+                "x": 200,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_41,nz_zone_32812,$nz_exit_visible|41"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 19 42",
+        "children": [
+          {
+            "name": "Route 20",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 20",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|42"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_19_south",
+                "x": 12,
+                "y": 328,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_42,nz_zone_32812,$nz_exit_visible|42"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 2 43",
+        "children": [
+          {
+            "name": "Pewter City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Argenta (Pewter City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|43"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_2_north",
+                "x": 168,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_43,nz_zone_32813,$nz_exit_visible|43"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 2 44",
+        "children": [
+          {
+            "name": "Viridian City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Jadielle (Viridian City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|44"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_2_south",
+                "x": 152,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_44,nz_zone_32813,$nz_exit_visible|44"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 20 45",
+        "children": [
+          {
+            "name": "Cinnabar Island",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Cramois’Île (Cinnabar Island)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|45"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_20_west",
+                "x": 12,
+                "y": 200,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_45,nz_zone_32814,$nz_exit_visible|45"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 20 46",
+        "children": [
+          {
+            "name": "Route 19",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 19",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|46"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_20_east",
+                "x": 628,
+                "y": 168,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_46,nz_zone_32814,$nz_exit_visible|46"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 21 47",
+        "children": [
+          {
+            "name": "Pallet Town",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Bourg Palette (Pallet Town)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|47"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_21_north",
+                "x": 152,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_47,nz_zone_32815,$nz_exit_visible|47"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 21 48",
+        "children": [
+          {
+            "name": "Cinnabar Island",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Cramois’Île (Cinnabar Island)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|48"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_21_south",
+                "x": 232,
+                "y": 788,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_48,nz_zone_32815,$nz_exit_visible|48"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 22 49",
+        "children": [
+          {
+            "name": "Viridian City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Jadielle (Viridian City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|49"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_22",
+                "x": 756,
+                "y": 136,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_49,nz_zone_32816,$nz_exit_visible|49"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 22 50",
+        "children": [
+          {
+            "name": "Route 23",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 23",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|50"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_22_gate",
+                "x": 120,
+                "y": 24,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_50,nz_zone_32816,$nz_exit_visible|50"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 23 51",
+        "children": [
+          {
+            "name": "Route 22",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 22",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|51"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_22_gate",
+                "x": 120,
+                "y": 168,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_51,nz_zone_32817,$nz_exit_visible|51"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 23 52",
+        "children": [
+          {
+            "name": "Indigo Plateau",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Plateau Indigo (Indigo Plateau)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|52"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_23_north",
+                "x": 184,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_52,nz_zone_32817,$nz_exit_visible|52"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 24 53",
+        "children": [
+          {
+            "name": "Cerulean City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Azuria (Cerulean City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|53"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_24",
+                "x": 344,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_53,nz_zone_32818,$nz_exit_visible|53"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 24 54",
+        "children": [
+          {
+            "name": "Route 25",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 25",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|54"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_24",
+                "x": 372,
+                "y": 72,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_54,nz_zone_32818,$nz_exit_visible|54"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 3 55",
+        "children": [
+          {
+            "name": "Pewter City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Argenta (Pewter City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|55"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_3_west",
+                "x": 12,
+                "y": 184,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_55,nz_zone_32820,$nz_exit_visible|55"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 3 56",
+        "children": [
+          {
+            "name": "Route 4",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 4",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|56"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_3_east",
+                "x": 488,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_56,nz_zone_32820,$nz_exit_visible|56"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 4 57",
+        "children": [
+          {
+            "name": "Cerulean City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Azuria (Cerulean City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|57"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_4_east",
+                "x": 820,
+                "y": 120,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_57,nz_zone_32821,$nz_exit_visible|57"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 4 58",
+        "children": [
+          {
+            "name": "Route 3",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 3",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|58"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_4_west",
+                "x": 200,
+                "y": 308,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_58,nz_zone_32821,$nz_exit_visible|58"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 5 59",
+        "children": [
+          {
+            "name": "Cerulean City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Azuria (Cerulean City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|59"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_5",
+                "x": 392,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_59,nz_zone_32822,$nz_exit_visible|59"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 5 60",
+        "children": [
+          {
+            "name": "Route 5 Gate (Saffron City)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 5 Gate (Safrania (Saffron City))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|60"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_5",
+                "x": 408,
+                "y": 520,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_60,nz_zone_32822,$nz_exit_visible|60"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 5 61",
+        "children": [
+          {
+            "name": "Underground Path (north entrance)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Souterrain (entrée nord) (Underground Path (north entrance))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|61"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_5",
+                "x": 504,
+                "y": 524,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_61,nz_zone_32822,$nz_exit_visible|61"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 6 62",
+        "children": [
+          {
+            "name": "Route 6 Gate (Saffron City)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 6 Gate (Safrania (Saffron City))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|62"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_6",
+                "x": 216,
+                "y": 88,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_62,nz_zone_32823,$nz_exit_visible|62"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 6 63",
+        "children": [
+          {
+            "name": "Underground Path (south entrance)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Souterrain (entrée sud) (Underground Path (south entrance))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|63"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_6",
+                "x": 312,
+                "y": 236,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_63,nz_zone_32823,$nz_exit_visible|63"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 6 64",
+        "children": [
+          {
+            "name": "Vermilion City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Carmin sur Mer (Vermilion City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|64"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_6",
+                "x": 72,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_64,nz_zone_32823,$nz_exit_visible|64"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 7 65",
+        "children": [
+          {
+            "name": "Celadon City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Céladopole (Celadon City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|65"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_7",
+                "x": 12,
+                "y": 72,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_65,nz_zone_32824,$nz_exit_visible|65"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 7 66",
+        "children": [
+          {
+            "name": "Route 7 Gate (Saffron City)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 7 Gate (Safrania (Saffron City))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|66"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_7",
+                "x": 248,
+                "y": 168,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_66,nz_zone_32824,$nz_exit_visible|66"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 7 67",
+        "children": [
+          {
+            "name": "Underground Path (west entrance)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Souterrain (entrée ouest) (Underground Path (west entrance))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|67"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_7",
+                "x": 120,
+                "y": 252,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_67,nz_zone_32824,$nz_exit_visible|67"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 8 68",
+        "children": [
+          {
+            "name": "Lavender Town",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Lavanville (Lavender Town)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|68"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_8_east",
+                "x": 628,
+                "y": 168,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_68,nz_zone_32825,$nz_exit_visible|68"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 8 69",
+        "children": [
+          {
+            "name": "Route 8 Gate (Saffron City)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 8 Gate (Safrania (Saffron City))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|69"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_8_west",
+                "x": 120,
+                "y": 168,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_69,nz_zone_32825,$nz_exit_visible|69"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 8 70",
+        "children": [
+          {
+            "name": "Underground Path (east entrance)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Souterrain (entrée est) (Underground Path (east entrance))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|70"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_8_west",
+                "x": 216,
+                "y": 92,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_70,nz_zone_32825,$nz_exit_visible|70"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 9 71",
+        "children": [
+          {
+            "name": "Cerulean City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Azuria (Cerulean City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|71"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_9_west",
+                "x": 12,
+                "y": 152,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_71,nz_zone_32826,$nz_exit_visible|71"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Route 9 72",
+        "children": [
+          {
+            "name": "Route 10",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 10",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|72"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "route_9_east",
+                "x": 564,
+                "y": 152,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_72,nz_zone_32826,$nz_exit_visible|72"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "S.S. Anne Exterior 73",
+        "children": [
+          {
+            "name": "S.S. Anne",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Océane (S.S. Anne)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|73"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "ss_anne_exterior",
+                "x": 120,
+                "y": 232,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_73,nz_zone_32828,$nz_exit_visible|73"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "S.S. Anne Exterior 74",
+        "children": [
+          {
+            "name": "Vermilion City",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Carmin sur Mer (Vermilion City)",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|74"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "ss_anne_exterior",
+                "x": 120,
+                "y": 88,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_74,nz_zone_32828,$nz_exit_visible|74"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 75",
+        "children": [
+          {
+            "name": "Route 20 (west)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 20 (ouest) (Route 20 (west))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|75"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "seafoam_islands_1f",
+                "x": 104,
+                "y": 344,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_75,nz_zone_32831,$nz_exit_visible|75"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 76",
+        "children": [
+          {
+            "name": "Route 20 (east)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 20 (est) (Route 20 (east))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|76"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "seafoam_islands_1f",
+                "x": 520,
+                "y": 344,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_76,nz_zone_32831,$nz_exit_visible|76"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vermilion City 77",
+        "children": [
+          {
+            "name": "Route 11",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 11",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|77"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "vermilion_city",
+                "x": 756,
+                "y": 344,
+                "shape": "triangle",
+                "orientation": "east",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_77,nz_zone_32837,$nz_exit_visible|77"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vermilion City 78",
+        "children": [
+          {
+            "name": "Route 6",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 6",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|78"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "vermilion_city",
+                "x": 264,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_78,nz_zone_32837,$nz_exit_visible|78"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Victory Road 79",
+        "children": [
+          {
+            "name": "Route 23 (west entrance)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 23 (entrée ouest) (Route 23 (west entrance))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|79"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "victory_road_1f",
+                "x": 184,
+                "y": 328,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_79,nz_zone_32839,$nz_exit_visible|79"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Victory Road 80",
+        "children": [
+          {
+            "name": "Route 23 (east exit)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 23 (sortie est) (Route 23 (east exit))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|80"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "victory_road_2f",
+                "x": 776,
+                "y": 200,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_80,nz_zone_32839,$nz_exit_visible|80"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Viridian City 81",
+        "children": [
+          {
+            "name": "Route 1",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 1",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|81"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "viridian_city",
+                "x": 392,
+                "y": 628,
+                "shape": "triangle",
+                "orientation": "south",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_81,nz_zone_32840,$nz_exit_visible|81"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Viridian City 82",
+        "children": [
+          {
+            "name": "Route 2",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 2",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|82"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "viridian_city",
+                "x": 344,
+                "y": 12,
+                "shape": "triangle",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_82,nz_zone_32840,$nz_exit_visible|82"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Viridian City 83",
+        "children": [
+          {
+            "name": "Route 22",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 22",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|83"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "viridian_city",
+                "x": 12,
+                "y": 296,
+                "shape": "triangle",
+                "orientation": "west",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_83,nz_zone_32840,$nz_exit_visible|83"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Viridian Forest 84",
+        "children": [
+          {
+            "name": "Route 2 (north exit)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 2 (sortie nord) (Route 2 (north exit))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|84"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "viridian_forest_north",
+                "x": 88,
+                "y": 152,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_84,nz_zone_32841,$nz_exit_visible|84"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Viridian Forest 85",
+        "children": [
+          {
+            "name": "Route 2 (south exit)",
+            "sections": [
+              {
+                "name": "Sortie Exploration — Route 2 (sortie sud) (Route 2 (south exit))",
+                "item_count": 1,
+                "chest_unopened_img": "images/nuz_ui/blank.png",
+                "chest_opened_img": "images/nuz_ui/blank.png",
+                "access_rules": [
+                  "^$nz_exit_access|85"
+                ]
+              }
+            ],
+            "map_locations": [
+              {
+                "map": "viridian_forest_south",
+                "x": 472,
+                "y": 424,
+                "shape": "diamond",
+                "orientation": "north",
+                "size": 16,
+                "border_thickness": 2,
+                "restrict_visibility_rules": [
+                  "nz_exit_marker_85,nz_zone_32841,$nz_exit_visible|85"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

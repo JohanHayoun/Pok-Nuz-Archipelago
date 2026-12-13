@@ -1,0 +1,883 @@
+[
+  {
+    "name": "Cerulean City",
+    "children": [
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Unlock Fly Destination"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Surf Encounters",
+            "name": "Surf Encounters"
+          },
+          {
+            "ref": "Cities/Cerulean City/Old Rod Encounters",
+            "name": "Old Rod Encounters"
+          },
+          {
+            "ref": "Cities/Cerulean City/Good Rod Encounters",
+            "name": "Good Rod Encounters"
+          },
+          {
+            "ref": "Cities/Cerulean City/Super Rod Encounters",
+            "name": "Super Rod Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 728,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Center",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/PC Item",
+            "name": "PC Item"
+          },
+          {
+            "ref": "Cities/Cerulean City/Youngster Info",
+            "name": "Youngster Info"
+          },
+          {
+            "ref": "Cities/Cerulean City/Bookshelf Info",
+            "name": "Bookshelf Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 360,
+            "y": 312,
+            "force_invisibility_rules": [
+              "$shuffle_pokemon_centers"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gym Sign",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Gym Sign Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 440,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Behind Badge Guy's House",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Hidden Item Behind Badge Guy's House",
+            "name": "Hidden Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 296,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Berry Powder Man's House",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Berry Powder Man Gift"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 280,
+            "y": 184,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rival",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Rival Info",
+            "name": "Info"
+          },
+          {
+            "ref": "Cities/Cerulean City/Rival Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Cities/Cerulean City/Rival Gift",
+            "name": "Gift"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 376,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Gym",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Hidden Item in Water",
+            "name": "Hidden Item in Water"
+          },
+          {
+            "ref": "Cities/Cerulean City/Swimmer Luis Reward",
+            "name": "Swimmer Luis Reward"
+          },
+          {
+            "ref": "Cities/Cerulean City/Swimmer Luis Info",
+            "name": "Swimmer Luis Info"
+          },
+          {
+            "ref": "Cities/Cerulean City/Picnicker Diana Reward",
+            "name": "Picnicker Diana Reward"
+          },
+          {
+            "ref": "Cities/Cerulean City/Defeat Misty (Event)",
+            "name": "Defeat Misty (Event)"
+          },
+          {
+            "ref": "Cities/Cerulean City/Leader Misty Reward",
+            "name": "Leader Misty Reward"
+          },
+          {
+            "ref": "Cities/Cerulean City/Misty Info",
+            "name": "Misty Info"
+          },
+          {
+            "ref": "Cities/Cerulean City/Cerulean Gym Prize",
+            "name": "Cerulean Gym Prize"
+          },
+          {
+            "ref": "Cities/Cerulean City/Misty TM",
+            "name": "Misty TM"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 504,
+            "y": 344,
+            "force_invisibility_rules": [
+              "$shuffle_gyms"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bike Shop",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Bicycle Purchase"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 224,
+            "y": 456,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9 Mart",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Shop Items"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 472,
+            "y": 456,
+            "force_invisibility_rules": [
+              "$shuffle_marts"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Team Rocket Grunt",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Team Rocket Grunt Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Cities/Cerulean City/Recover Stolen TM",
+            "name": "Recover Stolen TM"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 536,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Trade House",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Old Man Trade Pok\u00e9mon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "x": 248,
+            "y": 280,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Badge Guy's House Front Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Badge Guy's House Front Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 168,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Robbed House Front Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Robbed House Front Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 488,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Trade House Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Trade House Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 248,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Bike Shop Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Bike Shop Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 224,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Wonder News House Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Wonder News House Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 376,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Berry Powder Man's House Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Berry Powder Man's House Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 280,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Badge Guy's House Back Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Badge Guy's House Back Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 168,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Robbed House Back Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Robbed House Back Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 504,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Cave Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Cave Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 24,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Gym Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Gym Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 504,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Poke Mart Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Poke Mart Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 472,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Pokemon Center Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_city",
+            "shape": "diamond",
+            "x": 360,
+            "y": 312
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cerulean Pok\u00e9mon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/PC Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_pokemon_center_1f",
+            "x": 184,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Youngster",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Youngster Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_pokemon_center_1f",
+            "x": 72,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Bookshelf",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Bookshelf Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_pokemon_center_1f",
+            "x": 48,
+            "y": 32
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Pokemon Center 1F Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cerulean Gym",
+    "children": [
+      {
+        "name": "Hidden Item in Water",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Hidden Item in Water",
+            "name": "Hidden Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_gym",
+            "x": 104,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Swimmer Luis",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Swimmer Luis Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Cities/Cerulean City/Swimmer Luis Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_gym",
+            "x": 168,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Diana",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Picnicker Diana Reward",
+            "name": "Reward"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_gym",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Misty",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Defeat Misty (Event)",
+            "name": "Defeat Misty (Event)"
+          },
+          {
+            "ref": "Cities/Cerulean City/Leader Misty Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Cities/Cerulean City/Misty Info",
+            "name": "Info"
+          },
+          {
+            "ref": "Cities/Cerulean City/Cerulean Gym Prize",
+            "name": "Gym Prize"
+          },
+          {
+            "ref": "Cities/Cerulean City/Misty TM",
+            "name": "TM"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_gym",
+            "x": 136,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Gym Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Gym Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_gym",
+            "shape": "diamond",
+            "x": 136,
+            "y": 296
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bike Shop",
+    "children": [
+      {
+        "name": "Bike Shop Owner",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Bicycle Purchase"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "bike_shop",
+            "x": 152,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Bike Shop Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Bike Shop Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "bike_shop",
+            "shape": "diamond",
+            "x": 88,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Berry Powder Man's House",
+    "children": [
+      {
+        "name": "Berry Powder Man",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Berry Powder Man Gift",
+            "name": "Gift"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_powder_mans_house",
+            "x": 120,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Berry Powder Man's House Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Berry Powder Man's House Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "berry_powder_mans_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cerulean Mart",
+    "children": [
+      {
+        "name": "Pok\u00e9 Mart Clerk",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Shop Items"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_mart",
+            "x": 40,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Poke Mart Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Poke Mart Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_mart",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cerulean Trade House",
+    "children": [
+      {
+        "name": "Old Man",
+        "sections": [
+          {
+            "ref": "Cities/Cerulean City/Old Man Trade Pok\u00e9mon",
+            "name": "Trade Pok\u00e9mon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_trade_house",
+            "x": 40,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Cerulean Trade House Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Cerulean Trade House Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "cerulean_trade_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Badge Guy's House",
+    "children": [
+      {
+        "name": "Badge Guy's House Front Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Badge Guy's House Front Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "badge_guys_house",
+            "shape": "diamond",
+            "x": 56,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Badge Guy's House Back Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Badge Guy's House Back Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "badge_guys_house",
+            "shape": "diamond",
+            "x": 56,
+            "y": 24
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Robbed House",
+    "children": [
+      {
+        "name": "Robbed House Front Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Robbed House Front Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "robbed_house",
+            "shape": "diamond",
+            "x": 56,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Robbed House Back Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Robbed House Back Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "robbed_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 24
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Wonder News House",
+    "children": [
+      {
+        "name": "Wonder News House Exit",
+        "sections": [
+          {
+            "ref": "City Entrances/Cerulean City/Wonder News House Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "wonder_news_house",
+            "shape": "diamond",
+            "x": 72,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

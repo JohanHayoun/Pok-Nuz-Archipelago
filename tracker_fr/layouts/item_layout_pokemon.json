@@ -1,0 +1,94 @@
+{
+  "item_layout": {
+    "type": "tabbed",
+    "dock": "top",
+    "tabs": [
+      {
+        "title": "Objets",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "main_item_layout"
+          }
+        }
+      },
+      {
+        "title": "Pokémon de Kanto",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "kanto_pokemon_layout"
+          }
+        }
+      },
+      {
+        "title": "Pokémon de Johto",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "johto_pokemon_layout"
+          }
+        }
+      },
+      {
+        "title": "Pokémon de Hoenn",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "hoenn_pokemon_layout"
+          }
+        }
+      }
+    ]
+  },
+  "item_layout_vertical": {
+    "type": "tabbed",
+    "dock": "top",
+    "tabs": [
+      {
+        "title": "Objets",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "main_item_layout_vertical"
+          }
+        }
+      },
+      {
+        "title": "Pokémon de Kanto",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "kanto_pokemon_layout_vertical"
+          }
+        }
+      },
+      {
+        "title": "Pokémon de Johto",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "johto_pokemon_layout_vertical"
+          }
+        }
+      },
+      {
+        "title": "Pokémon de Hoenn",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "hoenn_pokemon_layout_vertical"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,845 @@
+[
+  {
+    "name": "Seafoam Islands 1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Plateau Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/1F - Plateau Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "x": 184,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 1F West Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands 1F West Exit",
+            "name": "Sortie · Seafoam Islands 1F West (Seafoam Islands 1F West Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "shape": "diamond",
+            "x": 104,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 1F East Exit",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands 1F East Exit",
+            "name": "Sortie · Seafoam Islands 1F East (Seafoam Islands 1F East Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "shape": "diamond",
+            "x": 520,
+            "y": 360
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 1F Northwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands 1F Northwest Ladder",
+            "name": "Échelle · Seafoam Islands 1F Northwest (Seafoam Islands 1F Northwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "shape": "diamond",
+            "x": 168,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 1F Northeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands 1F Northeast Ladder",
+            "name": "Échelle · Seafoam Islands 1F Northeast (Seafoam Islands 1F Northeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "shape": "diamond",
+            "x": 504,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 1F Southeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands 1F Southeast Ladder",
+            "name": "Échelle · Seafoam Islands 1F Southeast (Seafoam Islands 1F Southeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "shape": "diamond",
+            "x": 456,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 1F Drop (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands 1F Drop (Left)",
+            "name": "Chute · Seafoam Islands 1F · gauche (Seafoam Islands 1F Drop (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "shape": "diamond",
+            "x": 344,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands 1F Drop (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands 1F Drop (Right)",
+            "name": "Chute · Seafoam Islands 1F · droite (Seafoam Islands 1F Drop (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_1f",
+            "shape": "diamond",
+            "x": 488,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Seafoam Islands B1F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B1F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Center Plateau Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B1F - Center Plateau Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "x": 392,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "South Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B1F - South Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "x": 312,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Northwest Ladder (Bottom)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Northwest Ladder (Bottom)",
+            "name": "Échelle · Seafoam Islands B1F Northwest · bas (Seafoam Islands B1F Northwest Ladder (Bottom))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 168,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Northwest Ladder (Top)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Northwest Ladder (Top)",
+            "name": "Échelle · Seafoam Islands B1F Northwest · haut (Seafoam Islands B1F Northwest Ladder (Top))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 56
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Center Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Center Ladder",
+            "name": "Échelle · Seafoam Islands B1F Center (Seafoam Islands B1F Center Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 280,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F South Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F South Ladder",
+            "name": "Échelle · Seafoam Islands B1F South (Seafoam Islands B1F South Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 408,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Northeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Northeast Ladder",
+            "name": "Échelle · Seafoam Islands B1F Northeast (Seafoam Islands B1F Northeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 504,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Southeast Ladder (Bottom Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Southeast Ladder (Bottom Left)",
+            "name": "Échelle · Seafoam Islands B1F Southeast · bas gauche (Seafoam Islands B1F Southeast Ladder (Bottom Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 456,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Southeast Ladder (Top Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Southeast Ladder (Top Right)",
+            "name": "Échelle · Seafoam Islands B1F Southeast · haut droite (Seafoam Islands B1F Southeast Ladder (Top Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 520,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Drop (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Drop (Left)",
+            "name": "Chute · Seafoam Islands B1F · gauche (Seafoam Islands B1F Drop (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 376,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B1F Drop (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B1F Drop (Right)",
+            "name": "Chute · Seafoam Islands B1F · droite (Seafoam Islands B1F Drop (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b1f",
+            "shape": "diamond",
+            "x": 456,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Seafoam Islands B2F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B2F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Item Below Center Plateau",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B2F - Item Below Center Plateau",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "x": 296,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Northwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Northwest Ladder",
+            "name": "Échelle · Seafoam Islands B2F Northwest (Seafoam Islands B2F Northwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Southwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Southwest Ladder",
+            "name": "Échelle · Seafoam Islands B2F Southwest (Seafoam Islands B2F Southwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Center Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Center Ladder",
+            "name": "Échelle · Seafoam Islands B2F Center (Seafoam Islands B2F Center Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 280,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F South Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F South Ladder",
+            "name": "Échelle · Seafoam Islands B2F South (Seafoam Islands B2F South Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 408,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Northeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Northeast Ladder",
+            "name": "Échelle · Seafoam Islands B2F Northeast (Seafoam Islands B2F Northeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 520,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Southeast Ladder (Bottom)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Southeast Ladder (Bottom)",
+            "name": "Échelle · Seafoam Islands B2F Southeast · bas (Seafoam Islands B2F Southeast Ladder (Bottom))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 504,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Southeast Ladder (Top)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Southeast Ladder (Top)",
+            "name": "Échelle · Seafoam Islands B2F Southeast · haut (Seafoam Islands B2F Southeast Ladder (Top))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 520,
+            "y": 232
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Drop (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Drop (Left)",
+            "name": "Chute · Seafoam Islands B2F · gauche (Seafoam Islands B2F Drop (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 392,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B2F Drop (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B2F Drop (Right)",
+            "name": "Chute · Seafoam Islands B2F · droite (Seafoam Islands B2F Drop (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b2f",
+            "shape": "diamond",
+            "x": 440,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Seafoam Islands B3F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B3F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B3F - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B3F - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B3F - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B3F - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "West Plateau Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B3F - West Plateau Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "x": 88,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B3F Southwest Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B3F Southwest Ladder",
+            "name": "Échelle · Seafoam Islands B3F Southwest (Seafoam Islands B3F Southwest Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "shape": "diamond",
+            "x": 136,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B3F West Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B3F West Ladder",
+            "name": "Échelle · Seafoam Islands B3F West (Seafoam Islands B3F West Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "shape": "diamond",
+            "x": 200,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B3F Northeast Ladder (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B3F Northeast Ladder (Right)",
+            "name": "Échelle · Seafoam Islands B3F Northeast · droite (Seafoam Islands B3F Northeast Ladder (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "shape": "diamond",
+            "x": 504,
+            "y": 264
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B3F Northeast Ladder (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B3F Northeast Ladder (Left)",
+            "name": "Échelle · Seafoam Islands B3F Northeast · gauche (Seafoam Islands B3F Northeast Ladder (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "shape": "diamond",
+            "x": 472,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B3F Southeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B3F Southeast Ladder",
+            "name": "Échelle · Seafoam Islands B3F Southeast (Seafoam Islands B3F Southeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "shape": "diamond",
+            "x": 504,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B3F Drop (Left)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B3F Drop (Left)",
+            "name": "Chute · Seafoam Islands B3F · gauche (Seafoam Islands B3F Drop (Left))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "shape": "diamond",
+            "x": 104,
+            "y": 488
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B3F Drop (Right)",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B3F Drop (Right)",
+            "name": "Chute · Seafoam Islands B3F · droite (Seafoam Islands B3F Drop (Right))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b3f",
+            "shape": "diamond",
+            "x": 152,
+            "y": 488
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Seafoam Islands B4F",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b4f",
+            "x": 568,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "West Rock Hidden Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - West Rock Hidden Item",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b4f",
+            "x": 216,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "South Peninsula Item",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - South Peninsula Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b4f",
+            "x": 360,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Legendary Pokémon",
+        "sections": [
+          {
+            "ref": "Dungeons/Seafoam Islands/B4F - Legendary Pokémon",
+            "name": "Pokémon"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b4f",
+            "x": 152,
+            "y": 40
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B4F Center Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B4F Center Ladder",
+            "name": "Échelle · Seafoam Islands B4F Center (Seafoam Islands B4F Center Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b4f",
+            "shape": "diamond",
+            "x": 248,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "name": "Seafoam Islands B4F Northeast Ladder",
+        "sections": [
+          {
+            "ref": "Dungeon Entrances/Seafoam Islands/Seafoam Islands B4F Northeast Ladder",
+            "name": "Échelle · Seafoam Islands B4F Northeast (Seafoam Islands B4F Northeast Ladder)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "seafoam_islands_b4f",
+            "shape": "diamond",
+            "x": 520,
+            "y": 88
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Route 10",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Land Encounters",
+            "name": "Rencontres terrestres (Land Encounters)"
+          },
+          {
+            "ref": "Routes/Route 10 North/Surf Encounters",
+            "name": "Rencontres avec Surf (Surf Encounters)"
+          },
+          {
+            "ref": "Routes/Route 10 North/Old Rod Encounters",
+            "name": "Pêche à la Canne (Old Rod) (Old Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 10 North/Good Rod Encounters",
+            "name": "Pêche à la Super Canne (Good Rod) (Good Rod Encounters)"
+          },
+          {
+            "ref": "Routes/Route 10 North/Super Rod Encounters",
+            "name": "Pêche à la Méga Canne (Super Rod) (Super Rod Encounters)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_10_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Pokémon Center",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Unlock Fly Destination",
+            "name": "Débloquer la destination de Vol (Unlock Fly Destination)"
+          },
+          {
+            "ref": "Routes/Route 10 North/PC Item",
+            "name": "Objet du PC (PC Item)"
+          },
+          {
+            "ref": "Routes/Route 10 North/Oak's Aide Gift (Pokédex Progress)",
+            "name": "Cadeau de l’assistant du Prof. Chen (Oak's Aide Gift (Pokédex Progress))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "x": 216,
+            "y": 328,
+            "force_invisibility_rules": [
+              "$shuffle_pokemon_centers"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southeast Hidden Item Near Pokémon Center",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Southeast Hidden Item Near Pokémon Center",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "x": 280,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "West Hidden Item Near Pokémon Center",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/West Hidden Item Near Pokémon Center",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "x": 104,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Behind Cuttable Tree",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Hidden Item Behind Cuttable Tree",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "x": 168,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Power Plant Entrance",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Hidden Item Near Power Plant Entrance",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "x": 200,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Hidden Item Near Rock Tunnel South Entrance",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 South/Hidden Item Near Rock Tunnel South Entrance",
+            "name": "Objet caché (Hidden Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "x": 328,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Heidi",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Picnicker Heidi Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32803"
+            ],
+            "access_rules": [
+              "^$location_access|Route 10 - Picnicker Heidi Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "x": 152,
+            "y": 440
+          }
+        ]
+      },
+      {
+        "name": "Hiker Clark",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 South/Hiker Clark Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32803"
+            ],
+            "access_rules": [
+              "^$location_access|Route 10 - Hiker Clark Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "x": 72,
+            "y": 488
+          }
+        ]
+      },
+      {
+        "name": "Hiker Trent",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 South/Hiker Trent Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 10 South/Hiker Trent Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32803"
+            ],
+            "access_rules": [
+              "^$location_access|Route 10 - Hiker Clark Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "x": 72,
+            "y": 584
+          }
+        ]
+      },
+      {
+        "name": "Picnicker Carol",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 South/Picnicker Carol Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32803"
+            ],
+            "access_rules": [
+              "^$location_access|Route 10 - Picnicker Carol Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "x": 120,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "PokéManiac Herman",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 South/PokéManiac Herman Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 10 South/PokéManiac Herman Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "ref": "Routes/Route 10 South/PokéManiac Herman Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32803"
+            ],
+            "access_rules": [
+              "^$location_access|Route 10 - PokeManiac Herman Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "x": 248,
+            "y": 616
+          }
+        ]
+      },
+      {
+        "name": "PokéManiac Mark",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/PokéManiac Mark Reward",
+            "name": "Récompense (Reward)"
+          },
+          {
+            "ref": "Routes/Route 10 North/PokéManiac Mark Rematch Reward (4 Badges-Gyms)",
+            "name": "Récompense de revanche (4 badges ou Arènes) (Rematch Reward (4 Badges-Gyms))"
+          },
+          {
+            "ref": "Routes/Route 10 North/PokéManiac Mark Rematch Reward (8 Badges-Gyms)",
+            "name": "Récompense de revanche (8 badges ou Arènes) (Rematch Reward (8 Badges-Gyms))"
+          },
+          {
+            "name": "Nuzlocke Challenge — Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32803"
+            ],
+            "access_rules": [
+              "^$location_access|Route 10 - PokeManiac Mark Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "x": 216,
+            "y": 200
+          }
+        ]
+      },
+      {
+        "name": "Rock Tunnel North Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 10 North/Rock Tunnel North Entrance",
+            "name": "Entrée · Rock Tunnel North (Rock Tunnel North Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "shape": "diamond",
+            "x": 136,
+            "y": 312
+          }
+        ]
+      },
+      {
+        "name": "Power Plant Front Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 10 North/Power Plant Front Entrance",
+            "name": "Entrée · Power Plant Front (Power Plant Front Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "shape": "diamond",
+            "x": 120,
+            "y": 144
+          }
+        ]
+      },
+      {
+        "name": "Power Plant Back Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 10 North/Power Plant Back Entrance",
+            "name": "Entrée · Power Plant Back (Power Plant Back Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "shape": "diamond",
+            "x": 40,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Rock Tunnel South Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 10 South/Rock Tunnel South Entrance",
+            "name": "Entrée · Rock Tunnel South (Rock Tunnel South Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_south",
+            "shape": "diamond",
+            "x": 136,
+            "y": 408
+          }
+        ]
+      },
+      {
+        "name": "Route 10 Pokemon Center Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 10 North/Route 10 Pokemon Center Entrance",
+            "name": "Entrée · Route 10 Pokemon Center (Route 10 Pokemon Center Entrance)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_north",
+            "shape": "diamond",
+            "x": 216,
+            "y": 328
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Route 10 Pokémon Center 1F",
+    "children": [
+      {
+        "name": "PC",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/PC Item",
+            "name": "Objet (Item)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_pokemon_center_1f",
+            "x": 184,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Visit",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Unlock Fly Destination",
+            "name": "Débloquer la destination de Vol (Unlock Fly Destination)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_pokemon_center_1f",
+            "x": 12,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Oak's Aide",
+        "sections": [
+          {
+            "ref": "Routes/Route 10 North/Oak's Aide Gift (Pokédex Progress)",
+            "name": "Cadeau selon le Pokédex (Gift (Pokédex Progress))"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_pokemon_center_1f",
+            "x": 200,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Route 10 Pokemon Center 1F Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 10 North/Route 10 Pokemon Center 1F Exit",
+            "name": "Sortie · Route 10 Pokemon Center 1F (Route 10 Pokemon Center 1F Exit)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_10_pokemon_center_1f",
+            "shape": "diamond",
+            "x": 120,
+            "y": 136
+          }
+        ]
+      }
+    ]
+  }
+]

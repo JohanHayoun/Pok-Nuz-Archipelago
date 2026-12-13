@@ -1,0 +1,181 @@
+[
+  {
+    "name": "Canyon Entrance",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Canyon Entrance/Land Encounters",
+            "name": "Land Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "canyon_entrance",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Southwest Hidden Item",
+        "sections": [
+          {
+            "ref": "Islands/Canyon Entrance/Southwest Hidden Item",
+            "name": "Hidden Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "canyon_entrance",
+            "x": 136,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Aroma Lady Miah",
+        "sections": [
+          {
+            "ref": "Islands/Canyon Entrance/Aroma Lady Miah Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32771"
+            ],
+            "access_rules": [
+              "^$location_access|Canyon Entrance - Aroma Lady Miah Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "canyon_entrance",
+            "x": 200,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Juggler Mason",
+        "sections": [
+          {
+            "ref": "Islands/Canyon Entrance/Juggler Mason Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Canyon Entrance/Juggler Mason Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32771"
+            ],
+            "access_rules": [
+              "^$location_access|Canyon Entrance - Juggler Mason Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "canyon_entrance",
+            "x": 184,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Ranger Madeline",
+        "sections": [
+          {
+            "ref": "Islands/Canyon Entrance/Pok\u00e9mon Ranger Madeline Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Canyon Entrance/Pok\u00e9mon Ranger Madeline Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32771"
+            ],
+            "access_rules": [
+              "^$location_access|Canyon Entrance - Pokemon Ranger Madeline Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "canyon_entrance",
+            "x": 168,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Ranger Nicolas",
+        "sections": [
+          {
+            "ref": "Islands/Canyon Entrance/Pok\u00e9mon Ranger Nicolas Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Canyon Entrance/Pok\u00e9mon Ranger Nicolas Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32771"
+            ],
+            "access_rules": [
+              "^$location_access|Canyon Entrance - Pokemon Ranger Nicolas Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "canyon_entrance",
+            "x": 184,
+            "y": 424
+          }
+        ]
+      },
+      {
+        "name": "Young Couple Eve & Jon",
+        "sections": [
+          {
+            "ref": "Islands/Canyon Entrance/Young Couple Eve & Jon Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32771"
+            ],
+            "access_rules": [
+              "^$location_access|Canyon Entrance - Young Couple Eve & Jon Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "canyon_entrance",
+            "x": 64,
+            "y": 552
+          }
+        ]
+      }
+    ]
+  }
+]

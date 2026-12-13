@@ -1,0 +1,2054 @@
+[
+  {
+    "name": "Game Version",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/red.png",
+        "img_mods": "overlay|images/overlays/fire.png",
+        "codes": "game_version_setting,game_version_fire",
+        "inherit_codes": false,
+        "name": "Game Version - Fire Red"
+      },
+      {
+        "img": "images/settings/green.png",
+        "img_mods": "overlay|images/overlays/leaf.png",
+        "codes": "game_version_setting,game_version_leaf",
+        "inherit_codes": false,
+        "name": "Game Version - Leaf Green"
+      }
+    ],
+    "initial_stage_idx": 1
+  },
+  {
+    "name": "Goal",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/rival.png",
+        "img_mods": "overlay|images/overlays/e4.png",
+        "codes": "goal_setting,goal_e4",
+        "inherit_codes": false,
+        "name": "Goal - Elite Four"
+      },
+      {
+        "img": "images/settings/rival.png",
+        "img_mods": "overlay|images/overlays/e4_rematch.png",
+        "codes": "goal_setting,goal_e4_rematch",
+        "inherit_codes": false,
+        "name": "Goal - Elite Four Rematch"
+      }
+    ]
+  },
+  {
+    "name": "Skip Elite Four",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/lorelei.png",
+        "img_mods": "overlay|images/overlays/green_check.png",
+        "codes": "skip_elite_four_setting,skip_elite_four_off",
+        "inherit_codes": false,
+        "name": "Skip Elite Four - Off"
+      },
+      {
+        "img": "images/settings/lorelei.png",
+        "img_mods": "overlay|images/overlays/red_x.png",
+        "codes": "skip_elite_four_setting,skip_elite_four_on",
+        "inherit_codes": false,
+        "name": "Skip Elite Four - On"
+      }
+    ]
+  },
+  {
+    "name": "Kanto Only",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/celio.png",
+        "img_mods": "overlay|images/overlays/green_check.png",
+        "codes": "kanto_only_setting,kanto_only_off",
+        "inherit_codes": false,
+        "name": "Kanto Only - Off"
+      },
+      {
+        "img": "images/settings/celio.png",
+        "img_mods": "overlay|images/overlays/red_x.png",
+        "codes": "kanto_only_setting,kanto_only_on",
+        "inherit_codes": false,
+        "name": "Kanto Only - On"
+      }
+    ],
+    "initial_stage_idx": 1
+  },
+  {
+    "name": "Shuffle Hidden Items",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/hidden_items.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "hidden_setting,hidden_off",
+        "inherit_codes": false,
+        "name": "Shuffle Hidden Items - Off"
+      },
+      {
+        "img": "images/settings/hidden_items.png",
+        "img_mods": "overlay|images/overlays/some.png",
+        "codes": "hidden_setting,hidden_nonrecurring",
+        "inherit_codes": false,
+        "name": "Shuffle Hidden Items - Nonrecurring"
+      },
+      {
+        "img": "images/settings/hidden_items.png",
+        "img_mods": "overlay|images/overlays/all.png",
+        "codes": "hidden_setting,hidden_all",
+        "name": "Shuffle Hidden Items - All"
+      }
+    ]
+  },
+  {
+    "name": "Extra Key Items",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/extra_key_items.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "extra_key_items_setting,extra_key_items_off",
+        "inherit_codes": false,
+        "name": "Extra Key Items - Off"
+      },
+      {
+        "img": "images/settings/extra_key_items.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "extra_key_items_setting,extra_key_items_on",
+        "inherit_codes": false,
+        "name": "Extra Key Items - On"
+      }
+    ]
+  },
+  {
+    "name": "Shopsanity",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/clerk.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shopsanity_setting,shopsanity_off",
+        "inherit_codes": false,
+        "name": "Shopsanity - Off"
+      },
+      {
+        "img": "images/settings/clerk.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "shopsanity_setting,shopsanity_on",
+        "inherit_codes": false,
+        "name": "Shopsanity - On"
+      }
+    ]
+  },
+  {
+    "name": "Vending Machines",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/vending_machines.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "vending_machines_setting,vending_machines_off",
+        "inherit_codes": false,
+        "name": "Vending Machines - Off"
+      },
+      {
+        "img": "images/settings/vending_machines.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "vending_machines_setting,vending_machines_on",
+        "inherit_codes": false,
+        "name": "Vending Machines - On"
+      }
+    ]
+  },
+  {
+    "name": "Prizesanity",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/worker_male.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "prizesanity_setting,prizesanity_off",
+        "inherit_codes": false,
+        "name": "Prizesanity - Off"
+      },
+      {
+        "img": "images/settings/worker_male.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "prizesanity_setting,prizesanity_on",
+        "inherit_codes": false,
+        "name": "Prizesanity - On"
+      }
+    ]
+  },
+  {
+    "name": "Trainersanity",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/red.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "trainersanity_setting,trainersanity_off",
+        "inherit_codes": false,
+        "name": "Trainersanity - Off"
+      },
+      {
+        "img": "images/settings/red.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "trainersanity_setting,trainersanity_on",
+        "inherit_codes": false,
+        "name": "Trainersanity - On"
+      }
+    ]
+  },
+  {
+    "name": "Rematchsanity",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/green.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "rematchsanity_setting,rematchsanity_off",
+        "inherit_codes": false,
+        "name": "Rematchsanity - Off"
+      },
+      {
+        "img": "images/settings/green.png",
+        "img_mods": "overlay|images/overlays/rainbow_badge.png",
+        "codes": "rematchsanity_setting,rematchsanity_badges",
+        "inherit_codes": false,
+        "name": "Rematchsanity - Badges"
+      },
+      {
+        "img": "images/settings/green.png",
+        "img_mods": "overlay|images/overlays/gym.png",
+        "codes": "rematchsanity_setting,rematchsanity_gyms",
+        "inherit_codes": false,
+        "name": "Rematchsanity - Gyms"
+      }
+    ]
+  },
+  {
+    "name": "Famesanity",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/fame_checker.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "famesanity_setting,famesanity_off",
+        "inherit_codes": false,
+        "name": "Famesanity - Off"
+      },
+      {
+        "img": "images/settings/fame_checker.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "famesanity_setting,famesanity_on",
+        "inherit_codes": false,
+        "name": "Famesanity - On"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Fly Unlocks",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/fly_destinations.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "fly_unlocks_setting,fly_unlocks_off",
+        "inherit_codes": false,
+        "name": "Shuffle Fly Unlocks - Off"
+      },
+      {
+        "img": "images/settings/fly_destinations.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "fly_unlocks_setting,fly_unlocks_on",
+        "inherit_codes": false,
+        "name": "Shuffle Fly Unlocks - On"
+      }
+    ]
+  },
+  {
+    "name": "Pokémon Request Locations",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/pikachu.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "pokemon_request_setting,pokemon_request_off",
+        "inherit_codes": false,
+        "name": "Pokémon Request Locations - Off"
+      },
+      {
+        "img": "images/settings/pikachu.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "pokemon_request_setting,pokemon_request_on",
+        "inherit_codes": false,
+        "name": "Pokémon Request Locations - On"
+      }
+    ]
+  },
+  {
+    "name": "Card Keys",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/card_key.png",
+        "img_mods": "overlay|images/overlays/vanilla.png",
+        "codes": "card_keys_setting,card_keys_vanilla",
+        "inherit_codes": false,
+        "name": "Card Keys - Vanilla"
+      },
+      {
+        "img": "images/settings/card_key.png",
+        "img_mods": "overlay|images/overlays/split.png",
+        "codes": "card_keys_setting,card_keys_split",
+        "inherit_codes": false,
+        "name": "Card Keys - Split"
+      },
+      {
+        "img": "images/settings/card_key.png",
+        "img_mods": "overlay|images/overlays/progressive.png",
+        "codes": "card_keys_setting,card_keys_prog",
+        "inherit_codes": false,
+        "name": "Card Keys - Progressive"
+      }
+    ]
+  },
+  {
+    "name": "Island Passes",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/rainbow_pass.png",
+        "img_mods": "overlay|images/overlays/vanilla.png",
+        "codes": "island_passes_setting,island_passes_vanilla",
+        "inherit_codes": false,
+        "name": "Island Passes - Vanilla"
+      },
+      {
+        "img": "images/settings/rainbow_pass.png",
+        "img_mods": "overlay|images/overlays/progressive.png",
+        "codes": "island_passes_setting,island_passes_prog",
+        "inherit_codes": false,
+        "name": "Island Passes - Progressive"
+      },
+      {
+        "img": "images/settings/rainbow_pass.png",
+        "img_mods": "overlay|images/overlays/split.png",
+        "codes": "island_passes_setting,island_passes_split",
+        "inherit_codes": false,
+        "name": "Island Passes - Split"
+      },
+      {
+        "img": "images/settings/rainbow_pass.png",
+        "img_mods": "overlay|images/overlays/progressive.png",
+        "codes": "island_passes_setting,island_passes_split_prog",
+        "inherit_codes": false,
+        "name": "Island Passes - Split & Progressive"
+      }
+    ]
+  },
+  {
+    "name": "Teas",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/tea.png",
+        "img_mods": "overlay|images/overlays/vanilla.png",
+        "codes": "teas_setting,teas_vanilla",
+        "inherit_codes": false,
+        "name": "Teas - Vanilla"
+      },
+      {
+        "img": "images/settings/tea.png",
+        "img_mods": "overlay|images/overlays/split.png",
+        "codes": "teas_setting,teas_split",
+        "inherit_codes": false,
+        "name": "Teas - Split"
+      }
+    ]
+  },
+  {
+    "name": "Gym Keys",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/secret_key.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "gym_keys_setting,gym_keys_off",
+        "inherit_codes": false,
+        "name": "Gym Keys - Off"
+      },
+      {
+        "img": "images/settings/secret_key.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "gym_keys_setting,gym_keys_on",
+        "inherit_codes": false,
+        "name": "Gym Keys - On"
+      }
+    ]
+  },
+  {
+    "name": "Post Goal Locations",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/rival.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "post_goal_setting,post_goal_off",
+        "inherit_codes": false,
+        "name": "Post Goal Locations - Off"
+      },
+      {
+        "img": "images/settings/rival.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "post_goal_setting,post_goal_on",
+        "inherit_codes": false,
+        "name": "Post Goal Locations - On"
+      }
+    ]
+  },
+  {
+    "name": "Itemfinder Required",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/itemfinder.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "itemfinder_setting,itemfinder_off",
+        "inherit_codes": false,
+        "name": "Itemfinder Required - Off"
+      },
+      {
+        "img": "images/settings/itemfinder.png",
+        "img_mods": "overlay|images/overlays/logic.png",
+        "codes": "itemfinder_setting,itemfinder_logic",
+        "inherit_codes": false,
+        "name": "Itemfinder Required - Logic"
+      },
+      {
+        "img": "images/settings/itemfinder.png",
+        "img_mods": "overlay|images/overlays/required.png",
+        "codes": "itemfinder_setting,itemfinder_req",
+        "inherit_codes": false,
+        "name": "Itemfinder Required - Required"
+      }
+    ]
+  },
+  {
+    "name": "Flash Required",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/normal_hm.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "flash_setting,flash_off",
+        "inherit_codes": false,
+        "name": "Flash Required - Off"
+      },
+      {
+        "img": "images/settings/normal_hm.png",
+        "img_mods": "overlay|images/overlays/logic.png",
+        "codes": "flash_setting,flash_logic",
+        "inherit_codes": false,
+        "name": "Flash Required - Logic"
+      },
+      {
+        "img": "images/settings/normal_hm.png",
+        "img_mods": "overlay|images/overlays/required.png",
+        "codes": "flash_setting,flash_req",
+        "inherit_codes": false,
+        "name": "Flash Required - Required"
+      }
+    ]
+  },
+  {
+    "name": "Fame Checker Required",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/fame_checker.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "fame_checker_setting,fame_checker_off",
+        "inherit_codes": false,
+        "name": "Fame Checker Required - Off"
+      },
+      {
+        "img": "images/settings/fame_checker.png",
+        "img_mods": "overlay|images/overlays/required.png",
+        "codes": "fame_checker_setting,fame_checker_req",
+        "inherit_codes": false,
+        "name": "Fame Checker Required - On"
+      }
+    ]
+  },
+  {
+    "name": "Bicycle Requires Ledge Jump",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/bicycle.png",
+        "img_mods": "overlay|images/overlays/jump.png,@disabled",
+        "codes": "bicycle_jumping_shoes_setting,bicycle_jumping_shoes_off",
+        "inherit_codes": false,
+        "name": "Bicycle Requires Ledge Jump - Off"
+      },
+      {
+        "img": "images/settings/bicycle.png",
+        "img_mods": "overlay|images/overlays/jump.png",
+        "codes": "bicycle_jumping_shoes_setting,bicycle_jumping_shoes_on",
+        "inherit_codes": false,
+        "name": "Bicycle Requires Ledge Jump - On"
+      }
+    ]
+  },
+  {
+    "name": "Acrobatic Bicycle",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/bicycle.png",
+        "img_mods": "overlay|images/overlays/acro.png,@disabled",
+        "codes": "acrobatic_bicycle_setting,acrobatic_bicycle_off",
+        "inherit_codes": false,
+        "name": "Acrobatic Bicycle - Off"
+      },
+      {
+        "img": "images/settings/bicycle.png",
+        "img_mods": "overlay|images/overlays/acro.png",
+        "codes": "acrobatic_bicycle_setting,acrobatic_bicycle_on",
+        "inherit_codes": false,
+        "name": "Acrobatic Bicycle - On"
+      }
+    ]
+  },
+  {
+    "name": "Elevator's Condition",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/elevator.png",
+        "img_mods": "overlay|images/overlays/open.png",
+        "codes": "elevators_condition_setting,elevators_condition_open",
+        "inherit_codes": false,
+        "name": "Elevator's Condition - Open"
+      },
+      {
+        "img": "images/settings/elevator.png",
+        "img_mods": "overlay|images/overlays/lock.png",
+        "codes": "elevators_condition_setting,elevators_condition_locked",
+        "inherit_codes": false,
+        "name": "Elevator's Condition - Locked"
+      },
+      {
+        "img": "images/settings/elevator.png",
+        "img_mods": "overlay|images/overlays/disabled.png",
+        "codes": "elevators_condition_setting,elevators_condition_disabled",
+        "inherit_codes": false,
+        "name": "Elevator's Condition - Disabled"
+      }
+    ]
+  },
+  {
+    "name": "Viridian City Roadblock",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/old_man.png",
+        "img_mods": "overlay|images/overlays/vanilla.png",
+        "codes": "viridian_city_setting,viridian_city_vanilla",
+        "inherit_codes": false,
+        "name": "Viridian City Roadblock - Vanilla"
+      },
+      {
+        "img": "images/settings/old_man.png",
+        "img_mods": "overlay|images/overlays/open.png",
+        "codes": "viridian_city_setting,viridian_city_open",
+        "inherit_codes": false,
+        "name": "Viridian City Roadblock - Open"
+      }
+    ]
+  },
+  {
+    "name": "Pewter City Roadblock",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/boy.png",
+        "img_mods": "overlay|images/overlays/open.png",
+        "codes": "pewter_city_setting,pewter_city_open",
+        "inherit_codes": false,
+        "name": "Pewter City Roadblock - Open"
+      },
+      {
+        "img": "images/settings/boy.png",
+        "img_mods": "overlay|images/overlays/brock.png",
+        "codes": "pewter_city_setting,pewter_city_brock",
+        "inherit_codes": false,
+        "name": "Pewter City Roadblock - Brock"
+      },
+      {
+        "img": "images/settings/boy.png",
+        "img_mods": "overlay|images/overlays/gym.png",
+        "codes": "pewter_city_setting,pewter_city_gym",
+        "inherit_codes": false,
+        "name": "Pewter City Roadblock - Any Gym"
+      },
+      {
+        "img": "images/settings/boy.png",
+        "img_mods": "overlay|images/overlays/boulder_badge.png",
+        "codes": "pewter_city_setting,pewter_city_boulder_badge",
+        "inherit_codes": false,
+        "name": "Pewter City Roadblock - Boulder Badge"
+      },
+      {
+        "img": "images/settings/boy.png",
+        "img_mods": "overlay|images/overlays/rainbow_badge.png",
+        "codes": "pewter_city_setting,pewter_city_any_badge",
+        "inherit_codes": false,
+        "name": "Pewter City Roadblock - Any Badge"
+      }
+    ]
+  },
+  {
+    "name": "Cerulean City Roadblocks",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/bill.png",
+        "img_mods": "overlay|images/overlays/green_check.png",
+        "codes": "cerulean_roadblocks_setting,cerulean_roadblocks_on",
+        "inherit_codes": false,
+        "name": "Cerulean City Roadblocks - On"
+      },
+      {
+        "img": "images/settings/bill.png",
+        "img_mods": "overlay|images/overlays/red_x.png",
+        "codes": "cerulean_roadblocks_setting,cerulean_roadblocks_off",
+        "inherit_codes": false,
+        "name": "Cerulean City Roadblocks - Off"
+      }
+    ]
+  },
+  {
+    "name": "Diglett's Cave Roadblock",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/cut_tree.png",
+        "img_mods": "overlay|images/overlays/route_2.png",
+        "codes": "digletts_cave_roadblock_setting,digletts_cave_roadblock_vanilla",
+        "inherit_codes": false,
+        "name": "Diglett's Cave Roadblock - Vanilla"
+      },
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/route_2.png",
+        "codes": "digletts_cave_roadblock_setting,digletts_cave_roadblock_rock",
+        "inherit_codes": false,
+        "name": "Diglett's Cave Roadblock - Smashable Rock"
+      }
+    ]
+  },
+  {
+    "name": "Block Underground Paths",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/path.png,@disabled",
+        "codes": "block_paths_setting,block_paths_off",
+        "inherit_codes": false,
+        "name": "Block Underground Paths - Off"
+      },
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/path.png",
+        "codes": "block_paths_setting,block_paths_on",
+        "inherit_codes": false,
+        "name": "Block Underground Paths - On"
+      }
+    ]
+  },
+  {
+    "name": "Route 9 Roadblock",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/cut_tree.png",
+        "img_mods": "overlay|images/overlays/route_9.png",
+        "codes": "route_9_roadblock_setting,route_9_roadblock_off",
+        "inherit_codes": false,
+        "name": "Route 9 Roadblock - Vanilla"
+      },
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/route_9.png",
+        "codes": "route_9_roadblock_setting,route_9_roadblock_on",
+        "inherit_codes": false,
+        "name": "Route 9 Roadblock - Smashable Rock"
+      }
+    ]
+  },
+  {
+    "name": "Route 10 Waterfall",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/waterfall.png",
+        "img_mods": "overlay|images/overlays/route_10.png,@disabled",
+        "codes": "route_10_waterfall_setting,route_10_waterfall_off",
+        "inherit_codes": false,
+        "name": "Route 10 Waterfall - Off"
+      },
+      {
+        "img": "images/settings/waterfall.png",
+        "img_mods": "overlay|images/overlays/route_10.png",
+        "codes": "route_10_waterfall_setting,route_10_waterfall_on",
+        "inherit_codes": false,
+        "name": "Route 10 Waterfall - On"
+      }
+    ]
+  },
+  {
+    "name": "Block Pokémon Tower",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/cubone.png",
+        "img_mods": "overlay|images/overlays/tower.png,@disabled",
+        "codes": "block_tower_setting,block_tower_off",
+        "inherit_codes": false,
+        "name": "Block Pokémon Tower - Off"
+      },
+      {
+        "img": "images/settings/cubone.png",
+        "img_mods": "overlay|images/overlays/tower.png",
+        "codes": "block_tower_setting,block_tower_on",
+        "inherit_codes": false,
+        "name": "Block Pokémon Tower - On"
+      }
+    ]
+  },
+  {
+    "name": "Route 12 Boulders",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/boulder.png",
+        "img_mods": "overlay|images/overlays/route_12.png,@disabled",
+        "codes": "route_12_boulders_setting,route_12_boulders_off",
+        "inherit_codes": false,
+        "name": "Route 12 Boulders - Off"
+      },
+      {
+        "img": "images/settings/boulder.png",
+        "img_mods": "overlay|images/overlays/route_12.png",
+        "codes": "route_12_boulders_setting,route_12_boulders_on",
+        "inherit_codes": false,
+        "name": "Route 12 Boulders - On"
+      }
+    ]
+  },
+  {
+    "name": "Route 12 Rocks",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/water_rock.png",
+        "img_mods": "overlay|images/overlays/route_12.png,@disabled",
+        "codes": "route_12_rocks_setting,route_12_rocks_off",
+        "inherit_codes": false,
+        "name": "Route 12 Rocks - Off"
+      },
+      {
+        "img": "images/settings/water_rock.png",
+        "img_mods": "overlay|images/overlays/route_12.png",
+        "codes": "route_12_rocks_setting,route_12_rocks_on",
+        "inherit_codes": false,
+        "name": "Route 12 Rocks - On"
+      }
+    ]
+  },
+  {
+    "name": "Route 16 Rock",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/route_16.png,@disabled",
+        "codes": "route_16_rock_setting,route_16_rock_off",
+        "inherit_codes": false,
+        "name": "Route 16 Rock - Off"
+      },
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/route_16.png",
+        "codes": "route_16_rock_setting,route_16_rock_on",
+        "inherit_codes": false,
+        "name": "Route 16 Rock - On"
+      }
+    ]
+  },
+  {
+    "name": "Open Silph Co.",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/mr_fuji.png",
+        "img_mods": "overlay|images/overlays/green_check.png",
+        "codes": "open_silph_setting,open_silph_off",
+        "inherit_codes": false,
+        "name": "Open Silph Co. - Off"
+      },
+      {
+        "img": "images/settings/mr_fuji.png",
+        "img_mods": "overlay|images/overlays/red_x.png",
+        "codes": "open_silph_setting,open_silph_on",
+        "inherit_codes": false,
+        "name": "Open Silph Co. - On"
+      }
+    ]
+  },
+  {
+    "name": "Remove Saffron Rockets",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/rocket_male.png",
+        "img_mods": "overlay|images/overlays/green_check.png",
+        "codes": "saffron_rockets_setting,saffron_rockets_off",
+        "inherit_codes": false,
+        "name": "Remove Saffron Rockets - Off"
+      },
+      {
+        "img": "images/settings/rocket_male.png",
+        "img_mods": "overlay|images/overlays/red_x.png",
+        "codes": "saffron_rockets_setting,saffron_rockets_on",
+        "inherit_codes": false,
+        "name": "Remove Saffron Rockets - On"
+      }
+    ]
+  },
+  {
+    "name": "Route 23 Trees",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/cut_tree.png",
+        "img_mods": "overlay|images/overlays/route_23.png,@disabled",
+        "codes": "route_23_trees_setting,route_23_trees_off",
+        "inherit_codes": false,
+        "name": "Route 23 Trees - Off"
+      },
+      {
+        "img": "images/settings/cut_tree.png",
+        "img_mods": "overlay|images/overlays/route_23.png",
+        "codes": "route_23_trees_setting,route_23_trees_on",
+        "inherit_codes": false,
+        "name": "Route 23 Trees - On"
+      }
+    ]
+  },
+  {
+    "name": "Route 23 Waterfall",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/waterfall.png",
+        "img_mods": "overlay|images/overlays/route_23.png,@disabled",
+        "codes": "route_23_waterfall_setting,route_23_waterfall_off",
+        "inherit_codes": false,
+        "name": "Route 23 Waterfall - Off"
+      },
+      {
+        "img": "images/settings/waterfall.png",
+        "img_mods": "overlay|images/overlays/route_23.png",
+        "codes": "route_23_waterfall_setting,route_23_waterfall_on",
+        "inherit_codes": false,
+        "name": "Route 23 Waterfall - On"
+      }
+    ]
+  },
+  {
+    "name": "Victory Road Rocks",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/road.png,@disabled",
+        "codes": "victory_road_rocks_setting,victory_road_rocks_off",
+        "inherit_codes": false,
+        "name": "Victory Road Rocks - Off"
+      },
+      {
+        "img": "images/settings/rock_smash_rock.png",
+        "img_mods": "overlay|images/overlays/road.png",
+        "codes": "victory_road_rocks_setting,victory_road_rocks_on",
+        "inherit_codes": false,
+        "name": "Victory Road Rocks - On"
+      }
+    ]
+  },
+  {
+    "name": "Early Gossipers",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/fame_checker.png",
+        "img_mods": "overlay|images/overlays/early.png,@disabled",
+        "codes": "early_gossipers_setting,early_gossipers_off",
+        "inherit_codes": false,
+        "name": "Early Gossipers - Off"
+      },
+      {
+        "img": "images/settings/fame_checker.png",
+        "img_mods": "overlay|images/overlays/early.png",
+        "codes": "early_gossipers_setting,early_gossipers_on",
+        "inherit_codes": false,
+        "name": "Early Gossipers - On"
+      }
+    ]
+  },
+  {
+    "name": "Block Vermilion Sailing",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/ss_ticket.png",
+        "img_mods": "overlay|images/overlays/sail.png,@disabled",
+        "codes": "block_sailing_setting,block_sailing_off",
+        "inherit_codes": false,
+        "name": "Block Vermilion Sailing - Off"
+      },
+      {
+        "img": "images/settings/ss_ticket.png",
+        "img_mods": "overlay|images/overlays/sail.png",
+        "codes": "block_sailing_setting,block_sailing_on",
+        "inherit_codes": false,
+        "name": "Block Vermilion Sailing - On"
+      }
+    ]
+  },
+  {
+    "name": "All Elevators Locked",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/ss_ticket.png",
+        "img_mods": "overlay|images/overlays/sail.png,@disabled",
+        "codes": "elevators_locked_setting,elevators_locked_off",
+        "inherit_codes": false,
+        "name": "All Elevators Locked - Off"
+      },
+      {
+        "img": "images/settings/ss_ticket.png",
+        "img_mods": "overlay|images/overlays/sail.png",
+        "codes": "elevators_locked_setting,elevators_locked_on",
+        "inherit_codes": false,
+        "name": "All Elevators Locked - On"
+      }
+    ]
+  },
+  {
+    "name": "Randomize Fly Destinations",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/fly_destinations.png",
+        "img_mods": "overlay|images/overlays/random.png,@disabled",
+        "codes": "randomize_fly_destinations_setting,randomize_fly_destinations_off",
+        "inherit_codes": false,
+        "name": "Randomize Fly Destinations - Off"
+      },
+      {
+        "img": "images/settings/fly_destinations.png",
+        "img_mods": "overlay|images/overlays/random.png",
+        "codes": "randomize_fly_destinations_setting,randomize_fly_destinations_on",
+        "inherit_codes": false,
+        "name": "Randomize Fly Destinations - On"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Pokémon Centers",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/pokemon_center.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_pokemon_centers_setting,shuffle_pokemon_centers_off",
+        "inherit_codes": false,
+        "name": "Shuffle Pokémon Centers - Off"
+      },
+      {
+        "img": "images/settings/pokemon_center.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "shuffle_pokemon_centers_setting,shuffle_pokemon_centers_on",
+        "inherit_codes": false,
+        "name": "Shuffle Pokémon Centers - On"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Gyms",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/gym.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_gyms_setting,shuffle_gyms_off",
+        "inherit_codes": false,
+        "name": "Shuffle Gyms - Off"
+      },
+      {
+        "img": "images/settings/gym.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "shuffle_gyms_setting,shuffle_gyms_on",
+        "inherit_codes": false,
+        "name": "Shuffle Gyms - On"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Marts",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/mart.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_marts_setting,shuffle_marts_off",
+        "inherit_codes": false,
+        "name": "Shuffle Marts - Off"
+      },
+      {
+        "img": "images/settings/mart.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "shuffle_marts_setting,shuffle_marts_on",
+        "inherit_codes": false,
+        "name": "Shuffle Marts - On"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Harbors",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/harbor.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_harbors_setting,shuffle_harbors_off",
+        "inherit_codes": false,
+        "name": "Shuffle Harbors - Off"
+      },
+      {
+        "img": "images/settings/harbor.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "shuffle_harbors_setting,shuffle_harbors_on",
+        "inherit_codes": false,
+        "name": "Shuffle Harbors - On"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Buildings",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/building.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_buildings_setting,shuffle_buildings_off",
+        "inherit_codes": false,
+        "name": "Shuffle Buildings - Off"
+      },
+      {
+        "img": "images/settings/building.png",
+        "img_mods": "overlay|images/overlays/simple.png",
+        "codes": "shuffle_buildings_setting,shuffle_buildings_simple",
+        "inherit_codes": false,
+        "name": "Shuffle Buildings - Simple"
+      },
+      {
+        "img": "images/settings/building.png",
+        "img_mods": "overlay|images/overlays/restricted.png",
+        "codes": "shuffle_buildings_setting,shuffle_buildings_restricted",
+        "inherit_codes": false,
+        "name": "Shuffle Buildings - Restricted"
+      },
+      {
+        "img": "images/settings/building.png",
+        "img_mods": "overlay|images/overlays/full.png",
+        "codes": "shuffle_buildings_setting,shuffle_buildings_full",
+        "inherit_codes": false,
+        "name": "Shuffle Buildings - Full"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Dungeons",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/dungeon.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_dungeons_setting,shuffle_dungeons_off",
+        "inherit_codes": false,
+        "name": "Shuffle Dungeons - Off"
+      },
+      {
+        "img": "images/settings/dungeon.png",
+        "img_mods": "overlay|images/overlays/sea.png",
+        "codes": "shuffle_dungeons_setting,shuffle_dungeons_seafoam",
+        "inherit_codes": false,
+        "name": "Shuffle Dungeons - Seafoam"
+      },
+      {
+        "img": "images/settings/dungeon.png",
+        "img_mods": "overlay|images/overlays/simple.png",
+        "codes": "shuffle_dungeons_setting,shuffle_dungeons_simple",
+        "inherit_codes": false,
+        "name": "Shuffle Dungeons - Simple"
+      },
+      {
+        "img": "images/settings/dungeon.png",
+        "img_mods": "overlay|images/overlays/restricted.png",
+        "codes": "shuffle_dungeons_setting,shuffle_dungeons_restricted",
+        "inherit_codes": false,
+        "name": "Shuffle Dungeons - Restricted"
+      },
+      {
+        "img": "images/settings/dungeon.png",
+        "img_mods": "overlay|images/overlays/full.png",
+        "codes": "shuffle_dungeons_setting,shuffle_dungeons_full",
+        "inherit_codes": false,
+        "name": "Shuffle Dungeons - Full"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Interiors",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/ladder.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_interiors_setting,shuffle_interiors_off",
+        "inherit_codes": false,
+        "name": "Shuffle Interiors - Off"
+      },
+      {
+        "img": "images/settings/ladder.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "shuffle_interiors_setting,shuffle_interiors_on",
+        "inherit_codes": false,
+        "name": "Shuffle Interiors - On"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Warp Tiles",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/warp_tile.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_warp_tiles_setting,shuffle_warp_tiles_off",
+        "inherit_codes": false,
+        "name": "Shuffle Warp Tiles - Off"
+      },
+      {
+        "img": "images/settings/warp_tile.png",
+        "img_mods": "overlay|images/overlays/simple.png",
+        "codes": "shuffle_warp_tiles_setting,shuffle_warp_tiles_simple",
+        "inherit_codes": false,
+        "name": "Shuffle Warp Tiles - Simple"
+      },
+      {
+        "img": "images/settings/warp_tile.png",
+        "img_mods": "overlay|images/overlays/full.png",
+        "codes": "shuffle_warp_tiles_setting,shuffle_warp_tiles_full",
+        "inherit_codes": false,
+        "name": "Shuffle Warp Tiles - Full"
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Dropdowns",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/dropdown.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "shuffle_dropdowns_setting,shuffle_dropdowns_off",
+        "inherit_codes": false,
+        "name": "Shuffle Dropdowns - Off"
+      },
+      {
+        "img": "images/settings/dropdown.png",
+        "img_mods": "overlay|images/overlays/simple.png",
+        "codes": "shuffle_dropdowns_setting,shuffle_dropdowns_simple",
+        "inherit_codes": false,
+        "name": "Shuffle Dropdowns - Simple"
+      },
+      {
+        "img": "images/settings/dropdown.png",
+        "img_mods": "overlay|images/overlays/full.png",
+        "codes": "shuffle_dropdowns_setting,shuffle_dropdowns_full",
+        "inherit_codes": false,
+        "name": "Shuffle Dropdowns - Full"
+      }
+    ]
+  },
+  {
+    "name": "Decoupled Entrances",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/link_cable.png",
+        "img_mods": "overlay|images/overlays/off.png,@disabled",
+        "codes": "decoupled_entrances_settting,decoupled_entrances_off",
+        "inherit_codes": false,
+        "name": "Decoupled Entrances - Off"
+      },
+      {
+        "img": "images/settings/link_cable.png",
+        "img_mods": "overlay|images/overlays/on.png",
+        "codes": "decoupled_entrances_settting,decoupled_entrances_on",
+        "inherit_codes": false,
+        "name": "Decoupled Entrances - On"
+      }
+    ]
+  },
+  {
+    "name": "Mt. Moon",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/light_cave.png",
+        "img_mods": "overlay|images/overlays/moon.png,@disabled",
+        "codes": "mt_moon_dark_setting,mt_moon_dark_off",
+        "inherit_codes": false,
+        "name": "Mt. Moon - Off"
+      },
+      {
+        "img": "images/settings/light_cave.png",
+        "img_mods": "overlay|images/overlays/moon.png",
+        "codes": "mt_moon_dark_setting,mt_moon_dark_on",
+        "inherit_codes": false,
+        "name": "Mt. Moon - On"
+      }
+    ]
+  },
+  {
+    "name": "Diglett's Cave",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/digletts_cave.png",
+        "img_mods": "overlay|images/overlays/cave.png,@disabled",
+        "codes": "digletts_cave_dark_setting,digletts_cave_dark_off",
+        "inherit_codes": false,
+        "name": "Diglett's Cave - Off"
+      },
+      {
+        "img": "images/settings/digletts_cave.png",
+        "img_mods": "overlay|images/overlays/cave.png",
+        "codes": "digletts_cave_dark_setting,digletts_cave_dark_on",
+        "inherit_codes": false,
+        "name": "Diglett's Cave - On"
+      }
+    ]
+  },
+  {
+    "name": "Victory Road",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/light_cave.png",
+        "img_mods": "overlay|images/overlays/road.png,@disabled",
+        "codes": "victory_road_dark_setting,victory_road_dark_off",
+        "inherit_codes": false,
+        "name": "Victory Road - Off"
+      },
+      {
+        "img": "images/settings/light_cave.png",
+        "img_mods": "overlay|images/overlays/road.png",
+        "codes": "victory_road_dark_setting,victory_road_dark_on",
+        "inherit_codes": false,
+        "name": "Victory Road - On"
+      }
+    ]
+  },
+  {
+    "name": "Elite Four",
+    "type": "static",
+    "img": "images/settings/rival.png",
+    "img_mods": "overlay|images/overlays/e4.png",
+    "codes": "elite_four_setting"
+  },
+  {
+    "name": "Elite Four Rematch",
+    "type": "static",
+    "img": "images/settings/rival.png",
+    "img_mods": "overlay|images/overlays/e4_rematch.png",
+    "codes": "elite_four_rematch_setting"
+  },
+  {
+    "name": "Route 22 Gate",
+    "type": "static",
+    "img": "images/settings/policeman.png",
+    "img_mods": "overlay|images/overlays/route_22.png",
+    "codes": "route_22_gate_setting"
+  },
+  {
+    "name": "Route 23 Guard",
+    "type": "static",
+    "img": "images/settings/policeman.png",
+    "img_mods": "overlay|images/overlays/route_23.png",
+    "codes": "route_23_guard_setting"
+  },
+  {
+    "name": "Viridian Gym",
+    "type": "static",
+    "img": "images/settings/giovanni.png",
+    "codes": "viridian_gym_setting"
+  },
+  {
+    "name": "Cerulean Cave",
+    "type": "static",
+    "img": "images/settings/mewtwo.png",
+    "codes": "ceruelan_cave_setting"
+  },
+  {
+    "name": "Route 2 Oak's Aide",
+    "type": "static",
+    "img": "images/settings/oaks_aide.png",
+    "img_mods": "overlay|images/overlays/route_2.png",
+    "codes": "route_2_oaks_aide"
+  },
+  {
+    "name": "Route 10 Oak's Aide",
+    "type": "static",
+    "img": "images/settings/oaks_aide.png",
+    "img_mods": "overlay|images/overlays/route_10.png",
+    "codes": "route_10_oaks_aide"
+  },
+  {
+    "name": "Route 11 Oak's Aide",
+    "type": "static",
+    "img": "images/settings/oaks_aide.png",
+    "img_mods": "overlay|images/overlays/route_11.png",
+    "codes": "route_11_oaks_aide"
+  },
+  {
+    "name": "Route 16 Oak's Aide",
+    "type": "static",
+    "img": "images/settings/oaks_aide.png",
+    "img_mods": "overlay|images/overlays/route_16.png",
+    "codes": "route_16_oaks_aide"
+  },
+  {
+    "name": "Route 15 Oak's Aide",
+    "type": "static",
+    "img": "images/settings/oaks_aide.png",
+    "img_mods": "overlay|images/overlays/route_15.png",
+    "codes": "route_15_oaks_aide"
+  },
+  {
+    "name": "Pokémon Lab Fossil Scientist",
+    "type": "static",
+    "img": "images/settings/oaks_aide.png",
+    "img_mods": "overlay|images/overlays/lab.png",
+    "codes": "fossil_scientist"
+  },
+  {
+    "name": "Starting Town",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/start_town_pallet.png",
+        "codes": "start_town_setting,start_town_pallet",
+        "inherit_codes": false,
+        "name": "Starting Town - Pallet Town"
+      },
+      {
+        "img": "images/settings/start_town_viridian.png",
+        "codes": "start_town_setting,start_town_viridian",
+        "inherit_codes": false,
+        "name": "Starting Town - Viridian City"
+      },
+      {
+        "img": "images/settings/start_town_pewter.png",
+        "codes": "start_town_setting,start_town_pewter",
+        "inherit_codes": false,
+        "name": "Starting Town - Pewter City"
+      },
+      {
+        "img": "images/settings/start_town_route_4.png",
+        "codes": "start_town_setting,start_town_route_4",
+        "inherit_codes": false,
+        "name": "Starting Town - Route 4"
+      },
+      {
+        "img": "images/settings/start_town_cerulean.png",
+        "codes": "start_town_setting,start_town_cerulean",
+        "inherit_codes": false,
+        "name": "Starting Town - Cerulean City"
+      },
+      {
+        "img": "images/settings/start_town_vermilion.png",
+        "codes": "start_town_setting,start_town_vermilion",
+        "inherit_codes": false,
+        "name": "Starting Town - Vermilion City"
+      },
+      {
+        "img": "images/settings/start_town_route_10.png",
+        "codes": "start_town_setting,start_town_route_10",
+        "inherit_codes": false,
+        "name": "Starting Town - Route 10"
+      },
+      {
+        "img": "images/settings/start_town_lavender.png",
+        "codes": "start_town_setting,start_town_lavender",
+        "inherit_codes": false,
+        "name": "Starting Town - Lavender Town"
+      },
+      {
+        "img": "images/settings/start_town_celadon.png",
+        "codes": "start_town_setting,start_town_celadon",
+        "inherit_codes": false,
+        "name": "Starting Town - Celadon City"
+      },
+      {
+        "img": "images/settings/start_town_fuchsia.png",
+        "codes": "start_town_setting,start_town_fuchsia",
+        "inherit_codes": false,
+        "name": "Starting Town - Fuchsia City"
+      },
+      {
+        "img": "images/settings/start_town_saffron.png",
+        "codes": "start_town_setting,start_town_saffron",
+        "inherit_codes": false,
+        "name": "Starting Town - Saffron City"
+      },
+      {
+        "img": "images/settings/start_town_cinnabar.png",
+        "codes": "start_town_setting,start_town_cinnabar",
+        "inherit_codes": false,
+        "name": "Starting Town - Cinnabar Island"
+      },
+      {
+        "img": "images/settings/start_town_indigo.png",
+        "codes": "start_town_setting,start_town_indigo",
+        "inherit_codes": false,
+        "name": "Starting Town - Indigo Plateau"
+      },
+      {
+        "img": "images/settings/start_town_one_island.png",
+        "codes": "start_town_setting,start_town_one_island",
+        "inherit_codes": false,
+        "name": "Starting Town - One Island"
+      },
+      {
+        "img": "images/settings/start_town_two_island.png",
+        "codes": "start_town_setting,start_town_two_island",
+        "inherit_codes": false,
+        "name": "Starting Town - Two Island"
+      },
+      {
+        "img": "images/settings/start_town_three_island.png",
+        "codes": "start_town_setting,start_town_three_island",
+        "inherit_codes": false,
+        "name": "Starting Town - Three Island"
+      },
+      {
+        "img": "images/settings/start_town_four_island.png",
+        "codes": "start_town_setting,start_town_four_island",
+        "inherit_codes": false,
+        "name": "Starting Town - Four Island"
+      },
+      {
+        "img": "images/settings/start_town_five_island.png",
+        "codes": "start_town_setting,start_town_five_island",
+        "inherit_codes": false,
+        "name": "Starting Town - Five Island"
+      },
+      {
+        "img": "images/settings/start_town_six_island.png",
+        "codes": "start_town_setting,start_town_six_island",
+        "inherit_codes": false,
+        "name": "Starting Town - Six Island"
+      },
+      {
+        "img": "images/settings/start_town_seven_island.png",
+        "codes": "start_town_setting,start_town_seven_island",
+        "inherit_codes": false,
+        "name": "Starting Town - Seven Island"
+      }
+    ]
+  },
+  {
+    "name": "Free Fly Location",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/free_fly_none.png",
+        "codes": "free_fly_setting,free_fly_none",
+        "inherit_codes": false,
+        "name": "Free Fly Location - None"
+      },
+      {
+        "img": "images/settings/free_fly_pallet.png",
+        "codes": "free_fly_setting,free_fly_pallet",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Pallet Town"
+      },
+      {
+        "img": "images/settings/free_fly_viridian.png",
+        "codes": "free_fly_setting,free_fly_viridian",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Viridian City"
+      },
+      {
+        "img": "images/settings/free_fly_pewter.png",
+        "codes": "free_fly_setting,free_fly_pewter",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Pewter City"
+      },
+      {
+        "img": "images/settings/free_fly_route_4.png",
+        "codes": "free_fly_setting,free_fly_route_4",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Route 4"
+      },
+      {
+        "img": "images/settings/free_fly_cerulean.png",
+        "codes": "free_fly_setting,free_fly_cerulean",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Cerulean City"
+      },
+      {
+        "img": "images/settings/free_fly_vermilion.png",
+        "codes": "free_fly_setting,free_fly_vermilion",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Vermilion City"
+      },
+      {
+        "img": "images/settings/free_fly_route_10.png",
+        "codes": "free_fly_setting,free_fly_route_10",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Route 10"
+      },
+      {
+        "img": "images/settings/free_fly_lavender.png",
+        "codes": "free_fly_setting,free_fly_lavender",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Lavender Town"
+      },
+      {
+        "img": "images/settings/free_fly_celadon.png",
+        "codes": "free_fly_setting,free_fly_celadon",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Celadon City"
+      },
+      {
+        "img": "images/settings/free_fly_fuchsia.png",
+        "codes": "free_fly_setting,free_fly_fuchsia",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Fuchsia City"
+      },
+      {
+        "img": "images/settings/free_fly_saffron.png",
+        "codes": "free_fly_setting,free_fly_saffron",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Saffron City"
+      },
+      {
+        "img": "images/settings/free_fly_cinnabar.png",
+        "codes": "free_fly_setting,free_fly_cinnabar",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Cinnabar Island"
+      },
+      {
+        "img": "images/settings/free_fly_indigo.png",
+        "codes": "free_fly_setting,free_fly_indigo",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Indigo Plateau"
+      },
+      {
+        "img": "images/settings/free_fly_one_island.png",
+        "codes": "free_fly_setting,free_fly_one_island",
+        "inherit_codes": false,
+        "name": "Free Fly Location - One Island"
+      },
+      {
+        "img": "images/settings/free_fly_two_island.png",
+        "codes": "free_fly_setting,free_fly_two_island",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Two Island"
+      },
+      {
+        "img": "images/settings/free_fly_three_island.png",
+        "codes": "free_fly_setting,free_fly_three_island",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Three Island"
+      },
+      {
+        "img": "images/settings/free_fly_four_island.png",
+        "codes": "free_fly_setting,free_fly_four_island",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Four Island"
+      },
+      {
+        "img": "images/settings/free_fly_five_island.png",
+        "codes": "free_fly_setting,free_fly_five_island",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Five Island"
+      },
+      {
+        "img": "images/settings/free_fly_six_island.png",
+        "codes": "free_fly_setting,free_fly_six_island",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Six Island"
+      },
+      {
+        "img": "images/settings/free_fly_seven_island.png",
+        "codes": "free_fly_setting,free_fly_seven_island",
+        "inherit_codes": false,
+        "name": "Free Fly Location - Seven Island"
+      }
+    ]
+  },
+  {
+    "name": "Town Map Fly Location",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/settings/town_map_fly_none.png",
+        "codes": "town_map_fly_setting,town_map_fly_none",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - None"
+      },
+      {
+        "img": "images/settings/town_map_fly_pallet.png",
+        "codes": "town_map_fly_setting,town_map_fly_pallet",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Pallet Town"
+      },
+      {
+        "img": "images/settings/town_map_fly_viridian.png",
+        "codes": "town_map_fly_setting,town_map_fly_viridian",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Viridian City"
+      },
+      {
+        "img": "images/settings/town_map_fly_pewter.png",
+        "codes": "town_map_fly_setting,town_map_fly_pewter",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Pewter City"
+      },
+      {
+        "img": "images/settings/town_map_fly_route_4.png",
+        "codes": "town_map_fly_setting,town_map_fly_route_4",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Route 4"
+      },
+      {
+        "img": "images/settings/town_map_fly_cerulean.png",
+        "codes": "town_map_fly_setting,town_map_fly_cerulean",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Cerulean City"
+      },
+      {
+        "img": "images/settings/town_map_fly_vermilion.png",
+        "codes": "town_map_fly_setting,town_map_fly_vermilion",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Vermilion City"
+      },
+      {
+        "img": "images/settings/town_map_fly_route_10.png",
+        "codes": "town_map_fly_setting,town_map_fly_route_10",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Route 10"
+      },
+      {
+        "img": "images/settings/town_map_fly_lavender.png",
+        "codes": "town_map_fly_setting,town_map_fly_lavender",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Lavender Town"
+      },
+      {
+        "img": "images/settings/town_map_fly_celadon.png",
+        "codes": "town_map_fly_setting,town_map_fly_celadon",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Celadon City"
+      },
+      {
+        "img": "images/settings/town_map_fly_fuchsia.png",
+        "codes": "town_map_fly_setting,town_map_fly_fuchsia",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Fuchsia City"
+      },
+      {
+        "img": "images/settings/town_map_fly_saffron.png",
+        "codes": "town_map_fly_setting,town_map_fly_saffron",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Saffron City"
+      },
+      {
+        "img": "images/settings/town_map_fly_cinnabar.png",
+        "codes": "town_map_fly_setting,town_map_fly_cinnabar",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Cinnabar Island"
+      },
+      {
+        "img": "images/settings/town_map_fly_indigo.png",
+        "codes": "town_map_fly_setting,town_map_fly_indigo",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Indigo Plateau"
+      },
+      {
+        "img": "images/settings/town_map_fly_one_island.png",
+        "codes": "town_map_fly_setting,town_map_fly_one_island",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - One Island"
+      },
+      {
+        "img": "images/settings/town_map_fly_two_island.png",
+        "codes": "town_map_fly_setting,town_map_fly_two_island",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Two Island"
+      },
+      {
+        "img": "images/settings/town_map_fly_three_island.png",
+        "codes": "town_map_fly_setting,town_map_fly_three_island",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Three Island"
+      },
+      {
+        "img": "images/settings/town_map_fly_four_island.png",
+        "codes": "town_map_fly_setting,town_map_fly_four_island",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Four Island"
+      },
+      {
+        "img": "images/settings/town_map_fly_five_island.png",
+        "codes": "town_map_fly_setting,town_map_fly_five_island",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Five Island"
+      },
+      {
+        "img": "images/settings/town_map_fly_six_island.png",
+        "codes": "town_map_fly_setting,town_map_fly_six_island",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Six Island"
+      },
+      {
+        "img": "images/settings/town_map_fly_seven_island.png",
+        "codes": "town_map_fly_setting,town_map_fly_seven_island",
+        "inherit_codes": false,
+        "name": "Town Map Fly Location - Seven Island"
+      }
+    ]
+  },
+  {
+    "name": "Auto Tab",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/town_map.png",
+        "img_mods": "overlay|images/overlays/auto_alt.png,@disabled",
+        "codes": "auto_tab_setting,auto_tab_off",
+        "inherit_codes": false,
+        "name": "Auto Tab - Off"
+      },
+      {
+        "img": "images/settings/town_map.png",
+        "img_mods": "overlay|images/overlays/auto_alt.png",
+        "codes": "auto_tab_setting,auto_tab_on",
+        "inherit_codes": false,
+        "name": "Auto Tab - On"
+      }
+    ]
+  },
+  {
+    "name": "Split Map",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/settings/town_map_open.png",
+        "img_mods": "overlay|images/overlays/split_alt.png,@disabled",
+        "codes": "split_map_setting,split_map_off",
+        "inherit_codes": false,
+        "name": "Split Map - Off"
+      },
+      {
+        "img": "images/settings/town_map_open.png",
+        "img_mods": "overlay|images/overlays/split_alt.png",
+        "codes": "split_map_setting,split_map_on",
+        "inherit_codes": false,
+        "name": "Split Map - On"
+      }
+    ]
+  },
+  {
+    "name": "Pokémon Tabs",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/settings/pokedex_alt.png",
+        "img_mods": "overlay|images/overlays/off_alt.png,@disabled",
+        "codes": "pokemon_tabs_setting,pokemon_tabs_off",
+        "inherit_codes": false,
+        "name": "Pokémon Tabs - Off"
+      },
+      {
+        "img": "images/settings/pokedex_alt.png",
+        "img_mods": "overlay|images/overlays/on_alt.png",
+        "codes": "pokemon_tabs_setting,pokemon_tabs_on",
+        "inherit_codes": false,
+        "name": "Pokémon Tabs - On"
+      }
+    ]
+  },
+  {
+    "name": "Item Locations",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/pokeball.png",
+        "img_mods": "overlay|images/overlays/off_alt.png,@disabled",
+        "codes": "item_locations_setting,item_locations_off",
+        "inherit_codes": false,
+        "name": "Item Locations - Off"
+      },
+      {
+        "img": "images/settings/pokeball.png",
+        "img_mods": "overlay|images/overlays/on_alt.png",
+        "codes": "item_locations_setting,item_locations_on",
+        "inherit_codes": false,
+        "name": "Item Locations - On"
+      }
+    ]
+  },
+  {
+    "name": "Entrance Locations",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/door.png",
+        "img_mods": "overlay|images/overlays/off_alt.png,@disabled",
+        "codes": "entrance_locations_setting,entrance_locations_off",
+        "inherit_codes": false,
+        "name": "Entrance Locations - Off"
+      },
+      {
+        "img": "images/settings/door.png",
+        "img_mods": "overlay|images/overlays/on_alt.png",
+        "codes": "entrance_locations_setting,entrance_locations_on",
+        "inherit_codes": false,
+        "name": "Entrance Locations - On"
+      }
+    ]
+  },
+  {
+    "name": "Pokémon Locations",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/settings/mew.png",
+        "img_mods": "overlay|images/overlays/off_alt.png,@disabled",
+        "codes": "pokemon_locations_setting,pokemon_locations_off",
+        "inherit_codes": false,
+        "name": "Pokémon Locations - Off"
+      },
+      {
+        "img": "images/settings/mew.png",
+        "img_mods": "overlay|images/overlays/on_alt.png",
+        "codes": "pokemon_locations_setting,pokemon_locations_on",
+        "inherit_codes": false,
+        "name": "Pokémon Locations - On"
+      }
+    ]
+  },
+  {
+    "name": "Encounter Tracking",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "img": "images/settings/grass.png",
+        "img_mods": "overlay|images/overlays/auto_alt.png,@disabled",
+        "codes": "encounter_tracking_setting,encounter_tracking_off",
+        "inherit_codes": false,
+        "name": "Encounter Tracking - Off"
+      },
+      {
+        "img": "images/settings/grass.png",
+        "img_mods": "overlay|images/overlays/auto_alt.png",
+        "codes": "encounter_tracking_setting,encounter_tracking_on",
+        "inherit_codes": false,
+        "name": "Encounter Tracking - On"
+      }
+    ]
+  },
+  {
+    "name": "Apworld Version Mismatch",
+    "type": "toggle",
+    "codes": "version_mismatch"
+  }
+]

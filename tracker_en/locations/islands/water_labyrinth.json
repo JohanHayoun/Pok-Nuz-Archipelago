@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Water Labyrinth",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Islands/Water Labyrinth/Surf Encounters",
+            "name": "Surf Encounters"
+          },
+          {
+            "ref": "Islands/Water Labyrinth/Old Rod Encounters",
+            "name": "Old Rod Encounters"
+          },
+          {
+            "ref": "Islands/Water Labyrinth/Good Rod Encounters",
+            "name": "Good Rod Encounters"
+          },
+          {
+            "ref": "Islands/Water Labyrinth/Super Rod Encounters",
+            "name": "Super Rod Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "water_labyrinth_west",
+            "x": 536,
+            "y": 12
+          },
+          {
+            "map": "water_labyrinth_east",
+            "x": 536,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Gentleman",
+        "sections": [
+          {
+            "ref": "Islands/Water Labyrinth/Pok\u00e9mon Egg",
+            "name": "Pok\u00e9mon Egg"
+          },
+          {
+            "ref": "Islands/Water Labyrinth/Gentleman Info",
+            "name": "Info"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "water_labyrinth_west",
+            "x": 232,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Pok\u00e9mon Breeder Alize",
+        "sections": [
+          {
+            "ref": "Islands/Water Labyrinth/Pok\u00e9mon Breeder Alize Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Islands/Water Labyrinth/Pok\u00e9mon Breeder Alize Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32842"
+            ],
+            "access_rules": [
+              "^$location_access|Water Labyrinth - Pokemon Breeder Alize Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "water_labyrinth_west",
+            "x": 152,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

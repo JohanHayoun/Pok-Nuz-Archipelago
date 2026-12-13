@@ -1,0 +1,586 @@
+[
+  {
+    "name": "Route 12",
+    "children": [
+      {
+        "name": "Encounters",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Land Encounters",
+            "name": "Land Encounters"
+          },
+          {
+            "ref": "Routes/Route 12 North/Surf Encounters",
+            "name": "Surf Encounters"
+          },
+          {
+            "ref": "Routes/Route 12 North/Old Rod Encounters",
+            "name": "Old Rod Encounters"
+          },
+          {
+            "ref": "Routes/Route 12 North/Good Rod Encounters",
+            "name": "Good Rod Encounters"
+          },
+          {
+            "ref": "Routes/Route 12 North/Super Rod Encounters",
+            "name": "Super Rod Encounters"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_north",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_12_center",
+            "x": 344,
+            "y": 12
+          },
+          {
+            "map": "route_12_south",
+            "x": 344,
+            "y": 12
+          }
+        ]
+      },
+      {
+        "name": "Gate",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Mourning Lass Gift",
+            "name": "Mourning Lass Gift"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_north",
+            "x": 232,
+            "y": 248,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          },
+          {
+            "map": "route_12_north",
+            "x": 232,
+            "y": 344,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North Island Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/North Island Item",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_north",
+            "x": 296,
+            "y": 584
+          }
+        ]
+      },
+      {
+        "name": "Grass Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Grass Hidden Item",
+            "name": "Hidden Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_center",
+            "x": 296,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Snorlax",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Sleeping Pok\u00e9mon",
+            "name": "Sleeping Pok\u00e9mon"
+          },
+          {
+            "ref": "Routes/Route 12 North/Hidden Item Under Snorlax",
+            "name": "Hidden Item Under Snorlax"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_center",
+            "x": 232,
+            "y": 456
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Fishing House",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Fishing Guru Gift",
+            "name": "Fishing Guru Gift"
+          },
+          {
+            "ref": "Routes/Route 12 South/Fishing Guru Gift (Show Magikarp)",
+            "name": "Fishing Guru Gift (Show Magikarp)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_south",
+            "x": 200,
+            "y": 40,
+            "force_invisibility_rules": [
+              "$shuffle_buildings"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Item Behind Cuttable Tree",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Item Behind Cuttable Tree",
+            "name": "Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_south",
+            "x": 152,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Tall Grass Hidden Item",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Tall Grass Hidden Item",
+            "name": "Hidden Item"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_south",
+            "x": 152,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Chip",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Fisherman Chip Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Fisherman Ned Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_north",
+            "x": 152,
+            "y": 648
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Elliot",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Fisherman Elliot Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Routes/Route 12 North/Fisherman Elliot Rematch Reward (4 Badges-Gyms)",
+            "name": "Rematch Reward (4 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Fisherman Ned Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_center",
+            "x": 216,
+            "y": 280
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Hank",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Fisherman Hank Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Fisherman Ned Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_center",
+            "x": 264,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Ned",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Fisherman Ned Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Fisherman Ned Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_north",
+            "x": 280,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Young Couple Gia & Jes",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Young Couple Gia & Jes Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Routes/Route 12 North/Young Couple Gia & Jes Rematch Reward (4 Badges-Gyms)",
+            "name": "Rematch Reward (4 Badges-Gyms)"
+          },
+          {
+            "ref": "Routes/Route 12 North/Young Couple Gia & Jes Rematch Reward (8 Badges-Gyms)",
+            "name": "Rematch Reward (8 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Young Couple Gia & Jes Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_center",
+            "x": 312,
+            "y": 352
+          }
+        ]
+      },
+      {
+        "name": "Fisherman Andrew",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Fisherman Andrew Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Fisherman Andrew Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_south",
+            "x": 296,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Rocker Luca",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Rocker Luca Reward",
+            "name": "Reward"
+          },
+          {
+            "ref": "Routes/Route 12 South/Rocker Luca Rematch Reward (4 Badges-Gyms)",
+            "name": "Rematch Reward (4 Badges-Gyms)"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Rocker Luca Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_south",
+            "x": 216,
+            "y": 136
+          }
+        ]
+      },
+      {
+        "name": "Camper Justin",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Camper Justin Reward",
+            "name": "Reward"
+          },
+          {
+            "name": "Nuzlocke Challenge \u2014 Defeat trainer",
+            "item_count": 1,
+            "visibility_rules": [
+              "nz_trainers_ready,nz_zone_32805"
+            ],
+            "access_rules": [
+              "^$location_access|Route 12 - Camper Justin Reward"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_south",
+            "x": 168,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Gate North Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 North/Route 12 Gate North Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_north",
+            "shape": "diamond",
+            "x": 232,
+            "y": 248
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Gate South Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 North/Route 12 Gate South Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_north",
+            "shape": "diamond",
+            "x": 232,
+            "y": 344
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Fishing House Entrance",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 South/Route 12 Fishing House Entrance"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_south",
+            "shape": "diamond",
+            "x": 200,
+            "y": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Route 12 Gate 1F",
+    "children": [
+      {
+        "name": "Route 12 Gate 1F North Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 North/Route 12 Gate 1F North Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_gate_1f",
+            "shape": "diamond",
+            "x": 88,
+            "y": 24
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Gate 1F South Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 North/Route 12 Gate 1F South Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_gate_1f",
+            "shape": "diamond",
+            "x": 88,
+            "y": 184
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Gate 1F Stairs",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 North/Route 12 Gate 1F Stairs"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_gate_1f",
+            "shape": "diamond",
+            "x": 144,
+            "y": 168
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Route 12 Gate 2F",
+    "children": [
+      {
+        "name": "Mourning Lass",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 North/Mourning Lass Gift",
+            "name": "Gift"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_gate_2f",
+            "x": 120,
+            "y": 88
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Gate 2F Stairs",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 North/Route 12 Gate 2F Stairs"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_gate_2f",
+            "shape": "diamond",
+            "x": 160,
+            "y": 156
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Route 12 Fishing House",
+    "children": [
+      {
+        "name": "Fishing Guru",
+        "sections": [
+          {
+            "ref": "Routes/Route 12 South/Fishing Guru Gift",
+            "name": "Gift"
+          },
+          {
+            "ref": "Routes/Route 12 South/Fishing Guru Gift (Show Magikarp)",
+            "name": "Gift (Show Magikarp)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_fishing_house",
+            "x": 72,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Route 12 Fishing House Exit",
+        "sections": [
+          {
+            "ref": "Route Entrances/Route 12 South/Route 12 Fishing House Exit"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "route_12_fishing_house",
+            "shape": "diamond",
+            "x": 56,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  }
+]

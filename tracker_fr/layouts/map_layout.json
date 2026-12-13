@@ -1,0 +1,114 @@
+{
+  "map_layout": {
+    "type": "tabbed",
+    "dock": "top",
+    "tabs": [
+      {
+        "title": "Carte du monde",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "overworld"
+          }
+        }
+      },
+      {
+        "title": "Villes",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "cities"
+          }
+        }
+      },
+      {
+        "title": "Routes",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "routes"
+          }
+        }
+      },
+      {
+        "title": "Donjons",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "dungeons"
+          }
+        }
+      },
+      {
+        "title": "Îles",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "islands"
+          }
+        }
+      }
+    ]
+  },
+  "map_layout_vertical": {
+    "type": "tabbed",
+    "dock": "top",
+    "tabs": [
+      {
+        "title": "Carte du monde",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "overworld"
+          }
+        }
+      },
+      {
+        "title": "Villes",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "cities"
+          }
+        }
+      },
+      {
+        "title": "Routes",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "routes"
+          }
+        }
+      },
+      {
+        "title": "Donjons",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "dungeons"
+          }
+        }
+      },
+      {
+        "title": "Îles",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "islands"
+          }
+        }
+      }
+    ]
+  }
+}
