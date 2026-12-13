@@ -77,7 +77,11 @@ Verified: this reproduces the shipped `candidate_autosave_c228.bin` byte-for-byt
 ## Ground rules inherited from the friend
 Respect established gameplay decisions (`historique_c250\CONTINUITE\REGLES_CONFIRMEES_*`, `options.py`); keep bugs, known limitations and improvements separate; never activate `NUZ_MANAGED_PILOT`; never treat old `candidate_*`/`integration_*` steps as live; keep C250 (`main` first commit) as the reference.
 
-## Windows status (2026-12-13)
-- Pack verify, install, generation, patching, AP connect: work.
-- **Bug fixed on `fix/windows-openforms`:** the connector could not find BizHawk's main window on Windows (indexer returns nil under .NET Framework) → launcher refused every session. Fixed by enumerating; all 123 regression checks pass.
-- Not yet exercised on Windows: an actual in-game save ("Nuz: save secured"), item receipt, PopTracker autotracking, long sessions.
+## Status (2026-12-13) — `main` = C250 + 2 fixes
+1. **Windows start** (`989e395`): the connector could not find BizHawk's main window on Windows (indexed `OpenForms` returns nil under .NET Framework) → launcher refused every session. Now enumerates.
+2. **Silent save stall, all OSes** (`edfe635`): identity check included SaveBlock2 byte 9 (a warp flag the game flips itself) → after one flip, no save was secured for the rest of the session and the launcher refused the next start. Identity is now name + gender + trainer ID.
+
+Verified on Windows 11: 134/134 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
+Not yet exercised: PopTracker autotracking, long sessions, multiworld with another game, endgame.
+Bug report for the friend: `docs\RAPPORT_BUGS_2026-12-13.md`. Evidence: `env\evidence\`, `env\profiles_diag`, `env\profiles_fix9`, `env\diag\*.log`.
+Diagnostic logging build: branch `diag/save-bridge` (set `NUZ_DIAG_LOG=<file>`); never ship it.

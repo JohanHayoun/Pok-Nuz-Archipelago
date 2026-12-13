@@ -5,3 +5,4 @@ __pycache__/
 *.sav
 *.SaveRAM
 !tests/fixtures/*
+dist_test/
