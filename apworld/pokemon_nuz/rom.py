@@ -128,6 +128,12 @@ class PokemonFRLGPatchExtension(APPatchExtension):
         return patch_set_mode(rom)
 
     @staticmethod
+    def apply_nuz_safari_connected(caller, rom):
+        from .candidate_safari_connected import patch
+        from .candidate_resources import resource
+        return patch(rom, resource("candidate_assets/integration_beta_shiny/guard.bin"))
+
+    @staticmethod
     def apply_nuz_shiny(caller, rom):
         from .candidate_shiny import patch_shiny
         from .candidate_resources import resource

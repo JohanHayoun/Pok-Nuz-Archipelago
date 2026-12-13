@@ -6,8 +6,10 @@ Never increment saved index here: the native delivery owns acknowledgement.
 import struct
 if __package__:
     from .turnover_save_profile import ALPHA11, valid_pointer_triplet
+    from .nuzlocke_ids import receipt_display
 else:
     from turnover_save_profile import ALPHA11, valid_pointer_triplet
+    from nuzlocke_ids import receipt_display
 BUS='System Bus'
 POINTERS=0x03004f58
 MAIL=0x0203f714
@@ -58,7 +60,7 @@ async def publish(guarded_read, guarded_write, *, enabled, ready, identity_guard
     # Verify the exact snapshot again in the same guarded-write request.
     # Publish ready LAST. No writes to saved index or DeathLink bytes.
     write=[(MAIL,struct.pack('<HH',code,idx+1),BUS),
-           (MAIL+5,bytes([int(bool(flags&1) or player==slot)]),BUS),
+           (MAIL+5,bytes([receipt_display(code,flags,player,slot)]),BUS),
            (MAIL+4,b'\x01',BUS)]
     ok=await guarded_write(write,guards+[(index_addr,snap[0],BUS),(MAIL,snap[1],BUS)])
     return 'published' if ok is True else 'changed'

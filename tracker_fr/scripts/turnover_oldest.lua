@@ -468,9 +468,12 @@ function turnover_live_tick()
  local t=now()
  if not t then last=nil;waiting_since=nil;render('timeout',{});return end
  if not last and not waiting_since then waiting_since=t end
- local base=last or waiting_since
+ -- Once valid party data arrived, keep it until the next valid packet (none are sent
+ -- during battles or menus). Only a session that never delivered data times out.
+ if last then return end
+ local base=waiting_since
  if t<base or t-base>=5 then
-  last=nil;waiting_since=base;render('timeout',{})
+  waiting_since=base;render('timeout',{})
  end
 end
 clear()

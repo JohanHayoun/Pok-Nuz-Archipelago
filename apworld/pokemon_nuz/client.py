@@ -805,7 +805,8 @@ class PokemonFRLGClient(BizHawkClient):
 
         if num_received_items < len(ctx.items_received) and received_item_is_empty:
             next_item = ctx.items_received[num_received_items]
-            should_display = 1 if next_item.flags & 0b001 or next_item.player == ctx.slot else 0
+            from .nuzlocke_ids import receipt_display
+            should_display = receipt_display(next_item.item, next_item.flags, next_item.player, ctx.slot)
             writes = [
                 (received_item_address, next_item.item.to_bytes(2, "little"), "System Bus"),
                 (received_item_address + 2, (num_received_items + 1).to_bytes(2, "little"), "System Bus"),
