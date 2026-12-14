@@ -79,31 +79,36 @@ def diagnose(work):
     print(f'STALL captured in {d}; processes left running: {sorted(pids)}', flush=True)
 
 
-a = argparse.ArgumentParser(); a.add_argument('--runs', type=int, default=25); a.add_argument('--stall', type=int, default=75); a.add_argument('--no-progress', type=int, default=240)
-args = a.parse_args()
-for n in range(1, args.runs + 1):
-    before = set(ENV.glob('ingame/play_hostjoin_*'))
-    run = subprocess.Popen([sys.executable, str(HERE / 'run_play.py'), '--flow', 'hostjoin', '--timeout', '7200'],
-                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-    work, last, since, slog, slog_since = None, None, time.time(), None, time.time()
-    while run.poll() is None:
-        time.sleep(3)
-        if work is None:
-            new = set(ENV.glob('ingame/play_hostjoin_*')) - before
-            work = next(iter(new), None)
-            continue
-        hb = work / 'results' / 'heartbeat.txt'
-        cur = hb.read_text(errors='replace') if hb.exists() else None
-        sl = work / 'results' / 'scenario.log'
-        size = sl.stat().st_size if sl.exists() else None
-        if size != slog: slog, slog_since = size, time.time()
-        if cur != last: last, since = cur, time.time()
-        elif cur is not None and time.time() - since > args.stall:
-            print(f'run {n}: STALL (frames stopped) at heartbeat {cur.strip()!r} ({work.name})', flush=True)
-            diagnose(work); sys.exit(2)
-        if cur is not None and time.time() - slog_since > args.no_progress:
-            print(f'run {n}: STALL (frames run, scenario makes no progress) at heartbeat {cur.strip()!r} ({work.name})', flush=True)
-            diagnose(work); sys.exit(2)
-    out = run.stdout.read().strip().splitlines()
-    print(f'run {n}: {out[-1] if out else "no output"}', flush=True)
-print(f'no stall in {args.runs} runs')
+def main():
+    a = argparse.ArgumentParser(); a.add_argument('--runs', type=int, default=25); a.add_argument('--stall', type=int, default=75); a.add_argument('--no-progress', type=int, default=240)
+    args = a.parse_args()
+    for n in range(1, args.runs + 1):
+        before = set(ENV.glob('ingame/play_hostjoin_*'))
+        run = subprocess.Popen([sys.executable, str(HERE / 'run_play.py'), '--flow', 'hostjoin', '--timeout', '7200'],
+                               stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        work, last, since, slog, slog_since = None, None, time.time(), None, time.time()
+        while run.poll() is None:
+            time.sleep(3)
+            if work is None:
+                new = set(ENV.glob('ingame/play_hostjoin_*')) - before
+                work = next(iter(new), None)
+                continue
+            hb = work / 'results' / 'heartbeat.txt'
+            cur = hb.read_text(errors='replace') if hb.exists() else None
+            sl = work / 'results' / 'scenario.log'
+            size = sl.stat().st_size if sl.exists() else None
+            if size != slog: slog, slog_since = size, time.time()
+            if cur != last: last, since = cur, time.time()
+            elif cur is not None and time.time() - since > args.stall:
+                print(f'run {n}: STALL (frames stopped) at heartbeat {cur.strip()!r} ({work.name})', flush=True)
+                diagnose(work); sys.exit(2)
+            if cur is not None and time.time() - slog_since > args.no_progress:
+                print(f'run {n}: STALL (frames run, scenario makes no progress) at heartbeat {cur.strip()!r} ({work.name})', flush=True)
+                diagnose(work); sys.exit(2)
+        out = run.stdout.read().strip().splitlines()
+        print(f'run {n}: {out[-1] if out else "no output"}', flush=True)
+    print(f'no stall in {args.runs} runs')
+
+
+if __name__ == '__main__':
+    main()
