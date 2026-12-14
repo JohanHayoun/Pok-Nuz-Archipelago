@@ -18,5 +18,12 @@ for name in names:
     last = (r.stdout.strip().splitlines() or ['(no output)'])[-1]
     print(r.stdout.strip() if r.returncode else last, f'[{time.time() - t:.0f} s]', flush=True)
     results.append(r.returncode == 0)
+if not sys.argv[1:]:   # one-button launcher flows (apworld play.py) through ArchipelagoLauncher.exe
+    for flow in ('solo', 'hostjoin'):
+        t = time.time()
+        r = subprocess.run([sys.executable, str(HERE / 'run_play.py'), '--flow', flow], capture_output=True, text=True)
+        last = (r.stdout.strip().splitlines() or ['(no output)'])[-1]
+        print(r.stdout.strip() if r.returncode else last, f'[{time.time() - t:.0f} s]', flush=True)
+        results.append(r.returncode == 0)
 print(f'INGAME TOTAL {sum(results)}/{len(results)} scenarios', 'ALL PASS' if all(results) else 'FAILURES')
 sys.exit(0 if all(results) else 1)

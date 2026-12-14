@@ -76,6 +76,23 @@ class PokemonFRLGWebWorld(WebWorld):
     option_groups = OPTION_GROUPS
 
 
+# Files that are the same for every seed (shipped in the apworld's data/) are left out of the copy of the
+# patch carried in slot_data; play.py puts them back. Nuz' only supports LeafGreen Rev 1, so the Rev 0
+# token data is dropped too.
+NUZ_PATCH_STATIC = ("base_patch_rev0.bsdiff4", "base_patch_rev1.bsdiff4", "token_data_rev0.bin")
+
+
+def compact_patch(path: str) -> str:
+    import io
+    import zipfile
+    out = io.BytesIO()
+    with zipfile.ZipFile(path) as src, zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as dst:
+        for info in src.infolist():
+            if info.filename not in NUZ_PATCH_STATIC:
+                dst.writestr(info.filename, src.read(info.filename))
+    return base64.b64encode(out.getvalue()).decode("ascii")
+
+
 class PokemonFRLGSettings(Group):
     class PokemonFireRedRomFile(UserFilePath):
         """File name of your English Pokémon FireRed ROM"""
@@ -180,6 +197,10 @@ class PokemonNuzWorld(World):
         self.is_universal_tracker = hasattr(self.multiworld, "generation_is_fake")
         self.logic = PokemonFRLGLogic(player, self.item_id_to_name)
         self.patch_data = PokemonFRLGPatchData()
+        # Patch download through the server (play.py "Join"): generate_output fills it, fill_slot_data
+        # (which Archipelago may run in parallel) waits for it.
+        self.nuz_patch_ready = threading.Event()
+        self.nuz_patch_blob = None
         self.starting_town = "SPAWN_PALLET_TOWN"
         self.starting_respawn = "SPAWN_PALLET_TOWN"
         self.free_fly_location_id = 0
@@ -621,7 +642,12 @@ class PokemonNuzWorld(World):
             patch.procedure = [*patch.procedure, ("apply_nuz_safari_connected", [])]
         # Write output
         out_file_name = self.multiworld.get_out_file_name_base(self.player)
-        patch.write(os.path.join(output_directory, f"{out_file_name}{patch.patch_file_ending}"))
+        out_path = os.path.join(output_directory, f"{out_file_name}{patch.patch_file_ending}")
+        try:
+            patch.write(out_path)
+            self.nuz_patch_blob = compact_patch(out_path)
+        finally:
+            self.nuz_patch_ready.set()
 
     def write_spoiler_header(self, spoiler_handle: TextIO) -> None:
         if self.options.random_starting_town:
@@ -873,6 +899,8 @@ class PokemonNuzWorld(World):
         if self.options.game_mode.value == 1:
             slot_data["nuzlocke_zone_dynamic_abi"] = 1
             slot_data["nuzlocke_zone_dynamic_mode"] = "challenge" if self.options.nuzlocke_check_mode.value else "traversal"
+        if not self.is_universal_tracker and self.nuz_patch_ready.wait(timeout=900) and self.nuz_patch_blob:
+            slot_data["nuz_patch"] = self.nuz_patch_blob
         return slot_data
 
     def create_item(self, name: str) -> "PokemonFRLGItem":

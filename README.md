@@ -92,6 +92,8 @@ Generation sweep: `tools\gen_sweep.py` rolls every template option per seed (con
 
 6. **In-game scenario tests** (`tools\ingame\`, `py -3 tools\ingame\run_all.py`, ~2.5 min): scripted play through the real launcher, connector, AP server and client. Scenarios: new game, starter + rival, Connected Route 1 check + server receipt, Pokémon-only (Route 1 reward is a Pokémon, Oak's Parcel given natively). 4/4 pass.
 
+7. **One-button launcher for testers** (C254, `apworld/pokemon_nuz/play.py`): a "Pokemon Nuz'" card in the Archipelago Launcher, FR/EN, runs on Archipelago's own Python (no Python install). Solo (options form, local hidden server), Host (archipelago.gg upload or server on this PC), Join (**address + player name only**: the patch is carried in `slot_data["nuz_patch"]` and rebuilt with the apworld's base patches; same ROM bytes as the host's file), Make my YAML. The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in the apworld (`kit/`) by `build_pack.py`, which also writes `dist/Nuz_Testeurs_Testers_<label>.zip` (apworld + trackers + `kit_testers/LISEZ-MOI_README.txt`). Solo and host+join tested end to end through `ArchipelagoLauncher.exe` (`tools/ingame/run_play.py`); dialogs not clicked through by a human yet.
+
 Verified on Windows 11: 162/162 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
 Not yet exercised: PopTracker autotracking, long sessions, mid/late game and endgame in real play, real multiworld play.
 Bug report for the friend: `docs\RAPPORT_BUGS_2026-12-13.md`. Evidence: `env\evidence\`, `env\profiles_diag`, `env\profiles_fix9`, `env\diag\*.log`.

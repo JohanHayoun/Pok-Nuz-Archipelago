@@ -134,9 +134,17 @@ function T.check(name, ok, detail)
 end
 -- Server log (connected runs): true if a line matches the Lua pattern.
 local SERVER_LOG = os.getenv('NUZ_TEST_SERVER_LOG')
+-- NUZ_TEST_SERVER_LOG_DIR: use the newest Server_*.txt there (server started later by the play flow).
+local SERVER_LOG_DIR = os.getenv('NUZ_TEST_SERVER_LOG_DIR')
 function T.server_log_has(pattern)
-  if not SERVER_LOG then return false end
-  local f = io.open(SERVER_LOG, 'r'); if not f then return false end
+  local path = SERVER_LOG
+  if (not path or path == '') and SERVER_LOG_DIR then
+    local pipe = io.popen('dir /b /o-d "' .. SERVER_LOG_DIR .. '\\Server_*.txt" 2>nul')
+    local newest = pipe and pipe:read('l'); if pipe then pipe:close() end
+    path = newest and (SERVER_LOG_DIR .. '\\' .. newest)
+  end
+  if not path or path == '' then return false end
+  local f = io.open(path, 'r'); if not f then return false end
   local text = f:read('a'); f:close()
   return text:find(pattern) ~= nil
 end
@@ -181,6 +189,14 @@ event.onframestart(function()
 end, 'nuz_test_scenario')
 line('scenario ' .. SCENARIO)
 
+-- Copy every Lua print (connector, save bridge) into the scenario log too.
+local real_print = print
+print = function(...)
+  local parts = {}
+  for i = 1, select('#', ...) do parts[#parts + 1] = tostring((select(i, ...))) end
+  line('lua: ' .. table.concat(parts, ' '))
+  real_print(...)
+end
 -- hand over to the real connector (save bridge + AP socket loop)
 local dir = assert(os.getenv('NUZ_CONNECTOR_DIR')) .. '/'
 dofile(dir .. 'connector_nuz_real.lua')

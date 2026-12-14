@@ -86,7 +86,11 @@ return function(T, M)
   -- Called when the overworld is interrupted (battle, whiteout text). Default: mash A until free.
   T.on_battle = T.on_battle or function()
     T.log('interrupted by battle/text at ' .. T.where())
-    T.until_(function() return T.overworld() and T.settled(30) end, 30000, 'A', 30)
+    local start = T.frame()
+    T.until_(function()
+      if (T.frame() - start) % 3000 == 2999 then T.shot(string.format('battle_%07d', T.frame())) end
+      return T.overworld() and T.settled(30)
+    end, 30000, 'A', 30)
     T.clear_text('B')
   end
   -- Called when a step fails (script, NPC, dialog). Default: tap B to close text.
