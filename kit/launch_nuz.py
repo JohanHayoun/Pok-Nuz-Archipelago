@@ -78,6 +78,34 @@ def prepare_config(template, profile):
         matches[0]['Path']=value
     return c
 
+# C259: controls are shared by every Nuz game. Each ROM has its own BizHawk profile (config.ini), so a new seed
+# used to start from BizHawk's own config and lose the player's bindings. Only these player preferences are
+# shared (profiles root/bizhawk_prefs.json); everything prepare_config enforces stays per game.
+PREF_KEYS=('HotkeyBindings','AllTrollers','AllTrollersAutoFire','AllTrollersAnalog','AllTrollersFeedbacks','SoundEnabled','SoundVolume')
+
+def pick_prefs(c):return {k:c[k] for k in PREF_KEYS if k in c}
+
+def load_prefs(root, base):
+    """The shared preferences; the first time, taken from the newest game whose controls differ from BizHawk's."""
+    f=root/'bizhawk_prefs.json'
+    try:
+        if f.is_file():return json.loads(f.read_text(encoding='utf-8'))
+        mine=pick_prefs(base)
+        for cfg in sorted(root.glob('*/config.ini'),key=lambda q:q.stat().st_mtime,reverse=True):
+            prefs=pick_prefs(json.loads(cfg.read_text(encoding='utf-8-sig')))
+            if prefs and any(prefs.get(k)!=mine.get(k) for k in ('HotkeyBindings','AllTrollers')):return prefs
+    except (OSError,ValueError):pass
+    return {}
+
+def save_prefs(root, config, applied):
+    """After BizHawk closes: keep its (possibly changed) preferences for the next game."""
+    try:
+        prefs=pick_prefs(json.loads(config.read_text(encoding='utf-8-sig')))
+        if prefs and prefs!=applied:
+            tmp=root/'bizhawk_prefs.json.tmp';tmp.write_text(json.dumps(prefs),encoding='utf-8');os.replace(tmp,root/'bizhawk_prefs.json')
+            print('NUZ PREFS SAVED',flush=True)
+    except (OSError,ValueError):pass
+
 # C257: optional tester play log. NUZ_LOG_ROOT (set by the apworld play launcher) gets one folder per play session
 # (events.txt written by connector/nuz_log.lua, bug snapshots in bugs/). Old sessions without bug reports are pruned.
 def open_session_log(rom, keep=30):
@@ -119,6 +147,8 @@ def main():
         config=profile/'config.ini';source=config if config.exists() else a.config_source.resolve(strict=True)
         if config.is_symlink(): raise ValueError('config symlink')
         c=prepare_config(source,profile)
+        prefs=load_prefs(root,json.loads(a.config_source.resolve(strict=True).read_text(encoding='utf-8-sig')))
+        c.update(prefs);prefs=pick_prefs(c)
         tmp=profile/'config.new';
         with tmp.open('x',encoding='utf-8') as f:json.dump(c,f);f.flush();os.fsync(f.fileno())
         os.replace(tmp,config)
@@ -152,6 +182,7 @@ def main():
             service(spool,save);time.sleep(.01)
         code=child.wait()
         print('NUZ EMULATOR EXIT',code,flush=True)
+        save_prefs(root,config,prefs)
         try: print('NUZ EXIT PREFLIGHT',preflight(save),flush=True)
         except (OSError,ValueError) as e:
             print('NUZ EXIT CHECKPOINT MISMATCH:',e,flush=True);return 4

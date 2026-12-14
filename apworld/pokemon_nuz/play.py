@@ -10,7 +10,7 @@ Runs inside Archipelago's own Python (no separate install). Flows:
 Command line (also used by the automated tests), after the component name:
   --solo <yaml>  |  --host [<yaml dir>] [--player NAME=PRESET ...] [--local-server PORT]
   |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr>
-  [--bizhawk <dir>] [--poptracker <exe>|none] [--lang fr|en] [--no-client] [--wait]
+  [--bizhawk <dir>] [--poptracker <exe>|install|none] [--lang fr|en] [--no-client] [--wait]
 The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in this apworld under
 kit/ and extracted to <Archipelago user dir>/nuz_kit/<hash>/ before use.
 """
@@ -35,12 +35,14 @@ T = {
     'yaml_d': ("Choisissez vos options et enregistrez le fichier à envoyer à l'hôte.", 'Choose your options and save the file to send to the host.'),
     'settings': ('Dossier BizHawk…', 'BizHawk folder…'),
     'poptracker_btn': ('PopTracker…', 'PopTracker…'),
-    'ask_poptracker': ("Ouvrir aussi le tracker PopTracker ? Il montre la carte et vos checks, et se connecte tout seul.\n\n"
-                       "Oui : choisissez poptracker.exe (PopTracker 0.36, à télécharger sur poptracker.github.io).\n"
-                       "Non : le jeu se lance sans tracker (modifiable avec le bouton PopTracker…).",
-                       "Also open the PopTracker map tracker? It shows the map and your checks, and connects by itself.\n\n"
-                       "Yes: pick poptracker.exe (PopTracker 0.36, from poptracker.github.io).\n"
-                       "No: the game starts without a tracker (change it with the PopTracker… button)."),
+    'pop_title': ('Ouvrir aussi le tracker PopTracker ? Il montre la carte et vos checks, et se connecte tout seul.',
+                  'Also open the PopTracker map tracker? It shows the map and your checks, and connects by itself.'),
+    'pop_install': ('Le télécharger et l\'installer (7 Mo, GitHub officiel)', 'Download and install it (7 MB, official GitHub)'),
+    'pop_choose': ('Je l\'ai déjà : choisir poptracker.exe…', 'I have it: choose poptracker.exe…'),
+    'pop_no': ('Non merci', 'No thanks'),
+    'pop_installing': ('Téléchargement de PopTracker…', 'Downloading PopTracker…'),
+    'pop_failed': ("PopTracker n'a pas pu être installé. Le jeu se lance sans tracker.",
+                   'PopTracker could not be installed. The game starts without a tracker.'),
     'pick_poptracker': ('Choisissez poptracker.exe', 'Choose poptracker.exe'),
     'poptracker_off': ('PopTracker désactivé.', 'PopTracker turned off.'),
     'lang': ('English', 'Français'),
@@ -303,11 +305,42 @@ def tracker_pack(lang: str):
     return dest
 
 
+# Official PopTracker 0.36.0 portable build for Windows; the download must match this SHA-256.
+POPTRACKER_URL = 'https://github.com/black-sliver/PopTracker/releases/download/v0.36.0/poptracker_0-36-0_win64.zip'
+POPTRACKER_SHA256 = '18113909ac6008386b477b7bead6d9b8cf6809aa679667e6c0fd23efb63db127'
+
+
+def installed_poptracker() -> Path:
+    return user_dir('nuz_poptracker', 'poptracker', 'poptracker.exe')
+
+
+def install_poptracker(log=print, url=POPTRACKER_URL, sha256=POPTRACKER_SHA256, dest=None) -> Path:
+    """Download the official portable PopTracker, check its SHA-256, unpack it to <Archipelago>/nuz_poptracker."""
+    import io, urllib.request
+    dest = Path(dest) if dest else user_dir('nuz_poptracker')
+    log(f'downloading {url}')
+    with urllib.request.urlopen(url, timeout=60) as r:
+        data = r.read(50 * 1024 * 1024)
+    got = hashlib.sha256(data).hexdigest()
+    if got != sha256:
+        raise ValueError(f'PopTracker download refused: SHA-256 {got} is not the expected {sha256}')
+    tmp = dest.with_name(dest.name + '.tmp'); shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        for n in z.namelist():   # no absolute paths or '..' (zip slip)
+            if n.startswith(('/', '\\')) or '..' in Path(n).parts or ':' in n: raise ValueError(f'bad path in zip: {n}')
+        z.extractall(tmp)
+    if not (tmp / 'poptracker' / 'poptracker.exe').is_file(): raise ValueError('poptracker.exe missing from the zip')
+    shutil.rmtree(dest, ignore_errors=True); tmp.rename(dest)
+    log(f'PopTracker installed in {dest}')
+    return dest / 'poptracker' / 'poptracker.exe'
+
+
 def find_poptracker(cfg: dict):
     """poptracker.exe: the saved choice ('' = the player said no), else a quick look in usual places."""
     if 'poptracker' in cfg:
         p = cfg['poptracker']
         return Path(p) if p and Path(p).is_file() else None
+    if installed_poptracker().is_file(): return installed_poptracker()
     exe = 'poptracker.exe' if os.name == 'nt' else 'poptracker'
     roots = [ap_dir().parent, Path.home() / 'Downloads', Path.home() / 'Desktop']
     if cfg.get('bizhawk'): roots.insert(0, Path(cfg['bizhawk']).parent)
@@ -515,7 +548,7 @@ def run_cli(argv) -> int:
     g.add_argument('--slot', help='join by slot name: the patch is downloaded from the server')
     a.add_argument('--connect', default=''); a.add_argument('--password', default='')
     a.add_argument('--local-server', type=int, default=0); a.add_argument('--bizhawk')
-    a.add_argument('--poptracker', help="poptracker.exe, or 'none' (default: the GUI's saved choice)")
+    a.add_argument('--poptracker', help="poptracker.exe, 'install' (download it if needed) or 'none' (default: the GUI's saved choice)")
     a.add_argument('--no-client', action='store_true'); a.add_argument('--lang', default='en')
     a.add_argument('--work'); a.add_argument('--wait', action='store_true', help='keep a local server alive after BizHawk exits')
     a.add_argument('--player', action='append', default=[], metavar='NAME=PRESET',
@@ -555,6 +588,9 @@ def run_cli(argv) -> int:
     if biz is None or not (biz / 'EmuHawk.exe').exists():
         log('BizHawk folder unknown (use --bizhawk)'); s.stop(); return 2
     s.play(rom, biz, address, args.password, client=not args.no_client)
+    if args.poptracker == 'install':
+        try: args.poptracker = str(installed_poptracker() if installed_poptracker().is_file() else install_poptracker(log))
+        except Exception as e: log(f'PopTracker install failed: {e}'); args.poptracker = 'none'
     pop = None if args.poptracker == 'none' else Path(args.poptracker) if args.poptracker else find_poptracker(cfg)
     if pop and not args.no_client: s.start_tracker(pop, args.lang, address, patch_slot(patch), args.password)
     while s.running(): time.sleep(0.5)
@@ -645,9 +681,21 @@ def run_gui(patch_file=None) -> int:
         if 'poptracker' not in cfg:
             found = find_poptracker(cfg)
             if found: cfg['poptracker'] = str(found); save_config(cfg)
-            elif messagebox.askyesno(L('title'), L('ask_poptracker'), parent=root): set_poptracker(); return find_poptracker(cfg)
-            else: cfg['poptracker'] = ''; save_config(cfg)
+            else: offer_poptracker()
         return find_poptracker(cfg)
+
+    def offer_poptracker():
+        pick = choose(L('pop_title'), [L('pop_install'), L('pop_choose'), L('pop_no')])
+        if pick == 0:
+            log(L('pop_installing'))
+            try:
+                cfg['poptracker'] = str(wait_bg(lambda: install_poptracker(log))); save_config(cfg)
+            except Exception as e:
+                error('pop_failed', str(e)[-600:])   # asked again next time
+        elif pick == 1:
+            set_poptracker()
+        elif pick == 2:
+            cfg['poptracker'] = ''; save_config(cfg)
 
     def set_poptracker():
         f = filedialog.askopenfilename(title=L('pick_poptracker'), parent=root, filetypes=[('PopTracker', 'poptracker.exe'), ('*', '*')])
@@ -907,7 +955,7 @@ def run_gui(patch_file=None) -> int:
         ttk.Label(f, text=L('rom_note'), wraplength=520, foreground='#555').pack(anchor='w', pady=(10, 0))
         bottom = ttk.Frame(f); bottom.pack(fill='x', pady=(10, 0))
         ttk.Button(bottom, text=L('settings'), command=set_bizhawk).pack(side='left')
-        ttk.Button(bottom, text=L('poptracker_btn'), command=set_poptracker).pack(side='left', padx=6)
+        ttk.Button(bottom, text=L('poptracker_btn'), command=offer_poptracker).pack(side='left', padx=6)
         ttk.Button(bottom, text=L('lang'), command=toggle_lang).pack(side='right')
         ttk.Label(f, textvariable=status, wraplength=520).pack(anchor='w', pady=(8, 0))
 

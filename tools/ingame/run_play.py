@@ -13,7 +13,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ENV = HERE.parents[2] / 'env'
 AP, BIZ = ENV / 'Archipelago-0.6.8', ENV / 'BizHawk-2.11.1'
-POP = ENV / 'PopTracker-0.36.0' / 'poptracker' / 'poptracker.exe'   # play.py starts it, auto-connected
+# PopTracker: '--poptracker install' = the real download + SHA-256 check the first time (into <AP>/nuz_poptracker),
+# then the installed copy.
 sys.path.insert(0, str(HERE))
 from run_ingame import write_yaml  # noqa: E402
 
@@ -30,7 +31,7 @@ env = dict(os.environ, NUZ_PLAY_TEST_WRAPPER=str(HERE / 'nuz_test_wrapper.lua'),
            NUZ_TEST_MAPDATA=str(mapdata), NUZ_TEST_NAV=str(HERE / 'nav.lua'), NUZ_TEST_SERVER_LOG_DIR=str(AP / 'logs'))
 host = None
 if args.flow == 'solo':
-    cmd = LAUNCHER + ['--solo', str(yaml), '--bizhawk', str(BIZ), '--poptracker', str(POP), '--work', str(work / 'session')]
+    cmd = LAUNCHER + ['--solo', str(yaml), '--bizhawk', str(BIZ), '--poptracker', 'install', '--work', str(work / 'session')]
 else:
     # Host = Tester's YAML file (test pins) + a player "Friend" added by name with the Recommended preset (no YAML).
     port = 38291
@@ -46,7 +47,7 @@ else:
         sys.exit('host server did not start; see ' + str(work / 'host.log'))
     env['NUZ_TEST_SERVER_LOG'] = str(next(iter(new)))
     # Join by slot name only: the patch is downloaded from the host's server (no file sent by the host).
-    cmd = LAUNCHER + ['--slot', 'Tester', '--connect', f'localhost:{port}', '--bizhawk', str(BIZ), '--poptracker', str(POP),
+    cmd = LAUNCHER + ['--slot', 'Tester', '--connect', f'localhost:{port}', '--bizhawk', str(BIZ), '--poptracker', 'install',
                       '--work', str(work / 'join')]
 started = time.time()
 # Screenshots of the PopTracker window every 8 s while the game runs (results/poptracker_*.png).
