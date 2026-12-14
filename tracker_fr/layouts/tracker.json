@@ -26,6 +26,33 @@
       ]
     }
   },
+  "tracker_vertical": {
+    "type": "container",
+    "background": "#000000",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "dock",
+          "dock": "top",
+          "content": [
+            {
+              "type": "layout",
+              "key": "item_layout_vertical"
+            }
+          ]
+        },
+        {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "map_layout_vertical"
+          }
+        }
+      ]
+    }
+  },
   "settings_popup": {
     "type": "dock",
     "content": {

@@ -36,6 +36,7 @@ TEXTS = {
 }
 
 ROLES = ('game', 'tracker', 'client', 'lua')
+TRACKER_MIN = 460   # the pack's item column (zone objective) is 420 wide
 
 if os.name == 'nt':
     user32 = ctypes.WinDLL('user32', use_last_error=True)
@@ -258,13 +259,18 @@ class Dock:
     def _fill_hpane(self):
         for p in self.hpane.panes():
             self.hpane.forget(p)
-        game_w = self.settings.get('game_w')
-        if not game_w:   # first time: the game gets 60 %, the tracker (wide layout) the rest
+        # The tracker keeps its width (PopTracker does not shrink its layouts: too narrow = cropped); the game
+        # takes the rest when the window grows. Tall and narrow, the pack shows its vertical layout (C266).
+        tracker_w = self.settings.get('tracker_w')
+        if not tracker_w:
             m = re.match(r'(\d+)x', self.settings.get('geometry', '1440x900'))
-            game_w = int(int(m.group(1)) * 0.6) if m else 860
+            tracker_w = max(TRACKER_MIN, int(int(m.group(1)) * 0.34)) if m else 500
         order = ('tracker', 'game') if self.tracker_left else ('game', 'tracker')
         for r in order:
-            self.hpane.add(self.panes[r], stretch='always', minsize=240, **({'width': game_w} if r == 'game' else {}))
+            if r == 'game':
+                self.hpane.add(self.panes[r], stretch='always', minsize=320)
+            else:
+                self.hpane.add(self.panes[r], stretch='never', minsize=TRACKER_MIN, width=tracker_w)
 
     def swap(self):
         self.tracker_left = not self.tracker_left
@@ -288,8 +294,8 @@ class Dock:
             self.settings['geometry'] = self.top.geometry()
             self.settings['drawer'] = self.drawer_open
             self.settings['tracker_left'] = self.tracker_left
-            if self.panes['game'].winfo_width() > 1:
-                self.settings['game_w'] = self.panes['game'].winfo_width()
+            if self.panes['tracker'].winfo_width() > 1:
+                self.settings['tracker_w'] = self.panes['tracker'].winfo_width()
             if self.drawer_open and self.drawer.winfo_height() > 1:
                 self.settings['drawer_h'] = self.drawer.winfo_height()
         except self.tk.TclError:
