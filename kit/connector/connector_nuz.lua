@@ -16,4 +16,6 @@ if not ok then
  return
 end
 report('READY');print('NUZ START READY')
+-- C257 tester play log + bug snapshots (F12 / L+R+Select). Optional: never blocks the game.
+if os.getenv('NUZ_LOG_DIR') then local ok_log,err_log=pcall(function() dofile(dir..'nuz_log.lua').install(os.getenv('NUZ_LOG_DIR')) end);if not ok_log then print('Nuz log unavailable: '..tostring(err_log)) end end
 dofile(dir..'connector_c127.lua')

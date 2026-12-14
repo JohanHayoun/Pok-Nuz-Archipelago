@@ -373,6 +373,10 @@ class Session:
         args = [str(kit / 'launch_nuz.py'), str(rom), '--bizhawk', str(biz), '--config-source', str(biz / 'config.ini'),
                 '--profiles', str(profiles)]
 
+        # C257: play log, one folder per session in <Archipelago>/nuz_logs (events + bug snapshots: kit nuz_log.lua)
+        os.environ['NUZ_LOG_ROOT'] = str(user_dir('nuz_logs'))
+        started = time.time()
+
         def run():
             import io, contextlib
             buf = io.StringIO()
@@ -391,6 +395,7 @@ class Session:
             finally:
                 sys.argv, sys.path[:] = old_argv, old_path
             self.result = (code, buf.getvalue())
+            save_session_logs(self.result[1], started)
 
         self.thread = threading.Thread(target=run, daemon=True); self.thread.start()
         if client:
@@ -404,6 +409,21 @@ class Session:
     def stop(self, keep_client=False):
         if self.client and not keep_client and self.client.poll() is None: self.client.terminate()
         if self.server and self.server.poll() is None: self.server.terminate()
+
+
+def save_session_logs(launcher_out: str, started: float):
+    """Put the launcher output and this session's Archipelago logs (client, server) next to events.txt."""
+    try:
+        import re
+        m = re.search(r'^NUZ LOG (.+)$', launcher_out, re.M)
+        if not m: return
+        dest = Path(m.group(1).strip())
+        (dest / 'launcher.txt').write_text(launcher_out, encoding='utf-8')
+        logs = user_dir('logs')
+        for f in (logs.glob('*.txt') if logs.is_dir() else []):
+            if f.stat().st_mtime >= started - 5: shutil.copy2(f, dest / ('ap_' + f.name))
+    except OSError:
+        pass
 
 
 def resolve_bizhawk(cfg: dict, explicit=None):
