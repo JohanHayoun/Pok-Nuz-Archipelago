@@ -36,7 +36,12 @@ def build(dist, label):
     for p in files_under(ROOT / 'kit'):
         if p.name == 'SHA256SUMS': continue
         t = pack / p.relative_to(ROOT / 'kit'); t.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(p, t)
-    write_zip(pack / 'pokemon_nuz.apworld', [(p.relative_to(ROOT / 'apworld').as_posix(), p.read_bytes(), 0o644) for p in files_under(ROOT / 'apworld')])
+    # The play launcher (apworld play.py) embeds the launcher kit: launch_nuz.py, save_worker.py, connector/.
+    kit = [p for p in files_under(ROOT / 'kit') if p.name in ('launch_nuz.py', 'save_worker.py') or p.relative_to(ROOT / 'kit').parts[0] == 'connector']
+    kit_names = [p.relative_to(ROOT / 'kit').as_posix() for p in kit]
+    embedded = [(f'pokemon_nuz/kit/{n}', p.read_bytes(), 0o644) for n, p in zip(kit_names, kit)]
+    embedded.append(('pokemon_nuz/kit/MANIFEST', '\n'.join(kit_names).encode() + b'\n', 0o644))
+    write_zip(pack / 'pokemon_nuz.apworld', [(p.relative_to(ROOT / 'apworld').as_posix(), p.read_bytes(), 0o644) for p in files_under(ROOT / 'apworld')] + embedded)
     for lang in ('en', 'fr'):
         src = ROOT / f'tracker_{lang}'
         write_zip(pack / f'pokemon-nuz-{lang}.zip', [(p.relative_to(src).as_posix(), p.read_bytes(), 0o644) for p in files_under(src)])
@@ -44,7 +49,11 @@ def build(dist, label):
     (pack / 'SHA256SUMS').write_text(''.join(f'{sha(p.read_bytes())}  {p.relative_to(pack).as_posix()}\n' for p in listing), encoding='utf-8', newline='\n')
     out = dist / f'Nuz_Beta1_{label}.zip'
     write_zip(out, [('Nuz/' + p.relative_to(pack).as_posix(), p.read_bytes(), 0o755 if p.name == 'nuz.sh' else 0o644) for p in files_under(pack)])
-    print('pack :', pack); print('zip  :', out, sha(out.read_bytes()))
+    # Testers' zip: only what a player needs with the one-button launcher (apworld + trackers + readme).
+    testers = dist / f'Nuz_Testeurs_Testers_{label}.zip'
+    write_zip(testers, [(f'Nuz_{label}/' + n, (pack / n).read_bytes(), 0o644) for n in ('pokemon_nuz.apworld', 'pokemon-nuz-en.zip', 'pokemon-nuz-fr.zip')]
+              + [(f'Nuz_{label}/LISEZ-MOI_README.txt', (ROOT / 'kit_testers' / 'LISEZ-MOI_README.txt').read_bytes(), 0o644)])
+    print('pack :', pack); print('zip  :', out, sha(out.read_bytes())); print('testers:', testers, sha(testers.read_bytes()))
     return pack
 
 def contents(p):

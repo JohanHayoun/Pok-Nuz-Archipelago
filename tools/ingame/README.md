@@ -13,6 +13,12 @@ Prerequisites: `dist\Nuz` built and its apworld installed in `env\Archipelago-0.
 Results, screenshots, logs and the generated seed go to `env\ingame\<scenario>_<time>\`
 (`results\scenario.log`, `results.tsv`, `*.png`, `server.log`, `client.log`, `launcher.log`).
 
+## One-button launcher tests
+`run_all.py` also runs `run_play.py --flow solo` and `--flow hostjoin`: the real
+`ArchipelagoLauncher.exe "Pokemon Nuz'" -- --solo/--host/--slot ...` command-line paths of
+`apworld/pokemon_nuz/play.py`, with `NUZ_PLAY_TEST_WRAPPER` chaining the scenario wrapper
+(`play/*.lua`). `NUZ_PLAY_GUI_SELFTEST=<dir>` makes the GUI capture its windows (BMP) and exit.
+
 ## Files
 - `run_ingame.py` — one run: YAML (`base.yaml` + pins) → generate → patch → `mapdata.py` → pack copy
   with `nuz_test_wrapper.lua` in place of `connector_nuz.lua` (the real one is chained) → launcher.
