@@ -9,7 +9,7 @@ Runs inside Archipelago's own Python (no separate install). Flows:
 
 Command line (also used by the automated tests), after the component name:
   --solo <yaml>  |  --host [<yaml dir>] [--player NAME=PRESET ...] [--local-server PORT]
-  |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr>
+  |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr or room link>  |  --resume last|<id>
   [--bizhawk <dir>] [--poptracker <exe>|install|none] [--lang fr|en] [--no-client] [--wait]
 The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in this apworld under
 kit/ and extracted to <Archipelago user dir>/nuz_kit/<hash>/ before use.
@@ -30,7 +30,28 @@ T = {
     'host_d': ('Entrez le nom des joueurs et choisissez leurs réglages (ou leurs YAML), puis créez la partie.',
                "Enter the players' names and pick their settings (or use their YAML), then create the game."),
     'join': ('Rejoindre une partie', 'Join a game'),
-    'join_d': ("Il suffit de l'adresse envoyée par l'hôte et de votre nom de joueur.", 'All you need is the address from the host and your player name.'),
+    'join_d': ("Il suffit de l'adresse (ou du lien de la salle) envoyée par l'hôte et de votre nom de joueur.",
+               'All you need is the address (or room link) from the host and your player name.'),
+    'resume': ('Reprendre une partie', 'Resume a game'),
+    'resume_d': ("Rouvre une partie récente là où vous l'avez laissée (serveur, jeu et tracker).",
+                 'Reopens a recent game where you left it (server, game and tracker).'),
+    'no_games': ('Aucune partie récente à reprendre.', 'No recent game to resume.'),
+    'col_when': ('Dernière fois', 'Last played'), 'col_kind': ('Type', 'Type'), 'col_player': ('Joueur', 'Player'),
+    'col_game': ('Partie', 'Game'),
+    'kind_solo': ('Solo', 'Solo'), 'kind_host': ('Hébergée sur ce PC', 'Hosted on this PC'), 'kind_join': ('Rejointe', 'Joined'),
+    'resume_btn': ('Reprendre', 'Resume'), 'forget': ('Retirer de la liste', 'Remove from the list'),
+    'resume_address': ("Adresse du serveur. Si la salle archipelago.gg s'est endormie, son port a pu changer : "
+                       "collez plutôt le lien de la salle (https://archipelago.gg/room/...), elle se réveillera toute seule.",
+                       'Server address. If the archipelago.gg room went to sleep, its port may have changed: '
+                       'paste the room link instead (https://archipelago.gg/room/...), it will wake up by itself.'),
+    'waking': ('Connexion à la salle archipelago.gg (réveil si elle dort, jusqu\'à 2 min)…',
+               'Connecting to the archipelago.gg room (waking it up if needed, up to 2 min)…'),
+    'unreachable': ("Le serveur ne répond pas, ou une autre partie utilise maintenant cette adresse.\n"
+                    "Si c'est une salle archipelago.gg endormie, utilisez le lien de la salle (https://archipelago.gg/room/...) : "
+                    "elle se réveillera toute seule. Sinon, demandez la nouvelle adresse à l'hôte.",
+                    'The server does not answer, or another game now uses this address.\n'
+                    'If it is a sleeping archipelago.gg room, use the room link (https://archipelago.gg/room/...): '
+                    'it will wake up by itself. Otherwise ask the host for the new address.'),
     'yaml': ('Créer mon YAML', 'Make my YAML'),
     'yaml_d': ("Choisissez vos options et enregistrez le fichier à envoyer à l'hôte.", 'Choose your options and save the file to send to the host.'),
     'settings': ('Dossier BizHawk…', 'BizHawk folder…'),
@@ -70,13 +91,15 @@ T = {
     'host_local': ('Sur ce PC (port à ouvrir sur la box, ou Tailscale/ZeroTier)', 'On this PC (open a port on your router, or use Tailscale/ZeroTier)'),
     'host_web_steps': ("1. La page archipelago.gg/uploads va s'ouvrir, ainsi que le dossier de la partie.\n"
                        "2. Envoyez le fichier {zip} sur la page.\n"
-                       "3. Cliquez « Create New Room » et copiez l'adresse (archipelago.gg:XXXXX).\n"
-                       "4. Envoyez cette adresse aux joueurs : chacun clique « Rejoindre une partie » avec son nom.\n"
+                       "3. Cliquez « Create New Room » et copiez le lien de la page de la salle (https://archipelago.gg/room/...).\n"
+                       "4. Envoyez ce lien aux joueurs : chacun clique « Rejoindre une partie » avec son nom.\n"
+                       "   Le lien marche aussi quand la salle s'est endormie (elle se réveille toute seule).\n"
                        "5. Pour jouer vous-même : « Rejoindre une partie » avec votre fichier.",
                        "1. The archipelago.gg/uploads page and the game folder will open.\n"
                        "2. Upload the file {zip} on that page.\n"
-                       "3. Click \"Create New Room\" and copy the address (archipelago.gg:XXXXX).\n"
-                       "4. Send that address to the players: each clicks \"Join a game\" with their name.\n"
+                       "3. Click \"Create New Room\" and copy the link of the room page (https://archipelago.gg/room/...).\n"
+                       "4. Send that link to the players: each clicks \"Join a game\" with their name.\n"
+                       "   The link also works after the room went to sleep (it wakes up by itself).\n"
                        "5. To play yourself: \"Join a game\" with your file."),
     'host_local_steps': ("Le serveur tourne dans la fenêtre « Archipelago Server » (ne la fermez pas).\n"
                          "Adresse pour les joueurs : {addr}\n"
@@ -93,7 +116,8 @@ T = {
     'download_failed': ("Impossible de récupérer votre partie depuis le serveur.\nChoisir un fichier .apnuzleafgreen à la place ?",
                         "Could not get your game from the server.\nChoose an .apnuzleafgreen file instead?"),
     'pick_patch': ('Choisissez votre fichier .apnuzleafgreen', 'Choose your .apnuzleafgreen file'),
-    'address': ('Adresse du serveur (ex. archipelago.gg:38281)', 'Server address (e.g. archipelago.gg:38281)'),
+    'address': ('Adresse du serveur ou lien de la salle\n(ex. archipelago.gg:38281 ou https://archipelago.gg/room/...)',
+                'Server address or room link\n(e.g. archipelago.gg:38281 or https://archipelago.gg/room/...)'),
     'password': ('Mot de passe (facultatif)', 'Password (optional)'),
     'yaml_saved': ('YAML enregistré :', 'YAML saved:'),
     'busy': ('Une partie est déjà en cours dans cette fenêtre.', 'A game is already running from this window.'),
@@ -376,7 +400,11 @@ def generate(players: Path, out: Path, log) -> tuple:
     return zips[-1], sorted(out.glob('*' + PATCH_SUFFIX)), next(out.glob('*.archipelago'))
 
 
-def fetch_patch(address: str, slot: str, password: str = '', log=print) -> Path:
+class Unreachable(RuntimeError):
+    """The server did not answer, or another game is now on that address (archipelago.gg room ports change)."""
+
+
+def fetch_patch(address: str, slot: str, password: str = '', log=print, expect_seed=None) -> Path:
     """Download this slot's patch from the AP server (world.py puts it in slot_data as 'nuz_patch') and
     rebuild the .apnuzleafgreen with the static base patches shipped in this apworld. Cached per seed+slot,
     so the same ROM (and the same Nuz save profile) is used on every reconnect."""
@@ -389,6 +417,8 @@ def fetch_patch(address: str, slot: str, password: str = '', log=print) -> Path:
         try:
             with connect(url, max_size=None, open_timeout=10, close_timeout=2) as ws:
                 seed = next(p for p in json.loads(ws.recv(timeout=20)) if p.get('cmd') == 'RoomInfo')['seed_name']
+                if expect_seed and seed != expect_seed:
+                    raise Unreachable(f'another game is on {addr} now (seed {seed}, expected {expect_seed})')
                 dest = user_dir('nuz_play', 'seeds', f'{seed}_{slot}{PATCH_SUFFIX}')
                 if dest.exists():
                     log(f'patch already downloaded: {dest.name}'); return dest
@@ -420,7 +450,115 @@ def fetch_patch(address: str, slot: str, password: str = '', log=print) -> Path:
             raise
         except Exception as e:  # wrong scheme (wss on a plain server), unreachable, timeout
             errors.append(f'{url}: {type(e).__name__}: {e}')
-    raise RuntimeError('could not reach the server\n' + '\n'.join(errors))
+    raise Unreachable('could not reach the server\n' + '\n'.join(errors))
+
+
+def patch_seed(patch: Path, slot: str):
+    """Seed name of a patch downloaded by fetch_patch (<seed>_<slot>.apnuzleafgreen), else None."""
+    tail = f'_{slot}{PATCH_SUFFIX}'
+    return patch.name[:-len(tail)] if patch.name.endswith(tail) else None
+
+
+# ----------------------------------------------------------------------------------- archipelago.gg rooms (C261)
+# A room link (https://archipelago.gg/room/<id>) is better than its address: a room sleeps after a while
+# without players and may get another port when it wakes. Opening the room page wakes it (WebHost
+# host_room() sets last_activity, the autolauncher then starts the server), and /api/room_status/<id> gives
+# its port (last_port).
+import re as _re
+ROOM_LINK = _re.compile(r'^\s*(https?://)?([A-Za-z0-9.-]+(?::\d+)?)/room/([A-Za-z0-9_-]{22})/?\s*$')
+
+
+def room_link(text: str):
+    """(base url, room id) for a room link, else None."""
+    m = ROOM_LINK.match(text or '')
+    return ((m.group(1) or 'https://') + m.group(2), m.group(3)) if m else None
+
+
+def _http_get(url: str, timeout=15) -> bytes:
+    import urllib.request
+    req = urllib.request.Request(url, headers={'User-Agent': 'PokemonNuz-launcher'})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(2_000_000)
+
+
+def room_address(link, log=print, wake=True, get=_http_get) -> str:
+    """Wake the room (open its page) and return host:port from its status, or raise Unreachable."""
+    base, rid = link
+    try:
+        if wake: get(f'{base}/room/{rid}'); log('room page opened (wakes the room up)')
+        status = json.loads(get(f'{base}/api/room_status/{rid}'))
+    except Exception as e:
+        raise Unreachable(f'room {rid}: {type(e).__name__}: {e}')
+    port = status.get('last_port')
+    if not isinstance(port, int) or port <= 0:
+        raise Unreachable(f'room {rid} has no port yet')
+    return f'{base.split("://", 1)[1].rsplit(":", 1)[0]}:{port}'
+
+
+def connect_game(address: str, slot: str, password: str = '', log=print, expect_seed=None, timeout=150,
+                 fetch=None, get=_http_get) -> tuple:
+    """(server address, patch). With a room link: wake the room and retry until its server answers."""
+    fetch = fetch or fetch_patch
+    link = room_link(address)
+    if not link:
+        addr = address.strip()
+        return addr, fetch(addr, slot, password, log, expect_seed=expect_seed)
+    deadline, woke = time.time() + timeout, 0.0
+    while True:
+        wake = time.time() - woke > 30
+        if wake: woke = time.time()
+        try:
+            addr = room_address(link, log, wake=wake, get=get)
+            return addr, fetch(addr, slot, password, log, expect_seed=expect_seed)
+        except Unreachable as e:
+            if time.time() > deadline: raise
+            log(f'waiting for the room to wake up… ({str(e).splitlines()[0][:80]})')
+            time.sleep(3)
+
+
+# ----------------------------------------------------------------------------------- recent games (C261)
+# <Archipelago>/nuz_play/games.json, newest first. kind: solo (local hidden server), host (server on this PC),
+# join (address or room link). Solo/host keep their multidata: the server reloads its .apsave next to it.
+MAX_GAMES = 30
+
+
+def games_file() -> Path:
+    return user_dir('nuz_play', 'games.json')
+
+
+def load_games(path=None) -> list:
+    try:
+        games = json.loads((path or games_file()).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return []
+    ok = lambda g: (g['kind'] == 'host' or Path(g.get('patch') or '').is_file()) and \
+                   (g['kind'] == 'join' or Path(g.get('multidata') or '').is_file())
+    return [g for g in games if isinstance(g, dict) and g.get('kind') in ('solo', 'host', 'join') and ok(g)]
+
+
+def record_game(entry: dict, path=None) -> dict:
+    """Add or refresh a game (same kind + patch + room/address = same game) and return it."""
+    path = path or games_file()
+    entry = {k: (str(v) if isinstance(v, Path) else v) for k, v in entry.items() if v is not None and v != '' and v is not False}
+    same = lambda g: (g.get('kind'), g.get('patch'), g.get('room') or g.get('address')) == \
+                     (entry.get('kind'), entry.get('patch'), entry.get('room') or entry.get('address'))
+    games = load_games(path)
+    old = next((g for g in games if same(g)), None)
+    games = [g for g in games if g is not old]
+    entry['id'] = (old or {}).get('id') or entry.get('id') or hashlib.sha1(repr(sorted(entry.items())).encode()).hexdigest()[:8]
+    entry['when'] = time.strftime('%Y-%m-%d %H:%M')
+    games.insert(0, entry)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix('.tmp'); tmp.write_text(json.dumps(games[:MAX_GAMES], indent=1), encoding='utf-8'); tmp.replace(path)
+    return entry
+
+
+def port_free(port) -> bool:
+    try:
+        with socket.socket() as s:
+            s.bind(('0.0.0.0', int(port))); return True
+    except (OSError, ValueError, TypeError):
+        return False
 
 
 def patch_rom(patch: Path) -> Path:
@@ -447,8 +585,10 @@ class Session:
 
     def start_server(self, multidata: Path, port: int, visible=False):
         cmd = [ap_exe('ArchipelagoServer'), '--port', str(port), str(multidata)]
+        # Hidden server: stdin is a pipe so stop() can send /exit, which saves the game state (.apsave).
+        # Killing it lost everything since its last periodic save (C261: found by the resume test).
         self.server = subprocess.Popen(cmd, cwd=ap_dir(), creationflags=0 if visible else NO_WINDOW,
-                                       stdin=None if visible else subprocess.DEVNULL,
+                                       stdin=None if visible else subprocess.PIPE,
                                        stdout=None if visible else subprocess.DEVNULL, stderr=None if visible else subprocess.DEVNULL)
 
     def play(self, rom: Path, biz: Path, address: str, password: str = '', client=True):
@@ -504,7 +644,12 @@ class Session:
     def stop(self, keep_client=False):
         if self.tracker and not keep_client and self.tracker.poll() is None: self.tracker.terminate()
         if self.client and not keep_client and self.client.poll() is None: self.client.terminate()
-        if self.server and self.server.poll() is None: self.server.terminate()
+        if self.server and self.server.poll() is None:
+            try:
+                self.server.stdin.write(b'/exit\n'); self.server.stdin.flush(); self.server.wait(20)
+            except Exception:   # visible server (no pipe), or it did not stop
+                pass
+            if self.server.poll() is None: self.server.terminate()
 
 
 def save_session_logs(launcher_out: str, started: float):
@@ -538,6 +683,32 @@ def resolve_bizhawk(cfg: dict, explicit=None):
     return None
 
 
+def join_entry(typed: str, address: str, patch: Path, slot: str, password: str) -> dict:
+    return {'kind': 'join', 'slot': slot, 'patch': patch, 'address': address, 'password': bool(password),
+            'room': typed.strip() if room_link(typed) else None, 'seed': patch_seed(Path(patch), slot)}
+
+
+def resume_server(s, g: dict, log, visible=None) -> tuple:
+    """Solo/host: restart the local server on the same game (it reloads its .apsave). (address, patch)."""
+    if g['kind'] == 'join':
+        return None, None
+    port = g.get('port')
+    if not port_free(port):
+        if g['kind'] == 'host': raise RuntimeError(f'port {port} is already in use (is the server still open?)')
+        port = free_port()
+    s.start_server(Path(g['multidata']), port, visible=g['kind'] == 'host' if visible is None else visible)
+    log(f'server restarted on port {port}')
+    record_game(dict(g, port=port))
+    return f'localhost:{port}', Path(g['patch']) if g.get('patch') else None
+
+
+def resume_join(g: dict, target: str, password: str = '', log=print, **kw) -> tuple:
+    """Joined game: (address, patch). A patch downloaded by slot name is checked against the server's seed
+    (a room's old port may now host another game); a patch file the player was given is reused as is."""
+    fetch = kw.pop('fetch', None) or (None if g.get('seed') else (lambda addr, slot, pw, lg, expect_seed=None: Path(g['patch'])))
+    return connect_game(target, g['slot'], password, log, expect_seed=g.get('seed'), fetch=fetch, **kw)
+
+
 # ----------------------------------------------------------------------------------- command line
 def run_cli(argv) -> int:
     import argparse
@@ -546,6 +717,7 @@ def run_cli(argv) -> int:
     g.add_argument('--solo'); g.add_argument('--host', nargs='?', const='', help='folder of received YAML files (optional with --player)')
     g.add_argument('--join', help='patch file, or omit with --slot')
     g.add_argument('--slot', help='join by slot name: the patch is downloaded from the server')
+    g.add_argument('--resume', help="'last' or a game id from <Archipelago>/nuz_play/games.json")
     a.add_argument('--connect', default=''); a.add_argument('--password', default='')
     a.add_argument('--local-server', type=int, default=0); a.add_argument('--bizhawk')
     a.add_argument('--poptracker', help="poptracker.exe, 'install' (download it if needed) or 'none' (default: the GUI's saved choice)")
@@ -560,7 +732,19 @@ def run_cli(argv) -> int:
     work.mkdir(parents=True, exist_ok=True)
     biz = resolve_bizhawk(cfg, args.bizhawk) if args.host is None else None
     s = Session(log)
-    if args.solo or args.host is not None:
+    if args.resume:
+        games = load_games()
+        g = games[0] if games and args.resume == 'last' else next((x for x in games if x['id'] == args.resume), None)
+        if not g: log(f'no game to resume: {args.resume}'); return 2
+        log(f"resume {g['kind']} game {g['id']} ({g.get('slot', '')})")
+        address, patch = resume_server(s, g, log, visible=False)
+        if g['kind'] == 'host':
+            if args.wait: s.server.wait()
+            return 0
+        if g['kind'] == 'join':
+            address, patch = resume_join(g, args.connect or g.get('room') or g['address'], args.password, log)
+            record_game(dict(g, address=address, patch=patch))
+    elif args.solo or args.host is not None:
         players = work / 'players'
         rows = [(None, None, Path(args.solo))] if args.solo else [(None, None, y) for y in sorted(Path(args.host).glob('*.y*ml'))] if args.host else []
         for spec in args.player:
@@ -574,16 +758,22 @@ def run_cli(argv) -> int:
         if args.host is not None:
             if args.local_server:
                 s.start_server(multidata, args.local_server); log(f'server on port {args.local_server}')
+                record_game({'kind': 'host', 'multidata': multidata, 'port': args.local_server,
+                             'players': [patch_slot(p) for p in patches]})
                 if args.wait:
                     s.server.wait()
             print('ZIP', z); return 0
         port = args.local_server or free_port()
         s.start_server(multidata, port); log(f'local server on port {port}')
         address, patch = f'localhost:{port}', patches[0]
+        record_game({'kind': 'solo', 'slot': patch_slot(patch), 'patch': patch, 'multidata': multidata, 'port': port})
     elif args.slot:
-        address = args.connect; patch = fetch_patch(address, args.slot, args.password, log)
+        address, patch = connect_game(args.connect, args.slot, args.password, log)
+        record_game(join_entry(args.connect, address, patch, args.slot, args.password))
     else:
         address, patch = args.connect, Path(args.join)
+        record_game(join_entry(args.connect, address, patch, patch_slot(patch), args.password))
+    log(f'server address: {address}')
     rom = patch_rom(patch); log(f'rom: {rom}')
     if biz is None or not (biz / 'EmuHawk.exe').exists():
         log('BizHawk folder unknown (use --bizhawk)'); s.stop(); return 2
@@ -813,6 +1003,7 @@ def run_gui(patch_file=None) -> int:
                 error('gen_failed', str(e)); log(''); return
             s = Session(log); port = free_port()
             log(L('server')); s.start_server(multidata, port)
+            record_game({'kind': 'solo', 'slot': patch_slot(patches[0]), 'patch': patches[0], 'multidata': multidata, 'port': port})
             launch(patches[0], f'localhost:{port}', session=s)
         options_form(L('solo'), go, L('start'))
 
@@ -908,6 +1099,7 @@ def run_gui(patch_file=None) -> int:
         else:
             port = 38281
             s = Session(log); s.start_server(multidata, port, visible=True)
+            record_game({'kind': 'host', 'multidata': multidata, 'port': port, 'players': [patch_slot(p) for p in patches]})
             try:
                 ip = socket.gethostbyname(socket.gethostname())
             except OSError:
@@ -924,15 +1116,92 @@ def run_gui(patch_file=None) -> int:
             if not slot: return
         pw = simpledialog.askstring(L('join'), L('password'), parent=root) or ''
         cfg['address'] = addr; save_config(cfg)
+        server = addr.strip()
         if slot:
-            log(L('downloading'))
+            log(L('waking') if room_link(addr) else L('downloading'))
             try:
-                patch_file = wait_bg(lambda: fetch_patch(addr, slot.strip(), pw, log))
+                server, patch_file = wait_bg(lambda: connect_game(addr, slot.strip(), pw, log))
             except Exception as e:
+                if room_link(addr): error('unreachable', str(e)[-600:]); log(''); return
                 if not messagebox.askyesno(L('title'), L('download_failed') + '\n\n' + str(e)[-800:], parent=root): log(''); return
                 patch_file = filedialog.askopenfilename(parent=root, title=L('pick_patch'), filetypes=[("Pokémon Nuz'", '*' + PATCH_SUFFIX)])
                 if not patch_file: log(''); return
-        launch(Path(patch_file), addr.strip(), pw)
+        elif room_link(addr):
+            log(L('waking'))
+            try: server = wait_bg(lambda: connect_game(addr, patch_slot(Path(patch_file)), pw, log)[0])
+            except Exception as e: error('unreachable', str(e)[-600:]); log(''); return
+        record_game(join_entry(addr, server, Path(patch_file), slot.strip() if slot else patch_slot(Path(patch_file)), pw))
+        launch(Path(patch_file), server, pw)
+
+    def do_resume():
+        if busy(): return
+        games = load_games()
+        if not games: info('no_games'); return
+        fr = cfg.get('lang') == 'fr'
+        w = tk.Toplevel(root); w.title(L('resume')); w.transient(root); w.grab_set()
+        f = ttk.Frame(w, padding=12); f.pack(fill='both', expand=True)
+        ttk.Label(f, text=L('resume'), font=('Segoe UI', 11, 'bold')).pack(anchor='w', pady=(0, 6))
+        cols = ('when', 'kind', 'player', 'game')
+        tree = ttk.Treeview(f, columns=cols, show='headings', height=min(10, max(4, len(games))), selectmode='browse')
+        for c, width in zip(cols, (120, 130, 120, 260)):
+            tree.heading(c, text=L('col_' + c)); tree.column(c, width=width)
+        for g in games:
+            where = g.get('room') or g.get('address') or Path(g.get('multidata', '')).stem
+            who = g.get('slot') or ', '.join(g.get('players', []))
+            tree.insert('', 'end', values=(g.get('when', ''), L('kind_' + g['kind']), who, where))
+        tree.pack(fill='both', expand=True)
+        tree.selection_set(tree.get_children()[0])
+        picked = {}
+
+        def go(*_):
+            sel = tree.selection()
+            if sel: picked['g'] = games[tree.index(sel[0])]; w.destroy()
+
+        def forget():
+            sel = tree.selection()
+            if not sel: return
+            g = games.pop(tree.index(sel[0])); tree.delete(sel[0])
+            path = games_file(); kept = [x for x in load_games(path) if x.get('id') != g.get('id')]
+            path.write_text(json.dumps(kept, indent=1), encoding='utf-8')
+        tree.bind('<Double-1>', go)
+        b = ttk.Frame(f); b.pack(fill='x', pady=(8, 0))
+        ttk.Button(b, text=L('forget'), command=forget).pack(side='left')
+        ttk.Button(b, text=L('resume_btn'), command=go).pack(side='right')
+        ttk.Button(b, text=L('cancel'), command=w.destroy).pack(side='right', padx=6)
+        if os.environ.get('NUZ_PLAY_GUI_SELFTEST'): return w
+        root.wait_window(w)
+        g = picked.get('g')
+        if g: resume(g)
+
+    def resume(g):
+        s = Session(log)
+        if g['kind'] in ('solo', 'host'):
+            log(L('server'))
+            try: address, patch = resume_server(s, g, log)
+            except Exception as e: error('launch_failed', str(e)); log(''); return
+            if g['kind'] == 'host':
+                state['host_server'] = s
+                try: ip = socket.gethostbyname(socket.gethostname())
+                except OSError: ip = '<IP>'
+                info('host_local_steps', addr=f"{ip}:{g['port']}", port=g['port']); log(''); return
+            launch(patch, address, session=s); return
+        target = g.get('room') or g.get('address')
+        pw = ''
+        if g.get('password'):
+            pw = simpledialog.askstring(L('resume'), L('password'), parent=root) or ''
+        while True:
+            log(L('waking') if room_link(target) else L('downloading'))
+            try:
+                address, patch = wait_bg(lambda: resume_join(g, target, pw, log))
+                break
+            except Unreachable as e:
+                error('unreachable', str(e)[-400:])
+                target = simpledialog.askstring(L('resume'), L('resume_address'), initialvalue=target, parent=root)
+                if not target: log(''); return
+            except Exception as e:
+                error('launch_failed', str(e)[-800:]); log(''); return
+        record_game(dict(g, address=address, patch=patch, room=target.strip() if room_link(target) else g.get('room')))
+        launch(patch, address, pw)
 
     def set_bizhawk():
         d = filedialog.askdirectory(title=L('pick_bizhawk'), parent=root)
@@ -948,7 +1217,7 @@ def run_gui(patch_file=None) -> int:
         root.title(L('title'))
         f = ttk.Frame(root, padding=16); f.pack(fill='both', expand=True)
         ttk.Label(f, text="Pokémon Nuz'", font=('Segoe UI', 18, 'bold')).pack(anchor='w')
-        for key, cmd in (('solo', do_solo), ('host', do_host), ('join', do_join), ('yaml', do_yaml)):
+        for key, cmd in (('resume', do_resume), ('solo', do_solo), ('host', do_host), ('join', do_join), ('yaml', do_yaml)):
             row = ttk.Frame(f); row.pack(fill='x', pady=4)
             ttk.Button(row, text=L(key), width=22, command=cmd).pack(side='left')
             ttk.Label(row, text=L(key + '_d'), wraplength=360).pack(side='left', padx=10)
@@ -985,6 +1254,9 @@ def run_gui(patch_file=None) -> int:
                     ('Chima', None, Path('chima.yaml'), 'YAML: chima.yaml')])
                 form.update(); time.sleep(0.3)
                 _capture_window(form, os.path.join(selftest, f'host_{lang}.bmp')); form.destroy()
+                if load_games():
+                    form = do_resume(); form.update(); time.sleep(0.3)
+                    _capture_window(form, os.path.join(selftest, f'resume_{lang}.bmp')); form.destroy()
             root.destroy()
         root.after(500, shoot)
     root.mainloop()
