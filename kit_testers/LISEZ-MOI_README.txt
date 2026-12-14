@@ -11,7 +11,10 @@ Il vous faut : Archipelago 0.6.8, BizHawk 2.11.1 (Windows) et votre ROM Pokémon
    (Clic droit sur la carte > « Add shortcut on desktop » pour un raccourci sur le bureau.)
 3. Choisissez :
    - Jouer en solo : choisissez des réglages recommandés (modifiables), le jeu se lance tout seul.
-   - Rejoindre une partie : l'adresse envoyée par l'hôte + votre nom de joueur. C'est tout.
+   - Rejoindre une partie : l'adresse ou le lien de la salle envoyé par l'hôte + votre nom de joueur.
+     Le lien d'une salle archipelago.gg (https://archipelago.gg/room/...) la réveille si elle dort.
+   - Reprendre une partie : rouvre une partie récente (solo, rejointe ou hébergée sur ce PC) là où
+     vous l'avez laissée, avec son serveur, votre sauvegarde et le tracker. Choisissez CONTINUER en jeu.
    - Créer mon YAML : pour envoyer vos options à l'hôte d'une partie à plusieurs.
    - Héberger une partie : entrez le nom de chaque joueur et choisissez ses réglages (recommandés ou
      personnalisés) : les joueurs n'ont rien à vous envoyer. Vous pouvez aussi ajouter les YAML reçus.
@@ -40,7 +43,10 @@ You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon Leaf
    (Right-click the card > "Add shortcut on desktop" for a desktop shortcut.)
 3. Pick:
    - Play solo: pick recommended settings (you can change them), the game starts by itself.
-   - Join a game: the address the host sent + your player name. That's all.
+   - Join a game: the address or room link the host sent + your player name. An archipelago.gg room
+     link (https://archipelago.gg/room/...) wakes the room up if it went to sleep.
+   - Resume a game: reopens a recent game (solo, joined or hosted on this PC) where you left it, with
+     its server, your save and the tracker. Pick CONTINUE in the game.
    - Make my YAML: to send your options to the host of a multiplayer game.
    - Host a game: enter each player's name and pick their settings (recommended or custom): players
      send you nothing. You can also add YAML files players sent. Host on archipelago.gg (recommended)

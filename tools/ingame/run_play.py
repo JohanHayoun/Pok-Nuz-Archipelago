@@ -6,6 +6,12 @@ Runs `ArchipelagoLauncher.exe "Pokemon Nuz'" --solo <yaml> --bizhawk <dir>` from
 (the real Solo path: generate, hidden local server, patch, embedded Nuz launcher kit, BizHawk client)
 with NUZ_PLAY_TEST_WRAPPER so the scenario tools/ingame/play/solo.lua drives the game.
 Map data comes from the most recent env/ingame run (maps do not depend on the seed).
+
+--flow resume (C261): solo game played to Viridian and saved, then the launcher's --resume last restarts the
+  same local server game (.apsave) and ROM: same save, progress reloaded, player reconnected.
+--flow room (C261): a fake archipelago.gg (room page + /api/room_status) whose AP server starts only when the
+  room page is opened ("wakes"), on another port each time. Join by room link, play, save, the room sleeps
+  (server stopped), then --resume last wakes it and reconnects on the new port.
 """
 import argparse, os, subprocess, sys, time
 from pathlib import Path
@@ -18,18 +24,85 @@ AP, BIZ = ENV / 'Archipelago-0.6.8', ENV / 'BizHawk-2.11.1'
 sys.path.insert(0, str(HERE))
 from run_ingame import write_yaml  # noqa: E402
 
+def run_resume_flows():
+    """Two launcher runs: play + save, then --resume last. Returns the exit code."""
+    import json, threading, uuid, base64
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+    base = [str(AP / 'ArchipelagoLauncher.exe'), "Pokemon Nuz'", '--', '--bizhawk', str(BIZ), '--poptracker', 'none']
+    room = {'server': None, 'port': 0, 'wakes': 0}
+    rows = []
+    if args.flow == 'resume':
+        first = ['--solo', str(yaml), '--work', str(work / 'session')]
+    else:
+        # The host generates the game (no server): its multidata is the "uploaded" room of the fake site.
+        r = subprocess.run(base[:3] + ['--host', str(yaml.parent), '--player', 'Friend=recommended', '--work', str(work / 'host')],
+                           cwd=AP, capture_output=True, text=True, timeout=600)
+        multidata = next((work / 'host' / 'out').glob('*.archipelago'))
+        rid = base64.urlsafe_b64encode(uuid.uuid4().bytes).rstrip(b'=').decode()
+
+        class Site(BaseHTTPRequestHandler):
+            def log_message(self, *a): pass
+            def do_GET(self):
+                if self.path == f'/room/{rid}':
+                    if room['server'] is None or room['server'].poll() is not None:   # asleep: wake up on another port
+                        room['wakes'] += 1; room['port'] = 38300 + room['wakes']
+                        room['server'] = subprocess.Popen([str(AP / 'ArchipelagoServer.exe'), '--port', str(room['port']), str(multidata)],
+                                                          cwd=AP, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL,
+                                                          stderr=subprocess.DEVNULL, creationflags=0x08000000)
+                    body = b'<html>room</html>'
+                elif self.path == f'/api/room_status/{rid}':
+                    body = json.dumps({'last_port': room['port'], 'players': [['Tester', "Pokemon Nuz'"]]}).encode()
+                else:
+                    self.send_response(404); self.end_headers(); return
+                self.send_response(200); self.end_headers(); self.wfile.write(body)
+        site = ThreadingHTTPServer(('127.0.0.1', 0), Site)
+        threading.Thread(target=site.serve_forever, daemon=True).start()
+        link = f'http://127.0.0.1:{site.server_address[1]}/room/{rid}'
+        first = ['--slot', 'Tester', '--connect', link, '--work', str(work / 'join')]
+    try:
+        for phase, extra, scen, out in ((1, first, 'save_then_resume.lua', 'results'), (2, ['--resume', 'last'], 'resume.lua', 'results2')):
+            if phase == 2 and room['server']:   # the room goes to sleep (archipelago.gg saves and stops its server)
+                room['server'].stdin.write(b'/exit\n'); room['server'].stdin.flush(); room['server'].wait(30); time.sleep(2)
+            (work / out).mkdir(exist_ok=True)
+            penv = dict(env, NUZ_TEST_SCENARIO=str(HERE / 'play' / scen), NUZ_TEST_OUT=str(work / out))
+            with open(work / f'launcher{phase}.log', 'w', encoding='utf-8') as lg:
+                try:
+                    code = subprocess.run(base + extra, cwd=AP, env=penv, stdout=lg, stderr=subprocess.STDOUT, timeout=args.timeout).returncode
+                except subprocess.TimeoutExpired:
+                    code = 'timeout'
+            res = work / out / 'results.tsv'
+            got = [l.split('\t') for l in res.read_text(encoding='utf-8').splitlines()] if res.exists() else [['status', 'no results']]
+            rows.append(['PASS' if code == 0 and got[0][1] == 'done' else 'FAIL', f'phase {phase} launcher exit {code}, {got[0][1]}'])
+            rows += [[r[0], f'phase {phase}: {r[1]}'] + r[2:] for r in got[1:]]
+            time.sleep(5)
+        text = (work / 'launcher2.log').read_text(encoding='utf-8', errors='replace')
+        rows.append(['PASS' if 'resume ' in text else 'FAIL', 'phase 2 resumed the recorded game'])
+        if args.flow == 'room':
+            rows.append(['PASS' if room['wakes'] == 2 else 'FAIL', f'room woken by the launcher in both phases ({room["wakes"]} wakes)'])
+            rows.append(['PASS' if f'127.0.0.1:{room["port"]}' in text else 'FAIL', f'phase 2 found the new port {room["port"]}'])
+    finally:
+        if room['server']: subprocess.run(['taskkill', '/F', '/T', '/PID', str(room['server'].pid)], capture_output=True)
+    for r in rows: print(f'{r[0]}  {r[1]}' + (f'  ({r[2]})' if len(r) > 2 and r[2] else ''))
+    ok = all(r[0] == 'PASS' for r in rows)
+    print(f'PLAY {args.flow.upper()}: {"PASS" if ok else "FAIL"}  logs: {work}')
+    return 0 if ok else 1
+
+
 a = argparse.ArgumentParser(); a.add_argument('--frames', type=int, default=400000); a.add_argument('--timeout', type=int, default=900)
-a.add_argument('--flow', choices=('solo', 'hostjoin'), default='solo')
+a.add_argument('--flow', choices=('solo', 'hostjoin', 'resume', 'room'), default='solo')
 args = a.parse_args()
 work = ENV / 'ingame' / time.strftime(f'play_{args.flow}_%Y%m%d_%H%M%S'); (work / 'results').mkdir(parents=True)
 yaml = work / 'yamls' / 'tester.yaml'; yaml.parent.mkdir()
 write_yaml(yaml, {'nuzlocke_check_mode': 'enter_zone'})
 LAUNCHER = [str(AP / 'ArchipelagoLauncher.exe'), "Pokemon Nuz'", '--']
 mapdata = sorted(ENV.glob('ingame/*/mapdata.lua'), key=lambda p: p.stat().st_mtime)[-1]
+SCEN = {'solo': 'solo.lua', 'hostjoin': 'join.lua', 'resume': 'save_then_resume.lua', 'room': 'save_then_resume.lua'}
 env = dict(os.environ, NUZ_PLAY_TEST_WRAPPER=str(HERE / 'nuz_test_wrapper.lua'), NUZ_TEST_OUT=str(work / 'results'),
-           NUZ_TEST_SCENARIO=str(HERE / 'play' / ('solo.lua' if args.flow == 'solo' else 'join.lua')), NUZ_TEST_FRAME_LIMIT=str(args.frames),
+           NUZ_TEST_SCENARIO=str(HERE / 'play' / SCEN[args.flow]), NUZ_TEST_FRAME_LIMIT=str(args.frames),
            NUZ_TEST_MAPDATA=str(mapdata), NUZ_TEST_NAV=str(HERE / 'nav.lua'), NUZ_TEST_SERVER_LOG_DIR=str(AP / 'logs'))
 host = None
+if args.flow in ('resume', 'room'):
+    sys.exit(run_resume_flows())
 if args.flow == 'solo':
     cmd = LAUNCHER + ['--solo', str(yaml), '--bizhawk', str(BIZ), '--poptracker', 'install', '--work', str(work / 'session')]
 else:

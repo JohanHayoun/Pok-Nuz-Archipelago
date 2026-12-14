@@ -36,7 +36,7 @@ cd "D:\Apps\Beta LeafGreen\nuz"
 git checkout -b fix/my-change
 # edit kit/, apworld/, tracker_*/
 py -3 tools\build_pack.py --label C253        # -> dist\Nuz\ and dist\Nuz_Beta1_C253.zip
-py -3 tools\run_tests.py                       # 213 checks
+py -3 tools\run_tests.py                       # 241 checks
 ```
 
 Install the new APWorld in the test AP (the installer refuses to overwrite a different Nuz world, by design):
@@ -98,8 +98,9 @@ Generation sweep: `tools\gen_sweep.py` rolls every template option per seed (con
 10. **PopTracker opens by itself** (C258): the apworld carries both tracker packs (`pokemon_nuz/tracker/`); `play.py` starts PopTracker 0.36 with the pack in the launcher's language, `--ap-host/--ap-slot` = the same server and slot as the BizHawk client (slot read from the patch), for Solo, Join and the host's own game. poptracker.exe is found (saved choice, next to BizHawk/Archipelago, Downloads, Desktop) or asked once (No = never asked again; "PopTracker…" button to change). CLI: `--poptracker <exe>|none`. Tested: `run_play.py` checks PopTracker joins the server as the player and captures its window. The testers' zip no longer has separate tracker zips.
 11. **Shared BizHawk controls + PopTracker install** (C259): each game (ROM) has its own BizHawk profile, so a new seed started from BizHawk's own config and lost the player's bindings (user report). `launch_nuz.py` now keeps inputs, hotkeys and sound in `<profiles>/bizhawk_prefs.json`: applied to every game at launch, saved when BizHawk closes; the first time it takes them from the newest game whose controls differ from BizHawk's. The launcher's PopTracker question offers "Download and install it": the official 0.36.0 Windows zip from GitHub, checked against a pinned SHA-256, unpacked to `<Archipelago>/nuz_poptracker` (no admin). CLI `--poptracker install`. Tests: `tests/test_shared_prefs.py` (11, offline), real download once via `run_play.py`.
 12. **Turn-Over team panel in new games** (C260, user report): PopTracker's "Party by seniority" stayed on "Waiting for game data" until the game had been continued from a save once: the team heartbeat required the game's save status (`0x030052f0`) to be 1, and a new game keeps 0 even after saving. `candidate_tracker_heartbeat.py` accepts 0 and 1 (the value read guards the sample; other statuses refused). Verified in game with PopTracker; `tests/test_tracker_heartbeat.py` (7, fails on C259).
+13. **Resume a game + room links** (C261, user request): the launcher records each game in `<Archipelago>/nuz_play/games.json`; "Resume a game" (GUI) / `--resume last|<id>` (CLI) restarts the local server on the same game for solo / hosted-on-this-PC games, or reconnects a joined game (a downloaded patch is checked against the server's seed). Join accepts an archipelago.gg room link: opening the room page wakes a sleeping room and `/api/room_status` gives its (possibly new) port. Bug found on the way: hidden local servers were killed, losing their progress since the last periodic save; they now get `/exit` and save. Tests: `tests/test_resume.py` (28), `run_play.py --flow resume|room` (the room flow uses a fake archipelago.gg whose server starts on another port at each wake).
 
-Verified on Windows 11: 213/213 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
+Verified on Windows 11: 241/241 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
 Not yet exercised: PopTracker autotracking, long sessions, mid/late game and endgame in real play, real multiworld play.
 Bug report for the friend: `docs\RAPPORT_BUGS_2026-12-13.md`. Evidence: `env\evidence\`, `env\profiles_diag`, `env\profiles_fix9`, `env\diag\*.log`.
 Diagnostic logging build: branch `diag/save-bridge` (set `NUZ_DIAG_LOG=<file>`); never ship it.

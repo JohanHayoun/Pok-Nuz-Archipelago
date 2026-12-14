@@ -125,6 +125,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Tracker : « Équipe par ancienneté » vide dans une nouvelle partie (C260).** Avec Team Turn-Over, le panneau restait sur « En attente des données » tant que la partie n'avait pas été reprise par CONTINUER. Le client n'envoyait l'équipe que si le statut de sauvegarde du jeu (`0x030052f0`) valait 1 ; il vaut 0 dans une nouvelle partie, même après une sauvegarde, et ne passe à 1 qu'au chargement d'une sauvegarde au démarrage. Le niveau limite et l'objectif de zone n'étaient pas concernés. Correctif : `candidate_tracker_heartbeat.py` accepte 0 et 1 ; la valeur lue sert de garde à l'échantillon (aucun changement en cours de lecture), les autres statuts restent refusés. Lecture seule, aucune incidence sur le jeu ni les sauvegardes. Vérifié en jeu (nouvelle partie, PopTracker affiche l'équipe et « Le plus ancien ») ; test `tests/test_tracker_heartbeat.py` (échoue sur C259, passe sur C260).
 
+**Progression perdue côté serveur en solo (C261).** En solo, le lanceur fermait le serveur local caché en le tuant : le serveur ne sauvegardait que périodiquement, donc les checks et objets envoyés depuis sa dernière sauvegarde étaient perdus (constaté par le nouveau test de reprise : aucun fichier `.apsave` après une courte partie). Le serveur reçoit maintenant la commande `/exit`, qui sauvegarde avant de quitter. Ajouté en même temps : « Reprendre une partie » (parties récentes, serveur local relancé sur la même partie) et les liens de salle archipelago.gg, qui réveillent une salle endormie et retrouvent son nouveau port. Tests : `tests/test_resume.py`, `tools/ingame/run_play.py --flow resume|room`.
+
 ## Références
 
 | | SHA-256 |
