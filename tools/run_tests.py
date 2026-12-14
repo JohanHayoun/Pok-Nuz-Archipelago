@@ -49,6 +49,9 @@ def main():
     results.append(run('recommended settings (launcher presets)', [PY, str(T / 'test_presets.py'), str(PACK), str(AP)], 11, lambda s: s.count('PASS preset')))
     with tempfile.TemporaryDirectory() as d:
         results.append(run('tester play log + bug snapshot (C257 lua)', runner + [str(T / 'test_nuz_log.lua'), str(PACK / 'connector' / 'nuz_log.lua'), d], 22, total))
+    popzip = BASE / 'env' / 'downloads' / 'poptracker_0-36-0_win64.zip'   # official zip, kept locally (no network in tests)
+    if popzip.is_file(): results.append(run('shared BizHawk controls + PopTracker install (C259)', [PY, str(T / 'test_shared_prefs.py'), str(PACK), str(popzip)], 11, lambda s: s.count('PASS prefs')))
+    else: print('SKIP  C259 prefs/PopTracker: env/downloads/poptracker_0-36-0_win64.zip missing')
     results.append(run('generation regression (16 seeds)', [PY, str(T / 'test_generation.py'), str(PACK), str(AP)], 16, lambda s: s.count('PASS generation')))
     print(f"\nTOTAL {sum(n for _, n in results)} checks; {'ALL PASS' if all(ok for ok, _ in results) else 'FAILURES'}")
     sys.exit(0 if all(ok for ok, _ in results) else 1)

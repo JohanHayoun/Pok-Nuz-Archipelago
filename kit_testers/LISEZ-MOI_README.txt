@@ -18,9 +18,11 @@ Il vous faut : Archipelago 0.6.8, BizHawk 2.11.1 (Windows) et votre ROM Pokémon
      Hébergement sur archipelago.gg (recommandé) ou sur votre PC.
 La première fois : on vous demande le dossier de BizHawk et votre ROM, une seule fois.
 Toujours lancer le jeu par ce bouton (pas BizHawk directement) : il protège vos sauvegardes.
-Tracker (facultatif) : installez PopTracker 0.36 (poptracker.github.io). Au premier lancement, le
-bouton propose de l'ouvrir aussi : choisissez poptracker.exe. Ensuite il s'ouvre et se connecte tout
-seul à chaque partie, avec le tracker Nuz' dans votre langue (bouton « PopTracker… » pour changer).
+Tracker (facultatif) : au premier lancement, le bouton propose PopTracker. « Le télécharger et
+l'installer » le fait tout seul (7 Mo, version officielle vérifiée) ; si vous l'avez déjà, choisissez
+poptracker.exe. Ensuite il s'ouvre et se connecte tout seul à chaque partie, avec le tracker Nuz' dans
+votre langue (bouton « PopTracker… » pour changer).
+Vos touches et manettes BizHawk sont gardées d'une partie Nuz' à l'autre.
 
 UN BUG ? Appuyez sur F12 (clavier) ou maintenez L + R + Select une seconde, juste quand ça arrive.
 Le jeu enregistre une capture, l'état du jeu et votre sauvegarde (message « Bug saved » à l'écran).
@@ -45,9 +47,11 @@ You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon Leaf
      or on your PC.
 First time only: you are asked for the BizHawk folder and your ROM.
 Always start the game with this button (not BizHawk directly): it protects your saves.
-Tracker (optional): install PopTracker 0.36 (poptracker.github.io). The first time, the button offers
-to open it too: pick poptracker.exe. From then on it opens and connects by itself for every game, with
-the Nuz' tracker in your language (the "PopTracker…" button changes this).
+Tracker (optional): the first time, the button offers PopTracker. "Download and install it" does it for
+you (7 MB, verified official build); if you already have it, choose poptracker.exe. From then on it
+opens and connects by itself for every game, with the Nuz' tracker in your language (the "PopTracker…"
+button changes this).
+Your BizHawk keys and controller setup carry over from one Nuz' game to the next.
 
 FOUND A BUG? Press F12 (keyboard) or hold L + R + Select for one second, right when it happens.
 The game saves a screenshot, the game state and your save ("Bug saved" message on screen).
