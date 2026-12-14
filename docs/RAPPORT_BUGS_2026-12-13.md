@@ -119,6 +119,12 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 - `run_tests.py` / `run_lua_win.py` : vos bancs sous Windows, avec la `lua54.dll` de BizHawk.
 - Branche `diag/save-bridge` : journal opt-in des décisions du pont (`NUZ_DIAG_LOG`). Outil de diagnostic, à ne jamais distribuer.
 
+## Bugs constatés en jeu le 14 décembre — C259, C260
+
+**Touches et manette BizHawk perdues à chaque nouvelle partie (C259).** Chaque ROM a son propre profil BizHawk ; une nouvelle seed partait de la configuration de BizHawk et perdait les réglages faits pendant une autre partie. Le lanceur garde maintenant entrées, raccourcis et son dans `nuz_profiles/bizhawk_prefs.json`, appliqués à chaque partie et enregistrés à la fermeture de BizHawk. La première fois, ils sont repris de la partie la plus récente qui avait des réglages personnalisés. Test : `tests/test_shared_prefs.py`.
+
+**Tracker : « Équipe par ancienneté » vide dans une nouvelle partie (C260).** Avec Team Turn-Over, le panneau restait sur « En attente des données » tant que la partie n'avait pas été reprise par CONTINUER. Le client n'envoyait l'équipe que si le statut de sauvegarde du jeu (`0x030052f0`) valait 1 ; il vaut 0 dans une nouvelle partie, même après une sauvegarde, et ne passe à 1 qu'au chargement d'une sauvegarde au démarrage. Le niveau limite et l'objectif de zone n'étaient pas concernés. Correctif : `candidate_tracker_heartbeat.py` accepte 0 et 1 ; la valeur lue sert de garde à l'échantillon (aucun changement en cours de lecture), les autres statuts restent refusés. Lecture seule, aucune incidence sur le jeu ni les sauvegardes. Vérifié en jeu (nouvelle partie, PopTracker affiche l'équipe et « Le plus ancien ») ; test `tests/test_tracker_heartbeat.py` (échoue sur C259, passe sur C260).
+
 ## Références
 
 | | SHA-256 |
