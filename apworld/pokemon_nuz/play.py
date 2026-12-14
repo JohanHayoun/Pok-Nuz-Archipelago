@@ -10,7 +10,7 @@ Runs inside Archipelago's own Python (no separate install). Flows:
 Command line (also used by the automated tests), after the component name:
   --solo <yaml>  |  --host [<yaml dir>] [--player NAME=PRESET ...] [--local-server PORT]
   |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr>
-  [--bizhawk <dir>] [--lang fr|en] [--no-client] [--wait]
+  [--bizhawk <dir>] [--poptracker <exe>|none] [--lang fr|en] [--no-client] [--wait]
 The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in this apworld under
 kit/ and extracted to <Archipelago user dir>/nuz_kit/<hash>/ before use.
 """
@@ -34,6 +34,15 @@ T = {
     'yaml': ('Créer mon YAML', 'Make my YAML'),
     'yaml_d': ("Choisissez vos options et enregistrez le fichier à envoyer à l'hôte.", 'Choose your options and save the file to send to the host.'),
     'settings': ('Dossier BizHawk…', 'BizHawk folder…'),
+    'poptracker_btn': ('PopTracker…', 'PopTracker…'),
+    'ask_poptracker': ("Ouvrir aussi le tracker PopTracker ? Il montre la carte et vos checks, et se connecte tout seul.\n\n"
+                       "Oui : choisissez poptracker.exe (PopTracker 0.36, à télécharger sur poptracker.github.io).\n"
+                       "Non : le jeu se lance sans tracker (modifiable avec le bouton PopTracker…).",
+                       "Also open the PopTracker map tracker? It shows the map and your checks, and connects by itself.\n\n"
+                       "Yes: pick poptracker.exe (PopTracker 0.36, from poptracker.github.io).\n"
+                       "No: the game starts without a tracker (change it with the PopTracker… button)."),
+    'pick_poptracker': ('Choisissez poptracker.exe', 'Choose poptracker.exe'),
+    'poptracker_off': ('PopTracker désactivé.', 'PopTracker turned off.'),
     'lang': ('English', 'Français'),
     'name': ('Nom du joueur', 'Player name'),
     'start': ('Lancer', 'Start'),
@@ -280,6 +289,47 @@ def extract_kit() -> Path:
     return dest
 
 
+def tracker_pack(lang: str):
+    """The PopTracker pack embedded in this apworld (build_pack.py), copied to the user dir when it changed."""
+    name = f'pokemon-nuz-{"fr" if lang == "fr" else "en"}.zip'
+    try:
+        data = pkgutil.get_data(__package__, 'tracker/' + name)
+    except OSError:
+        return None
+    dest = user_dir('nuz_tracker', name)
+    if not dest.exists() or dest.stat().st_size != len(data) or dest.read_bytes() != data:
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        tmp = dest.with_suffix('.tmp'); tmp.write_bytes(data); os.replace(tmp, dest)
+    return dest
+
+
+def find_poptracker(cfg: dict):
+    """poptracker.exe: the saved choice ('' = the player said no), else a quick look in usual places."""
+    if 'poptracker' in cfg:
+        p = cfg['poptracker']
+        return Path(p) if p and Path(p).is_file() else None
+    exe = 'poptracker.exe' if os.name == 'nt' else 'poptracker'
+    roots = [ap_dir().parent, Path.home() / 'Downloads', Path.home() / 'Desktop']
+    if cfg.get('bizhawk'): roots.insert(0, Path(cfg['bizhawk']).parent)
+    for root in roots:
+        for pattern in (exe, '*/' + exe, '*/*/' + exe):
+            try:
+                hit = next((h for h in root.glob(pattern) if h.is_file()), None)
+            except OSError:
+                hit = None
+            if hit: return hit
+    return None
+
+
+def patch_slot(patch: Path) -> str:
+    """The slot (player) name written in a patch file."""
+    try:
+        with zipfile.ZipFile(patch) as z:
+            return json.loads(z.read('archipelago.json')).get('player_name', '')
+    except (OSError, KeyError, ValueError, zipfile.BadZipFile):
+        return ''
+
+
 def generate(players: Path, out: Path, log) -> tuple:
     out.mkdir(parents=True, exist_ok=True)
     r = subprocess.run([ap_exe('ArchipelagoGenerate'), '--player_files_path', str(players), '--outputpath', str(out)],
@@ -360,6 +410,7 @@ class Session:
 
     def __init__(self, log):
         self.log, self.server, self.client, self.thread, self.result = log, None, None, None, None
+        self.tracker = None
 
     def start_server(self, multidata: Path, port: int, visible=False):
         cmd = [ap_exe('ArchipelagoServer'), '--port', str(port), str(multidata)]
@@ -403,10 +454,22 @@ class Session:
             if password: cmd += ['--password', password]
             self.client = subprocess.Popen(cmd, cwd=ap_dir())
 
+    def start_tracker(self, exe: Path, lang: str, address: str, slot: str, password: str = ''):
+        """PopTracker with the Nuz pack in the player's language, auto-connected to the same game and slot."""
+        pack = tracker_pack(lang)
+        if not pack or not slot: self.log(f'PopTracker not started (pack {pack}, slot {slot!r})'); return
+        cmd = [str(exe), '--pack-variant', 'standard', '--ap-host', address, '--ap-slot', slot]
+        if password: cmd += ['--ap-password', password]
+        try:
+            self.tracker = subprocess.Popen(cmd + [str(pack)], cwd=exe.parent)
+        except OSError as e:
+            self.log(f'PopTracker failed to start: {e}')
+
     def running(self):
         return self.thread is not None and self.thread.is_alive()
 
     def stop(self, keep_client=False):
+        if self.tracker and not keep_client and self.tracker.poll() is None: self.tracker.terminate()
         if self.client and not keep_client and self.client.poll() is None: self.client.terminate()
         if self.server and self.server.poll() is None: self.server.terminate()
 
@@ -452,6 +515,7 @@ def run_cli(argv) -> int:
     g.add_argument('--slot', help='join by slot name: the patch is downloaded from the server')
     a.add_argument('--connect', default=''); a.add_argument('--password', default='')
     a.add_argument('--local-server', type=int, default=0); a.add_argument('--bizhawk')
+    a.add_argument('--poptracker', help="poptracker.exe, or 'none' (default: the GUI's saved choice)")
     a.add_argument('--no-client', action='store_true'); a.add_argument('--lang', default='en')
     a.add_argument('--work'); a.add_argument('--wait', action='store_true', help='keep a local server alive after BizHawk exits')
     a.add_argument('--player', action='append', default=[], metavar='NAME=PRESET',
@@ -491,6 +555,8 @@ def run_cli(argv) -> int:
     if biz is None or not (biz / 'EmuHawk.exe').exists():
         log('BizHawk folder unknown (use --bizhawk)'); s.stop(); return 2
     s.play(rom, biz, address, args.password, client=not args.no_client)
+    pop = None if args.poptracker == 'none' else Path(args.poptracker) if args.poptracker else find_poptracker(cfg)
+    if pop and not args.no_client: s.start_tracker(pop, args.lang, address, patch_slot(patch), args.password)
     while s.running(): time.sleep(0.5)
     code, out = s.result
     log('launcher exit %s\n%s' % (code, out.strip()[-2000:]))
@@ -574,6 +640,20 @@ def run_gui(patch_file=None) -> int:
         if not bizhawk_ready(biz, lambda key: info(key)): return None
         return biz
 
+    def need_poptracker():
+        """Found or saved PopTracker; asked once if neither (the answer is kept)."""
+        if 'poptracker' not in cfg:
+            found = find_poptracker(cfg)
+            if found: cfg['poptracker'] = str(found); save_config(cfg)
+            elif messagebox.askyesno(L('title'), L('ask_poptracker'), parent=root): set_poptracker(); return find_poptracker(cfg)
+            else: cfg['poptracker'] = ''; save_config(cfg)
+        return find_poptracker(cfg)
+
+    def set_poptracker():
+        f = filedialog.askopenfilename(title=L('pick_poptracker'), parent=root, filetypes=[('PopTracker', 'poptracker.exe'), ('*', '*')])
+        cfg['poptracker'] = f if f and Path(f).is_file() else ''; save_config(cfg)
+        log(cfg['poptracker'] or L('poptracker_off'))
+
     def busy():
         s = state['session']
         if s and s.running(): error('busy'); return True
@@ -588,8 +668,10 @@ def run_gui(patch_file=None) -> int:
             rom = patch_rom(patch)        # may show Archipelago's own ROM picker: main thread
         except Exception as e:
             s.stop(); error('patch_failed', str(e)); log(''); return
+        pop = need_poptracker()           # asked once, before BizHawk opens
         log(L('starting'))
         s.play(rom, biz, address, password)
+        if pop: s.start_tracker(pop, cfg.get('lang', 'en'), address, patch_slot(patch), password)
         state['session'] = s
         log(L('playing'))
 
@@ -825,6 +907,7 @@ def run_gui(patch_file=None) -> int:
         ttk.Label(f, text=L('rom_note'), wraplength=520, foreground='#555').pack(anchor='w', pady=(10, 0))
         bottom = ttk.Frame(f); bottom.pack(fill='x', pady=(10, 0))
         ttk.Button(bottom, text=L('settings'), command=set_bizhawk).pack(side='left')
+        ttk.Button(bottom, text=L('poptracker_btn'), command=set_poptracker).pack(side='left', padx=6)
         ttk.Button(bottom, text=L('lang'), command=toggle_lang).pack(side='right')
         ttk.Label(f, textvariable=status, wraplength=520).pack(anchor='w', pady=(8, 0))
 

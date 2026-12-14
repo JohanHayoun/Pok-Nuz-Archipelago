@@ -13,6 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ENV = HERE.parents[2] / 'env'
 AP, BIZ = ENV / 'Archipelago-0.6.8', ENV / 'BizHawk-2.11.1'
+POP = ENV / 'PopTracker-0.36.0' / 'poptracker' / 'poptracker.exe'   # play.py starts it, auto-connected
 sys.path.insert(0, str(HERE))
 from run_ingame import write_yaml  # noqa: E402
 
@@ -29,7 +30,7 @@ env = dict(os.environ, NUZ_PLAY_TEST_WRAPPER=str(HERE / 'nuz_test_wrapper.lua'),
            NUZ_TEST_MAPDATA=str(mapdata), NUZ_TEST_NAV=str(HERE / 'nav.lua'), NUZ_TEST_SERVER_LOG_DIR=str(AP / 'logs'))
 host = None
 if args.flow == 'solo':
-    cmd = LAUNCHER + ['--solo', str(yaml), '--bizhawk', str(BIZ), '--work', str(work / 'session')]
+    cmd = LAUNCHER + ['--solo', str(yaml), '--bizhawk', str(BIZ), '--poptracker', str(POP), '--work', str(work / 'session')]
 else:
     # Host = Tester's YAML file (test pins) + a player "Friend" added by name with the Recommended preset (no YAML).
     port = 38291
@@ -45,16 +46,40 @@ else:
         sys.exit('host server did not start; see ' + str(work / 'host.log'))
     env['NUZ_TEST_SERVER_LOG'] = str(next(iter(new)))
     # Join by slot name only: the patch is downloaded from the host's server (no file sent by the host).
-    cmd = LAUNCHER + ['--slot', 'Tester', '--connect', f'localhost:{port}', '--bizhawk', str(BIZ), '--work', str(work / 'join')]
+    cmd = LAUNCHER + ['--slot', 'Tester', '--connect', f'localhost:{port}', '--bizhawk', str(BIZ), '--poptracker', str(POP),
+                      '--work', str(work / 'join')]
+started = time.time()
+# Screenshots of the PopTracker window every 8 s while the game runs (results/poptracker_*.png).
+import threading
+from stall_hunt import shoot_windows
+done = threading.Event()
+def watch_tracker():
+    k = 0
+    while not done.wait(8):
+        out = subprocess.run(['powershell', '-NoProfile', '-Command', '(Get-Process poptracker -ErrorAction SilentlyContinue).Id'],
+                             capture_output=True, text=True).stdout
+        pids = [int(x) for x in out.split()]
+        if pids:
+            k += 1; d = work / 'results' / f'poptracker_{k:02d}'; d.mkdir(exist_ok=True)
+            try: shoot_windows(pids, d)
+            except Exception as e: print('capture failed:', e)
+threading.Thread(target=watch_tracker, daemon=True).start()
 with open(work / 'launcher.log', 'w', encoding='utf-8') as log:
     try:
         code = subprocess.run(cmd, cwd=AP, env=env, stdout=log, stderr=subprocess.STDOUT, timeout=args.timeout).returncode
     except subprocess.TimeoutExpired:
         code = 'timeout'
+done.set()
 if host:
     subprocess.run(['taskkill', '/F', '/T', '/PID', str(host.pid)], capture_output=True)
 res = work / 'results' / 'results.tsv'
 rows = [l.split('\t') for l in res.read_text(encoding='utf-8').splitlines()] if res.exists() else [['status', 'no results']]
+# PopTracker (started by play.py with the embedded pack) joined the server as a tracker for the player's slot.
+import re
+server_logs = [f for f in (AP / 'logs').glob('Server_*.txt') if f.stat().st_mtime >= started - 120]
+joins = [l for f in server_logs for l in f.read_text(encoding='utf-8', errors='replace').splitlines()
+         if re.search(r"Tester \(Team #1\).*has joined.*'PopTracker'", l)]
+rows.append(['PASS' if joins else 'FAIL', 'PopTracker connected to the server as Tester', joins[0][-90:] if joins else ''])
 for r in rows[1:]: print(f'{r[0]}  {r[1]}' + (f'  ({r[2]})' if len(r) > 2 and r[2] else ''))
 ok = code == 0 and rows[0][1] == 'done' and len(rows) > 1 and all(r[0] == 'PASS' for r in rows[1:])
 print(f'PLAY {args.flow.upper()}: {"PASS" if ok else "FAIL"} (launcher exit {code}, {rows[0][1]})  logs: {work}')
