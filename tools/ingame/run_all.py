@@ -10,7 +10,10 @@ import subprocess, sys, time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-names = sys.argv[1:] or sorted(p.stem for p in (HERE / 'scenarios').glob('*.lua') if p.stem != 'common')
+def head(p): return p.read_text(encoding='utf-8').splitlines()[:3]
+scen = list((HERE / 'scenarios').glob('*.lua'))
+second = {l.split('then:', 1)[1].strip() for p in scen for l in head(p) if l.startswith('-- then:')}   # phase 2 only
+names = sys.argv[1:] or sorted(p.stem for p in scen if p.stem != 'common' and p.stem not in second)
 results = []
 for name in names:
     t = time.time()

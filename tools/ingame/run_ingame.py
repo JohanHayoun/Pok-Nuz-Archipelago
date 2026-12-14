@@ -14,6 +14,8 @@ Prints PASS/FAIL per check; exit 0 only if every check passed.
 
 Scenarios: tools/ingame/scenarios/<name>.lua. First line may pin options:
   -- options: game_mode=nuzlocke_connected nuzlocke_item_randomization=pokemon_uniquement
+A line '-- then: <other scenario>' adds a second phase: after BizHawk closes, the launcher is started again on
+the same ROM and profile (the game must resume from the save) with that scenario; results in results_<other>/.
 Requests from the scenario (T.request) are server console commands, e.g. "/send Tester Potion".
 """
 import argparse, json, os, re, shutil, subprocess, sys, threading, time, zipfile
@@ -113,6 +115,8 @@ def main():
     pins = dict(kv.split('=', 1) for kv in first.split('options:', 1)[1].split()) if 'options:' in first else {}
     pins.update(dict(kv.split('=', 1) for kv in args.set))
     if 'connected' in first.split('options:', 1)[0]: args.connected = True
+    for l in scen.read_text(encoding='utf-8').splitlines()[:3]:   # '-- frames: N' = a longer scenario's default
+        if l.startswith('-- frames:') and '--frames' not in sys.argv: args.frames = int(l.split(':', 1)[1])
     work = Path(args.work) if args.work else ENV / 'ingame' / f'{args.scenario}_{time.strftime("%Y%m%d_%H%M%S")}'
     work.mkdir(parents=True)
     print('work', work, flush=True)
@@ -146,27 +150,38 @@ def main():
             seen = len(lines); time.sleep(0.5)
     threading.Thread(target=relay, daemon=True).start()
 
-    env = dict(os.environ, NUZ_TEST_OUT=str(out), NUZ_TEST_SCENARIO=str(scen), NUZ_TEST_REQUESTS=str(requests),
-               NUZ_TEST_FRAME_LIMIT=str(args.frames),
-               NUZ_TEST_MAPDATA=str(work / 'mapdata.lua'), NUZ_TEST_NAV=str(HERE / 'nav.lua'),
-               NUZ_TEST_SERVER_LOG=str(work / 'server.log') if args.connected else '')
-    with open(work / 'launcher.log', 'w', encoding='utf-8') as lf:
-        launcher = subprocess.Popen([sys.executable, str(pack / 'launch_nuz.py'), str(rom), '--bizhawk', str(BIZ),
-                                     '--config-source', str(work / 'config_source.ini'), '--profiles', str(work / 'profiles')],
-                                    env=env, stdout=lf, stderr=subprocess.STDOUT)
-        try:
-            launcher.wait(args.timeout)
-        except subprocess.TimeoutExpired:
-            sh(['taskkill', '/F', '/IM', 'EmuHawk.exe']); launcher.wait(30)
-            print('TIMEOUT: BizHawk killed after', args.timeout, 's')
+    phases = [(scen, out, 'launcher.log')]
+    then = next((l.split('then:', 1)[1].strip() for l in scen.read_text(encoding='utf-8').splitlines()[:3] if l.startswith('-- then:')), None)
+    if then:
+        phases.append((HERE / 'scenarios' / (then + '.lua'), work / f'results_{then}', f'launcher_{then}.log'))
+    status, checks = 'no results', []
+    for scen_path, out_dir, log_name in phases:
+        if scen_path != scen: time.sleep(5)   # let the first BizHawk and its save worker finish closing
+        out_dir.mkdir(exist_ok=True)
+        env = dict(os.environ, NUZ_TEST_OUT=str(out_dir), NUZ_TEST_SCENARIO=str(scen_path), NUZ_TEST_REQUESTS=str(requests),
+                   NUZ_TEST_FRAME_LIMIT=str(args.frames),
+                   NUZ_TEST_MAPDATA=str(work / 'mapdata.lua'), NUZ_TEST_NAV=str(HERE / 'nav.lua'),
+                   NUZ_TEST_SERVER_LOG=str(work / 'server.log') if args.connected else '',
+                   NUZ_LOG_ROOT=str(work / 'nuz_logs'))   # tester play log (kit nuz_log.lua), as play.py sets it
+        with open(work / log_name, 'w', encoding='utf-8') as lf:
+            launcher = subprocess.Popen([sys.executable, str(pack / 'launch_nuz.py'), str(rom), '--bizhawk', str(BIZ),
+                                         '--config-source', str(work / 'config_source.ini'), '--profiles', str(work / 'profiles')],
+                                        env=env, stdin=subprocess.DEVNULL, stdout=lf, stderr=subprocess.STDOUT)
+            try:
+                launcher.wait(args.timeout)
+            except subprocess.TimeoutExpired:
+                sh(['taskkill', '/F', '/IM', 'EmuHawk.exe']); launcher.wait(30)
+                print('TIMEOUT: BizHawk killed after', args.timeout, 's')
+        res = out_dir / 'results.tsv'
+        rows = [l.split('\t') for l in res.read_text(encoding='utf-8').splitlines()] if res.exists() else [['status', 'no results']]
+        status = rows[0][1]
+        prefix = '' if scen_path == scen else scen_path.stem + ': '
+        checks += [[r[0], prefix + r[1]] + r[2:] for r in rows[1:]]
+        if status != 'done': break
     stop.set()
     if client: client.kill()
     if server: server.stop()
 
-    res = out / 'results.tsv'
-    rows = [l.split('\t') for l in res.read_text(encoding='utf-8').splitlines()] if res.exists() else [['status', 'no results']]
-    status = rows[0][1]
-    checks = rows[1:]
     for r in checks: print(f'{r[0]}  {r[1]}' + (f'  ({r[2]})' if len(r) > 2 and r[2] else ''))
     ok = status == 'done' and checks and all(r[0] == 'PASS' for r in checks)
     print(f'SCENARIO {args.scenario}: {"PASS" if ok else "FAIL"} ({status}, {sum(r[0] == "PASS" for r in checks)}/{len(checks)} checks)  logs: {work}')
