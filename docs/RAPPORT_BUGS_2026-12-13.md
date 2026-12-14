@@ -127,6 +127,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Progression perdue côté serveur en solo (C261).** En solo, le lanceur fermait le serveur local caché en le tuant : le serveur ne sauvegardait que périodiquement, donc les checks et objets envoyés depuis sa dernière sauvegarde étaient perdus (constaté par le nouveau test de reprise : aucun fichier `.apsave` après une courte partie). Le serveur reçoit maintenant la commande `/exit`, qui sauvegarde avant de quitter. Ajouté en même temps : « Reprendre une partie » (parties récentes, serveur local relancé sur la même partie) et les liens de salle archipelago.gg, qui réveillent une salle endormie et retrouvent son nouveau port. Tests : `tests/test_resume.py`, `tools/ingame/run_play.py --flow resume|room`. Vérifié sur le vrai archipelago.gg : partie de test envoyée, rejointe par le lien de la salle, salle endormie (serveur arrêté par `/exit` du propriétaire), puis « Reprendre » l'a réveillée et le client s'est reconnecté.
 
+**Parties mélangées avec d'autres jeux (C264).** Héberger avec des YAML d'autres jeux fonctionne si leurs mondes sont installés (testé avec Hollow Knight). Deux corrections : la fenêtre de la salle ne plante plus quand aucun joueur n'est un joueur Nuz' ; quand les autres jeux sont trop petits pour accueillir les Pokémon d'un joueur Nuz' (règle par défaut « Objets non locaux » en partie à plusieurs, ex. ChecksFinder et ses 25 emplacements pour 43 Pokémon), le lanceur l'explique clairement au lieu d'afficher l'erreur brute. Test : `tests/test_presets.py`.
+
 ## Références
 
 | | SHA-256 |

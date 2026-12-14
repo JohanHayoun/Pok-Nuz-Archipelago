@@ -88,6 +88,13 @@ T = {
                       'BizHawk will open once to create its settings.\nClose it afterwards and the game will start.'),
     'generating': ('Génération de la partie…', 'Generating the game…'),
     'gen_failed': ('La génération a échoué :', 'Generation failed:'),
+    'gen_no_room': ("Les autres jeux de la partie n'ont pas assez de place pour les Pokémon de {name} : "
+                    "dans une partie à plusieurs, les {need} Pokémon d'un joueur Nuz' sont cachés dans les mondes des autres "
+                    "joueurs, qui n'ont que {have} emplacements libres.\n\n"
+                    "Ajoutez un joueur, ou utilisez des jeux plus grands (ou des réglages avec plus d'emplacements).",
+                    "The other games in this multiworld do not have enough room for {name}'s Pokémon: in a multiplayer "
+                    "game, a Nuz' player's {need} Pokémon are hidden in the other players' worlds, which only have {have} "
+                    "free locations.\n\nAdd a player, or use bigger games (or settings with more locations)."),
     'patching': ('Création de la ROM…', 'Building the ROM…'),
     'patch_failed': ('La création de la ROM a échoué :', 'Building the ROM failed:'),
     'server': ('Démarrage du serveur…', 'Starting the server…'),
@@ -241,6 +248,16 @@ def preset_values(key: str) -> dict:
 
 def matching_preset(values: dict):
     return next((p for p in PRESETS if all(values.get(k) == v for k, v in p[5].items())), None)
+
+
+def explain_generation_error(text: str, fr: bool):
+    """C264: a readable message for known generation failures, else None."""
+    import re
+    # Accents may arrive mangled (generator output decoded with the Windows code page): match around them.
+    m = re.search(r'Nuz: ([^\n:]+?): (\d+) r\S{1,3}compenses Pok\S{1,3}mon non locales, mais seulement (\d+) emplacements', text or '')
+    if m:
+        return T['gen_no_room'][0 if fr else 1].format(name=m.group(1), need=m.group(2), have=m.group(3))
+    return None
 
 
 def advanced_options():
@@ -838,7 +855,12 @@ def run_cli(argv) -> int:
             rows.append((n.strip(), preset_values(key or PRESETS[0][0]), None))
         if not rows: log('no players'); return 2
         write_players(players, rows)
-        z, patches, multidata = generate(players, work / 'out', log)
+        try:
+            z, patches, multidata = generate(players, work / 'out', log)
+        except RuntimeError as e:
+            nice = explain_generation_error(str(e), args.lang == 'fr')
+            if not nice: raise
+            log('generation failed: ' + nice); return 2
         log(f'patches: {[p.name for p in patches]}')
         if args.host is not None:
             if args.upload:
@@ -930,6 +952,12 @@ def run_gui(patch_file=None) -> int:
     def _try(fn):
         try: return True, fn()
         except Exception as e: return False, e
+
+    def gen_error(e):
+        nice = explain_generation_error(str(e), cfg.get('lang') == 'fr')
+        if nice: messagebox.showerror(L('title'), nice, parent=root)
+        else: error('gen_failed', str(e))
+        log('')
 
     def choose(title, labels):
         """Small dialog with one button per choice; returns the index, or None if closed."""
@@ -1173,7 +1201,7 @@ def run_gui(patch_file=None) -> int:
             try:
                 _, patches, multidata = wait_bg(lambda: generate(players, work / 'out', log))
             except Exception as e:
-                error('gen_failed', str(e)); log(''); return
+                gen_error(e); return
             s = Session(log); port = free_port()
             log(L('server')); s.start_server(multidata, port)
             record_game({'kind': 'solo', 'slot': patch_slot(patches[0]), 'patch': patches[0], 'multidata': multidata, 'port': port})
@@ -1262,7 +1290,7 @@ def run_gui(patch_file=None) -> int:
         try:
             z, patches, multidata = wait_bg(lambda: generate(players, work / 'out', log))
         except Exception as e:
-            error('gen_failed', str(e)); log(''); return
+            gen_error(e); return
         web = choose(L('host_how'), [L('host_web'), L('host_local')]) == 0
         if web:
             log(L('uploading'))
@@ -1333,12 +1361,13 @@ def run_gui(patch_file=None) -> int:
             root.clipboard_clear(); root.clipboard_append(link); copied.set(L('copied'))
         ttk.Button(row, text=L('copy'), command=copy).pack(side='left', padx=6)
         ttk.Label(f, textvariable=copied, foreground='#2a7a2a').pack(anchor='w')
-        play_row = ttk.Frame(f); play_row.pack(fill='x', pady=(10, 0))
-        ttk.Label(play_row, text=L('play_as')).pack(side='left')
-        me = tk.StringVar(value=cfg.get('name') if cfg.get('name') in players else players[0])
-        ttk.Combobox(play_row, textvariable=me, values=players, state='readonly', width=18).pack(side='left', padx=6)
         picked = {}
-        ttk.Button(play_row, text=L('play_now'), command=lambda: (picked.update(slot=me.get()), w.destroy())).pack(side='left')
+        if players:   # C264: a game hosted only for other games has no Nuz' player to play here
+            play_row = ttk.Frame(f); play_row.pack(fill='x', pady=(10, 0))
+            ttk.Label(play_row, text=L('play_as')).pack(side='left')
+            me = tk.StringVar(value=cfg.get('name') if cfg.get('name') in players else players[0])
+            ttk.Combobox(play_row, textvariable=me, values=players, state='readonly', width=18).pack(side='left', padx=6)
+            ttk.Button(play_row, text=L('play_now'), command=lambda: (picked.update(slot=me.get()), w.destroy())).pack(side='left')
         ttk.Button(f, text=L('close'), command=w.destroy).pack(anchor='e', pady=(12, 0))
         if selftest_shot:
             w.update(); time.sleep(0.3); _capture_window(w, selftest_shot); w.destroy(); return
@@ -1470,6 +1499,8 @@ def run_gui(patch_file=None) -> int:
                 _capture_window(form, os.path.join(selftest, f'host_{lang}.bmp')); form.destroy()
                 room_window('https://archipelago.gg/room/AbCdEfGhIjKlMnOpQrStUv', ['Ash', 'Misty'],
                             selftest_shot=os.path.join(selftest, f'room_{lang}.bmp'))
+                room_window('https://archipelago.gg/room/AbCdEfGhIjKlMnOpQrStUv', [],
+                            selftest_shot=os.path.join(selftest, f'room_other_games_{lang}.bmp'))
                 advanced_form(root, {'game_text_speed': 'fast'}, selftest_shot=os.path.join(selftest, f'advanced_{lang}.bmp'))
                 if load_games():
                     form = do_resume(); form.update(); time.sleep(0.3)
