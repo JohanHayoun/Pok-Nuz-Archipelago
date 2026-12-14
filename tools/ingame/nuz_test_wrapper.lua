@@ -6,6 +6,12 @@ local OUT = assert(os.getenv('NUZ_TEST_OUT'), 'NUZ_TEST_OUT missing')
 local SCENARIO = assert(os.getenv('NUZ_TEST_SCENARIO'), 'NUZ_TEST_SCENARIO missing')
 local REQUESTS = os.getenv('NUZ_TEST_REQUESTS')       -- file the runner watches (server commands)
 local FRAME_LIMIT = tonumber(os.getenv('NUZ_TEST_FRAME_LIMIT') or '200000')
+-- Tests run unthrottled and silent, also through the real launcher (whose profile keeps normal speed).
+-- AP waits use real time (T.until_real), so speed does not change what is tested.
+if os.getenv('NUZ_TEST_THROTTLE') ~= '1' then
+  pcall(emu.limitframerate, false)
+  pcall(client.SetSoundOn, false)
+end
 
 local log = assert(io.open(OUT .. '/scenario.log', 'w'))
 local results, frame, finished = {}, 0, false
@@ -67,7 +73,9 @@ end
 
 -- TEST ONLY: raise the plain (unencrypted) battle stats of every party Pokemon so scripted fights
 -- are not decided by RNG. Party struct: +0x56 HP, +0x58 maxHP, +0x5a atk, def, spe, spa, spd.
+-- Level-ups recalculate stats and undo this: T.strong makes nav.lua re-apply it after every battle.
 function T.make_strong()
+  T.strong = true
   for i = 0, T.party_count() - 1 do
     local b = T.PARTY + 100 * i
     for k = 0, 6 do memory.write_u16_le(b + 0x56 + 2 * k, 999, BUS) end
@@ -177,6 +185,10 @@ end)
 event.onframestart(function()
   if finished then return end
   frame = frame + 1
+  if frame % 120 == 0 then  -- heartbeat for stall_hunt.py: frame, real time, connector state
+    local hb = io.open(OUT .. '/heartbeat.txt', 'w')
+    if hb then hb:write(string.format('%d %.1f %s\n', frame, os.time(), tostring(T.overworld and T.overworld()))); hb:close() end
+  end
   if frame > FRAME_LIMIT then T.shot('zz_timeout'); T.check('scenario finished within frame limit', false, FRAME_LIMIT); T.finish('timeout'); return end
   if T.shot_every and frame % T.shot_every == 0 then client.screenshot(string.format('%s/t%07d.png', OUT, frame)) end
   if T.tracing and frame % T.tracing == 0 then

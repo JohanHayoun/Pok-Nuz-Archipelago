@@ -85,13 +85,42 @@ return function(T, M)
 
   -- Called when the overworld is interrupted (battle, whiteout text). Default: mash A until free.
   T.on_battle = T.on_battle or function()
-    T.log('interrupted by battle/text at ' .. T.where())
-    local start = T.frame()
+    -- Each turn plan starts with B presses (clear text, back out of any submenu; harmless in the action menu).
+    -- Wild battles alternate RUN with attacking, the attack rotating over move slots 1-4:
+    --   * only attacking can loop forever (Tackle vs a randomized Shedinja with Wonder Guard, until no PP);
+    --   * only running can loop forever (Arena Trap, Shadow Tag, Magnet Pull block escape).
+    -- Trainer battles (gBattleTypeFlags 0x08) cannot be fled: attack only, still rotating moves.
+    -- Action menu grid: FIGHT BAG / POKEMON RUN; move grid: 1 2 / 3 4. Up+Left resets either cursor to the top left.
+    T.wait(10)
+    local trainer = not T.overworld() and (T.u32(0x02022b60) & 0x08) ~= 0
+    T.log('interrupted by battle/text at ' .. T.where() .. (T.overworld() and '' or (trainer and ' (trainer battle)' or ' (wild battle)')))
+    local CLEAR = { 'B', 'B', 'B', 'B', 'B', 'B' }
+    local RUN = { 'Down', 'Right', 'A' }
+    local function fight(k)
+      local keys = { 'Up', 'Left', 'A', 'Up', 'Left' }
+      if k % 2 == 1 then keys[#keys + 1] = 'Right' end
+      if k >= 2 then keys[#keys + 1] = 'Down' end
+      keys[#keys + 1] = 'A'; return keys
+    end
+    local plans = {}
+    for k = 0, 3 do
+      if not trainer then plans[#plans + 1] = RUN end
+      plans[#plans + 1] = fight(k)
+    end
+    local n = 0
+    local function done() return T.overworld() and T.settled(30) end
     T.until_(function()
-      if (T.frame() - start) % 3000 == 2999 then T.shot(string.format('battle_%07d', T.frame())) end
-      return T.overworld() and T.settled(30)
-    end, 30000, 'A', 30)
+      if done() then return true end
+      if n > 0 and n % 10 == 0 then T.shot(string.format('battle_%07d', T.frame())) end  -- long battle: keep evidence
+      n = n + 1
+      local plan = plans[(n - 1) % #plans + 1]
+      for _, key in ipairs(CLEAR) do if T.overworld() then return false end; T.hold(key, 4); T.wait(16) end
+      for _, key in ipairs(plan) do if T.overworld() then return false end; T.hold(key, 4); T.wait(10) end
+      T.wait(60)
+      return false
+    end, 30000)
     T.clear_text('B')
+    if T.strong then T.make_strong() end  -- a level-up in that battle recalculated the stats
   end
   -- Called when a step fails (script, NPC, dialog). Default: tap B to close text.
   T.on_stuck = T.on_stuck or function(tries, why) if why == 'locked' then T.press('B', 20) else T.wait(20) end end
