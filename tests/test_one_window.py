@@ -48,9 +48,11 @@ def main():
         'client': subprocess.Popen([sys.executable, '-c', FAKE, 'Archipelago BizHawk Client', '700x400+60+600', '#a84']),
     }
     try:
-        deadline = time.time() + 20
-        while time.time() < deadline and not all(ow.find_window(p.pid) for p in procs.values()):
+        deadline = time.time() + 60   # a busy PC (full test run) can take a while to start three Tk programs
+        while time.time() < deadline and not (all(ow.find_window(p.pid) for p in procs.values())
+                                              and ow.find_window(procs['game'].pid, r'^Lua Console', owned=True)):
             time.sleep(0.2)
+        time.sleep(0.5)
         game0 = ow.find_window(procs['game'].pid, r' - BizHawk$')
         style0 = ow.user32.GetWindowLongPtrW(game0, ow.GWL_STYLE); rect0 = ow.window_rect(game0)
         lua0 = ow.find_window(procs['game'].pid, r'^Lua Console', owned=True)
@@ -99,6 +101,11 @@ def main():
         ow.user32.SetWindowPos(game0, 0, 10, 10, 300, 200, ow.SWP_NOZORDER | ow.SWP_NOACTIVATE); pump(1)
         check('a window that moves itself is put back', near(ow.window_rect(game0), pane_rect('game')))
 
+        tw = d.panes['tracker'].winfo_width()
+        d.top.geometry('1300x760+120+80'); pump(1)
+        check('a wider window grows the game, the tracker keeps its width (no crop)',
+              abs(d.panes['tracker'].winfo_width() - tw) <= 2 and d.panes['tracker'].winfo_width() >= ow.TRACKER_MIN,
+              f"{tw} -> {d.panes['tracker'].winfo_width()}")
         d.swap(); pump(1)
         check('swap: tracker on the left of the game', ow.window_rect(attached['tracker'].hwnd)[0] < ow.window_rect(game0)[0])
 
@@ -121,7 +128,7 @@ def main():
               ow.user32.GetWindowLongPtrW(game0, ow.GWL_STYLE) == style0 and ow.window_rect(game0) == rect0
               and procs['game'].poll() is None)
         check('layout remembered (size, drawer, tracker side)',
-              saved.get('geometry', '').startswith('1000x700') and saved.get('drawer') is True and saved.get('tracker_left') is True,
+              saved.get('geometry', '').startswith('1300x760') and saved.get('tracker_w', 0) >= ow.TRACKER_MIN and saved.get('drawer') is True and saved.get('tracker_left') is True,
               str(saved))
         check('log lines for the play log', any('game attached' in l for l in logs) and any('tracker closed' in l for l in logs))
         root.destroy()
