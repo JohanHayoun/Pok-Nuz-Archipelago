@@ -36,7 +36,7 @@ cd "D:\Apps\Beta LeafGreen\nuz"
 git checkout -b fix/my-change
 # edit kit/, apworld/, tracker_*/
 py -3 tools\build_pack.py --label C253        # -> dist\Nuz\ and dist\Nuz_Beta1_C253.zip
-py -3 tools\run_tests.py                       # 162 checks
+py -3 tools\run_tests.py                       # 195 checks
 ```
 
 Install the new APWorld in the test AP (the installer refuses to overwrite a different Nuz world, by design):
@@ -94,8 +94,9 @@ Generation sweep: `tools\gen_sweep.py` rolls every template option per seed (con
 
 7. **One-button launcher for testers** (C254, `apworld/pokemon_nuz/play.py`): a "Pokemon Nuz'" card in the Archipelago Launcher, FR/EN, runs on Archipelago's own Python (no Python install). Solo (options form, local hidden server), Host (archipelago.gg upload or server on this PC), Join (**address + player name only**: the patch is carried in `slot_data["nuz_patch"]` and rebuilt with the apworld's base patches; same ROM bytes as the host's file), Make my YAML. The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in the apworld (`kit/`) by `build_pack.py`, which also writes `dist/Nuz_Testeurs_Testers_<label>.zip` (apworld + trackers + `kit_testers/LISEZ-MOI_README.txt`). Solo and host+join tested end to end through `ArchipelagoLauncher.exe` (`tools/ingame/run_play.py`); dialogs not clicked through by a human yet.
 8. **Recommended settings** (C255, `play.py` `PRESETS`): the options form starts with a preset picker (Recommended = Connected, Challenge, Team Turn-Over, progression items, level cap, Set, no battle items, random starters with similar stats; Challenge = Chima's strict setup; Relaxed; Pokémon only); every field stays editable and the picker shows "Custom" when they differ. Host window = one row per player: name + preset/custom settings (written as YAML by `write_players`) or a received YAML file; CLI `--host [dir] --player NAME=PRESET`. Check: `tests/test_presets.py` (11, in `run_tests.py`: every preset generates and reaches the spoiler).
+9. **Tester play log + bug snapshots** (C257, `kit/connector/nuz_log.lua`): launched through the testers' card, each play session gets `<Archipelago>/nuz_logs/<date>_<rom>/` with `events.txt` (places, battles with both teams and the result, catches, faints, level-ups, badges, AP connector and save-bridge lines), `launcher.txt` and the session's Archipelago logs (`ap_*.txt`). **F12** or **L + R + Select held 1 s** saves a bug snapshot in `bugs/`: screenshot, savestate, both save files, an info file with place, team and the last 400 events. Read only, guarded (any error turns the logger off). The 30 newest sessions are kept, plus any with a bug snapshot. Read a log with map names: `py -3 tools\read_play_log.py <session folder> [--bugs]`. The in-game test scenario `journey` now reaches the Boulder Badge and restarts from the save.
 
-Verified on Windows 11: 162/162 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
+Verified on Windows 11: 195/195 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
 Not yet exercised: PopTracker autotracking, long sessions, mid/late game and endgame in real play, real multiworld play.
 Bug report for the friend: `docs\RAPPORT_BUGS_2026-12-13.md`. Evidence: `env\evidence\`, `env\profiles_diag`, `env\profiles_fix9`, `env\diag\*.log`.
 Diagnostic logging build: branch `diag/save-bridge` (set `NUZ_DIAG_LOG=<file>`); never ship it.

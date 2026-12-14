@@ -20,6 +20,12 @@ La première fois : on vous demande le dossier de BizHawk et votre ROM, une seul
 Toujours lancer le jeu par ce bouton (pas BizHawk directement) : il protège vos sauvegardes.
 Tracker (facultatif) : mettre pokemon-nuz-fr.zip dans le dossier packs de PopTracker 0.36.
 
+UN BUG ? Appuyez sur F12 (clavier) ou maintenez L + R + Select une seconde, juste quand ça arrive.
+Le jeu enregistre une capture, l'état du jeu et votre sauvegarde (message « Bug saved » à l'écran).
+Tout est dans le dossier nuz_logs du dossier d'Archipelago (un dossier par session de jeu, les bugs
+dans bugs). Envoyez-nous le dossier de la session (zippé) avec une phrase : ce qui s'est passé et
+ce que vous attendiez. Le journal events.txt note les lieux, combats, équipe et sauvegardes.
+
 ENGLISH
 -------
 You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon LeafGreen ROM
@@ -38,3 +44,9 @@ You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon Leaf
 First time only: you are asked for the BizHawk folder and your ROM.
 Always start the game with this button (not BizHawk directly): it protects your saves.
 Tracker (optional): put pokemon-nuz-en.zip in PopTracker 0.36's packs folder.
+
+FOUND A BUG? Press F12 (keyboard) or hold L + R + Select for one second, right when it happens.
+The game saves a screenshot, the game state and your save ("Bug saved" message on screen).
+Everything is in the nuz_logs folder of your Archipelago folder (one folder per play session, bugs
+in bugs). Send us the session folder (zipped) with one sentence: what happened and what you expected.
+The events.txt log records places, battles, team and saves.

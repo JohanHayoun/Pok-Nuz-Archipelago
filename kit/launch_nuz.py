@@ -1,5 +1,5 @@
 """C236 isolated launch candidate, not an installer or production release."""
-import argparse, hashlib, json, os, platform, subprocess, sys, time, uuid
+import argparse, hashlib, json, os, platform, shutil, subprocess, sys, time, uuid
 from save_worker import service
 from pathlib import Path
 
@@ -78,6 +78,21 @@ def prepare_config(template, profile):
         matches[0]['Path']=value
     return c
 
+# C257: optional tester play log. NUZ_LOG_ROOT (set by the apworld play launcher) gets one folder per play session
+# (events.txt written by connector/nuz_log.lua, bug snapshots in bugs/). Old sessions without bug reports are pruned.
+def open_session_log(rom, keep=30):
+    root=os.environ.get('NUZ_LOG_ROOT')
+    if not root:return None
+    try:
+        root=Path(root);root.mkdir(parents=True,exist_ok=True)
+        sessions=sorted((d for d in root.iterdir() if d.is_dir() and not d.is_symlink()),key=lambda d:d.name)
+        for d in sessions[:max(0,len(sessions)-keep)]:
+            if not any((d/'bugs').glob('*')):shutil.rmtree(d,ignore_errors=True)
+        d=root/(time.strftime('%Y-%m-%d_%H-%M-%S')+'_'+rom.stem);(d/'bugs').mkdir(parents=True,exist_ok=True)
+        return d
+    except OSError:
+        return None
+
 def main():
     p=argparse.ArgumentParser();p.add_argument('rom',type=Path);p.add_argument('--bizhawk',type=Path,required=True);p.add_argument('--config-source',type=Path,required=True);p.add_argument('--profiles',type=Path,required=True);p.add_argument('--mono',default='mono');p.add_argument('--gdi',action='store_true');a=p.parse_args()
     rom=a.rom.resolve(strict=True);biz=a.bizhawk.resolve(strict=True);root=a.profiles.resolve();digest=rom_identity(rom)
@@ -116,6 +131,8 @@ def main():
         status=profile/('start-'+uuid.uuid4().hex+'.status')
         env['NUZ_CONNECTOR_DIR']=str(script.parent);env['NUZ_START_STATUS']=str(status)
         env['NUZ_EXPECTED_SAVE_DIR']=str(save)
+        session_log=open_session_log(rom)
+        if session_log:env['NUZ_LOG_DIR']=str(session_log);print('NUZ LOG',session_log,flush=True)
         env['NUZ_EXPECTED_PRIMARY']=str(next(save.glob('*.SaveRAM'), ''))
         spool=profile/('worker-'+uuid.uuid4().hex);spool.mkdir(mode=0o700);env['NUZ_SAVE_SPOOL']=str(spool)
         if platform.system()=='Linux':
