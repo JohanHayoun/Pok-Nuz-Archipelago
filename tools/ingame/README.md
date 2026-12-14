@@ -46,3 +46,14 @@ Results, screenshots, logs and the generated seed go to `env\ingame\<scenario>_<
 - Waits for the AP client use real time (`until_real`): the emulator runs unthrottled.
 - Navigation does not surf, cut or use ledges backwards; scripts that need specific answers
   (yes/no) need explicit inputs in the scenario.
+
+## Battles, speed and stall hunting
+- `T.on_battle` (nav.lua) flees wild battles and attacks in trainer battles, alternating RUN with an attack that
+  rotates over move slots 1-4. Pure attacking loops forever on a randomized Shedinja (Wonder Guard); pure fleeing
+  loops forever on Arena Trap / Shadow Tag / Magnet Pull. After each battle `T.make_strong()` is re-applied
+  (a level-up recalculates stats and undoes it; that once made the bot lose and wake up at home).
+- The wrapper turns BizHawk's speed limit and sound off in every test, also through the real launcher
+  (`NUZ_TEST_THROTTLE=1` keeps normal speed). AP waits use real time, so speed does not change results.
+- `py -3 tools/ingame/stall_hunt.py [--runs N]` repeats host+join until a run stalls (heartbeat stopped, or the
+  scenario log idle for `--no-progress` s) and captures window screenshots, CPU, sockets and logs in `<work>/stall/`,
+  leaving the processes running.
