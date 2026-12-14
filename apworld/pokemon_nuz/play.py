@@ -151,11 +151,11 @@ _BASE = {'game_mode': 'nuzlocke_connected', 'nuzlocke_check_mode': 'zone_challen
          'nuzlocke_item_randomization': 'objets_de_progression_uniquement', 'nuzlocke_team_turnover': 'true',
          'nuzlocke_level_cap': 'true', 'nuzlocke_shiny_clause': 'true', 'nuzlocke_allow_duplicates': 'true',
          'nuzlocke_set_mode': 'true', 'nuzlocke_no_battle_items': 'true', 'wild_pokemon': 'match_base_stats',
-         'starters': 'vanilla', 'trainers': 'vanilla'}
+         'starters': 'match_base_stats', 'trainers': 'vanilla'}
 PRESETS = [
     ('recommended', "Recommandé (Nuz' classique)", "Recommended (classic Nuz')",
-     'Connecté, Challenge, Team Turn-Over, objets de progression, Level Cap, Set, sans objets en combat.',
-     'Connected, Challenge, Team Turn-Over, progression items, level cap, Set mode, no items in battle.', dict(_BASE)),
+     'Connecté, Challenge, Team Turn-Over, objets de progression, Level Cap, Set, sans objets en combat, starters aléatoires.',
+     'Connected, Challenge, Team Turn-Over, progression items, level cap, Set mode, no items in battle, random starters.', dict(_BASE)),
     ('challenge', 'Défi', 'Challenge',
      'Comme Recommandé, sans doublons, avec starters, sauvages et dresseurs aléatoires (sans légendaires).',
      'Like Recommended, no duplicates, random starters, wild and trainer Pokémon (no legendaries).',
@@ -165,7 +165,7 @@ PRESETS = [
      'Exploration (traverser la zone suffit), sans Turn-Over ni Level Cap, objets en combat autorisés.',
      'Exploration (crossing a zone is enough), no Turn-Over or level cap, items allowed in battle.',
      dict(_BASE, nuzlocke_check_mode='enter_zone', nuzlocke_team_turnover='false', nuzlocke_level_cap='false',
-          nuzlocke_set_mode='false', nuzlocke_no_battle_items='false')),
+          nuzlocke_set_mode='false', nuzlocke_no_battle_items='false', starters='vanilla')),
     ('pokemon_only', 'Pokémon uniquement', 'Pokémon only',
      'Comme Recommandé, mais seuls des Pokémon sont mélangés : les objets restent à leur place.',
      'Like Recommended, but only Pokémon are shuffled: items stay where they are.',
