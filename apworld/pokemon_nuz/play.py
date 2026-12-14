@@ -2,12 +2,14 @@
 
 Runs inside Archipelago's own Python (no separate install). Flows:
   Solo  : options form or YAML -> generate -> local hidden server -> patch -> Nuz launcher + client
-  Host  : several YAML -> generate -> archipelago.gg upload page or server on this PC
+  Host  : players = name + recommended settings (PRESETS) or a received YAML -> generate ->
+          archipelago.gg upload page or server on this PC
   Join  : patch file + address -> patch -> Nuz launcher + client
   YAML  : options form -> save a YAML to send to the host
 
 Command line (also used by the automated tests), after the component name:
-  --solo <yaml>  |  --host <yaml dir> [--local-server PORT]  |  --join <patch> --connect <addr>
+  --solo <yaml>  |  --host [<yaml dir>] [--player NAME=PRESET ...] [--local-server PORT]
+  |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr>
   [--bizhawk <dir>] [--lang fr|en] [--no-client] [--wait]
 The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in this apworld under
 kit/ and extracted to <Archipelago user dir>/nuz_kit/<hash>/ before use.
@@ -25,7 +27,8 @@ T = {
     'solo': ('Jouer en solo', 'Play solo'),
     'solo_d': ('Crée une partie pour vous seul et lance le jeu.', 'Creates a game just for you and starts it.'),
     'host': ('Héberger une partie', 'Host a game'),
-    'host_d': ('Rassemblez les YAML de tous les joueurs et créez la partie.', "Collect every player's YAML and create the game."),
+    'host_d': ('Entrez le nom des joueurs et choisissez leurs réglages (ou leurs YAML), puis créez la partie.',
+               "Enter the players' names and pick their settings (or use their YAML), then create the game."),
     'join': ('Rejoindre une partie', 'Join a game'),
     'join_d': ("Il suffit de l'adresse envoyée par l'hôte et de votre nom de joueur.", 'All you need is the address from the host and your player name.'),
     'yaml': ('Créer mon YAML', 'Make my YAML'),
@@ -50,7 +53,7 @@ T = {
     'playing': ('Bonne partie ! Fermez BizHawk pour terminer.', 'Have fun! Close BizHawk when you are done.'),
     'launch_failed': ('Le lancement a échoué :', 'Launch failed:'),
     'done': ('Partie terminée. Votre sauvegarde est conservée.', 'Session over. Your save is kept.'),
-    'pick_yamls': ('Choisissez les YAML de tous les joueurs (le vôtre compris)', "Choose every player's YAML (yours included)"),
+    'pick_yamls': ('Choisissez les YAML que des joueurs vous ont envoyés', 'Choose the YAML files players sent you'),
     'host_how': ('Comment héberger ?', 'How do you want to host?'),
     'host_web': ('Sur archipelago.gg (recommandé, rien à configurer)', 'On archipelago.gg (recommended, nothing to set up)'),
     'host_local': ('Sur ce PC (port à ouvrir sur la box, ou Tailscale/ZeroTier)', 'On this PC (open a port on your router, or use Tailscale/ZeroTier)'),
@@ -83,6 +86,24 @@ T = {
     'password': ('Mot de passe (facultatif)', 'Password (optional)'),
     'yaml_saved': ('YAML enregistré :', 'YAML saved:'),
     'busy': ('Une partie est déjà en cours dans cette fenêtre.', 'A game is already running from this window.'),
+    'preset': ('Réglages recommandés', 'Recommended settings'),
+    'custom': ('Personnalisés', 'Custom'),
+    'custom_edit': ('Personnalisés…', 'Custom…'),
+    'custom_d': ('Vos propres choix ci-dessous.', 'Your own choices below.'),
+    'players': ('Joueurs de la partie', 'Players in the game'),
+    'players_d': ("Ajoutez chaque joueur (vous compris) : son nom et ses réglages. Il rejoindra ensuite avec ce nom,\n"
+                  "sans rien vous envoyer. Si un joueur vous a envoyé son YAML, ajoutez plutôt le fichier.",
+                  "Add each player (yourself included): their name and their settings. They then join with that name,\n"
+                  "nothing to send you. If a player sent you their YAML, add the file instead."),
+    'col_name': ('Nom', 'Name'),
+    'col_settings': ('Réglages', 'Settings'),
+    'add_player': ('Ajouter', 'Add'),
+    'add_yamls': ('Ajouter des YAML…', 'Add YAML files…'),
+    'remove': ('Retirer', 'Remove'),
+    'create': ('Créer la partie', 'Create the game'),
+    'bad_name': ('Nom invalide ou déjà utilisé : {name}\n(16 caractères max : lettres, chiffres, espace, _ ou -)',
+                 'Invalid or already used name: {name}\n(16 characters max: letters, digits, space, _ or -)'),
+    'no_players': ('Ajoutez au moins un joueur.', 'Add at least one player.'),
     'rom_note': ("Si Archipelago demande la ROM, choisissez votre Pokémon Version Vert Feuille (USA/Europe, Rev 1).",
                  'If Archipelago asks for the ROM, choose your Pokémon LeafGreen (USA/Europe, Rev 1).'),
 }
@@ -100,7 +121,7 @@ OPTIONS = [
       ('pokemon_uniquement', 'Pokémon uniquement', 'Pokémon only'),
       ('complet', 'Tous les objets', 'All items')], 'objets_de_progression_uniquement'),
     ('nuzlocke_team_turnover', 'Team Turn-Over', 'Team Turn-Over',
-     [('false', 'Non', 'No'), ('true', 'Oui', 'Yes')], 'false'),
+     [('true', 'Oui', 'Yes'), ('false', 'Non', 'No')], 'true'),
     ('nuzlocke_level_cap', 'Level Cap', 'Level cap',
      [('true', 'Oui', 'Yes'), ('false', 'Non', 'No')], 'true'),
     ('nuzlocke_shiny_clause', 'Shiny Clause', 'Shiny clause',
@@ -114,10 +135,81 @@ OPTIONS = [
     ('wild_pokemon', 'Pokémon sauvages', 'Wild Pokémon',
      [('match_base_stats', 'Aléatoires (stats proches)', 'Random (similar stats)'),
       ('vanilla', 'Originaux', 'Original'),
+      ('completely_random_except_legendaries', 'Aléatoires (sans légendaires)', 'Random (no legendaries)'),
       ('completely_random', 'Complètement aléatoires', 'Completely random')], 'match_base_stats'),
     ('starters', 'Starters', 'Starters',
-     [('vanilla', 'Originaux', 'Original'), ('completely_random_except_legendaries', 'Aléatoires', 'Random')], 'vanilla'),
+     [('vanilla', 'Originaux', 'Original'), ('match_base_stats', 'Aléatoires (stats proches)', 'Random (similar stats)'),
+      ('completely_random_except_legendaries', 'Aléatoires (sans légendaires)', 'Random (no legendaries)')], 'vanilla'),
+    ('trainers', 'Pokémon des dresseurs', "Trainers' Pokémon",
+     [('vanilla', 'Originaux', 'Original'), ('match_base_stats', 'Aléatoires (stats proches)', 'Random (similar stats)'),
+      ('completely_random_except_legendaries', 'Aléatoires (sans légendaires)', 'Random (no legendaries)')], 'vanilla'),
 ]
+
+# Recommended settings: (key, name fr, name en, description fr, description en, values for every OPTIONS key).
+# The first one is the default. Tested by tools/run_tests.py (every preset must generate).
+_BASE = {'game_mode': 'nuzlocke_connected', 'nuzlocke_check_mode': 'zone_challenge',
+         'nuzlocke_item_randomization': 'objets_de_progression_uniquement', 'nuzlocke_team_turnover': 'true',
+         'nuzlocke_level_cap': 'true', 'nuzlocke_shiny_clause': 'true', 'nuzlocke_allow_duplicates': 'true',
+         'nuzlocke_set_mode': 'true', 'nuzlocke_no_battle_items': 'true', 'wild_pokemon': 'match_base_stats',
+         'starters': 'vanilla', 'trainers': 'vanilla'}
+PRESETS = [
+    ('recommended', "Recommandé (Nuz' classique)", "Recommended (classic Nuz')",
+     'Connecté, Challenge, Team Turn-Over, objets de progression, Level Cap, Set, sans objets en combat.',
+     'Connected, Challenge, Team Turn-Over, progression items, level cap, Set mode, no items in battle.', dict(_BASE)),
+    ('challenge', 'Défi', 'Challenge',
+     'Comme Recommandé, sans doublons, avec starters, sauvages et dresseurs aléatoires (sans légendaires).',
+     'Like Recommended, no duplicates, random starters, wild and trainer Pokémon (no legendaries).',
+     dict(_BASE, nuzlocke_allow_duplicates='false', wild_pokemon='completely_random_except_legendaries',
+          starters='completely_random_except_legendaries', trainers='completely_random_except_legendaries')),
+    ('relaxed', 'Détente', 'Relaxed',
+     'Exploration (traverser la zone suffit), sans Turn-Over ni Level Cap, objets en combat autorisés.',
+     'Exploration (crossing a zone is enough), no Turn-Over or level cap, items allowed in battle.',
+     dict(_BASE, nuzlocke_check_mode='enter_zone', nuzlocke_team_turnover='false', nuzlocke_level_cap='false',
+          nuzlocke_set_mode='false', nuzlocke_no_battle_items='false')),
+    ('pokemon_only', 'Pokémon uniquement', 'Pokémon only',
+     'Comme Recommandé, mais seuls des Pokémon sont mélangés : les objets restent à leur place.',
+     'Like Recommended, but only Pokémon are shuffled: items stay where they are.',
+     dict(_BASE, nuzlocke_item_randomization='pokemon_uniquement')),
+]
+
+
+def preset_values(key: str) -> dict:
+    return dict(next(p for p in PRESETS if p[0] == key)[5])
+
+
+def matching_preset(values: dict):
+    return next((p for p in PRESETS if all(values.get(k) == v for k, v in p[5].items())), None)
+
+
+def clean_name(name: str) -> str:
+    """Archipelago slot name as make_yaml writes it ('' when nothing usable is left)."""
+    return ''.join(c for c in name if c.isalnum() or c in ' _-').strip()[:16]
+
+
+def describe(values: dict, fr: bool) -> str:
+    """Short label for a settings choice: the preset name, or 'Custom: <what differs from Recommended>'."""
+    p = matching_preset(values)
+    if p: return p[1] if fr else p[2]
+    diffs = []
+    for key, lfr, len_, choices, _ in OPTIONS:
+        if values.get(key) != PRESETS[0][5].get(key):
+            c = next((c for c in choices if c[0] == values.get(key)), None)
+            diffs.append(f"{lfr if fr else len_}: {(c[1] if fr else c[2]) if c else values.get(key)}")
+    return ('Personnalisés' if fr else 'Custom') + (' — ' + ', '.join(diffs) if diffs else '')
+
+
+def write_players(players: Path, rows) -> None:
+    """rows: (name, values, None) for a preset/custom player, or (name, None, yaml_path) for a received YAML."""
+    players.mkdir(parents=True, exist_ok=True)
+    for i, (name, values, path) in enumerate(rows):
+        if path: shutil.copy2(path, players / f'{i:02d}_{Path(path).name}')
+        else: (players / f'{i:02d}_{clean_name(name)}.yaml').write_text(make_yaml(name, values), encoding='utf-8')
+
+
+def yaml_player_name(path: Path) -> str:
+    import re
+    m = re.search(r'^name:\s*["\']?([^"\'\n#]*?)["\']?\s*(#.*)?$', path.read_text(encoding='utf-8-sig', errors='replace'), re.M)
+    return m.group(1).strip() if m else path.stem
 
 
 # ----------------------------------------------------------------------------------- helpers
@@ -155,7 +247,7 @@ def save_config(cfg: dict) -> None:
 
 
 def make_yaml(name: str, values: dict) -> str:
-    safe = ''.join(c for c in name if c.isalnum() or c in ' _-').strip()[:16] or 'Player'
+    safe = clean_name(name) or 'Player'
     lines = [f'name: {safe}', f'game: "{GAME}"', f'"{GAME}":']
     lines += [f'  {k}: {v}' for k, v in values.items()]
     return '\n'.join(lines) + '\n'
@@ -335,26 +427,34 @@ def run_cli(argv) -> int:
     import argparse
     a = argparse.ArgumentParser(prog="Pokémon Nuz'")
     g = a.add_mutually_exclusive_group(required=True)
-    g.add_argument('--solo'); g.add_argument('--host'); g.add_argument('--join', help='patch file, or omit with --slot')
+    g.add_argument('--solo'); g.add_argument('--host', nargs='?', const='', help='folder of received YAML files (optional with --player)')
+    g.add_argument('--join', help='patch file, or omit with --slot')
     g.add_argument('--slot', help='join by slot name: the patch is downloaded from the server')
     a.add_argument('--connect', default=''); a.add_argument('--password', default='')
     a.add_argument('--local-server', type=int, default=0); a.add_argument('--bizhawk')
     a.add_argument('--no-client', action='store_true'); a.add_argument('--lang', default='en')
     a.add_argument('--work'); a.add_argument('--wait', action='store_true', help='keep a local server alive after BizHawk exits')
+    a.add_argument('--player', action='append', default=[], metavar='NAME=PRESET',
+                   help='host: add a player with recommended settings (' + ', '.join(p[0] for p in PRESETS) + ')')
     args = a.parse_args(argv)
     cfg = load_config()
     log = lambda m: print('[nuz-play]', m, flush=True)
     work = Path(args.work) if args.work else user_dir('nuz_play', time.strftime('%Y%m%d_%H%M%S'))
     work.mkdir(parents=True, exist_ok=True)
-    biz = resolve_bizhawk(cfg, args.bizhawk) if not args.host else None
+    biz = resolve_bizhawk(cfg, args.bizhawk) if args.host is None else None
     s = Session(log)
-    if args.solo or args.host:
-        players = work / 'players'; players.mkdir(exist_ok=True)
-        sources = [Path(args.solo)] if args.solo else sorted(Path(args.host).glob('*.y*ml'))
-        for y in sources: shutil.copy2(y, players / y.name)
+    if args.solo or args.host is not None:
+        players = work / 'players'
+        rows = [(None, None, Path(args.solo))] if args.solo else [(None, None, y) for y in sorted(Path(args.host).glob('*.y*ml'))] if args.host else []
+        for spec in args.player:
+            n, _, key = spec.partition('=')
+            if clean_name(n) != n.strip() or not n.strip(): log(f'bad player name: {n!r}'); return 2
+            rows.append((n.strip(), preset_values(key or PRESETS[0][0]), None))
+        if not rows: log('no players'); return 2
+        write_players(players, rows)
         z, patches, multidata = generate(players, work / 'out', log)
         log(f'patches: {[p.name for p in patches]}')
-        if args.host:
+        if args.host is not None:
             if args.local_server:
                 s.start_server(multidata, args.local_server); log(f'server on port {args.local_server}')
                 if args.wait:
@@ -481,42 +581,81 @@ def run_gui(patch_file=None) -> int:
             else: log(L('done'))
         root.after(1000, watch)
 
-    def options_form(title, on_ok, ok_label):
+    def options_form(title, on_ok, ok_label, ask_name=True, initial=None, allow_file=True):
+        """Name + recommended-settings picker + every option. on_ok(name, values, yaml_path_or_None)."""
+        fr = cfg.get('lang') == 'fr'
         w = tk.Toplevel(root); w.title(title); w.transient(root); w.grab_set()
         f = ttk.Frame(w, padding=12); f.pack(fill='both', expand=True)
-        ttk.Label(f, text=L('name')).grid(row=0, column=0, sticky='w', pady=3)
-        name = tk.StringVar(value=cfg.get('name', 'Player')); ttk.Entry(f, textvariable=name, width=24).grid(row=0, column=1, sticky='we')
+        row = 0
+        name = tk.StringVar(value=cfg.get('name', 'Player'))
+        if ask_name:
+            ttk.Label(f, text=L('name')).grid(row=row, column=0, sticky='w', pady=3)
+            ttk.Entry(f, textvariable=name, width=24).grid(row=row, column=1, sticky='we'); row += 1
+        preset_names = [p[1] if fr else p[2] for p in PRESETS]
+        ttk.Label(f, text=L('preset'), font=('Segoe UI', 9, 'bold')).grid(row=row, column=0, sticky='w', pady=(8, 3))
+        preset = tk.StringVar()
+        pbox = ttk.Combobox(f, textvariable=preset, values=preset_names, state='readonly', width=36)
+        pbox.grid(row=row, column=1, sticky='we', pady=(8, 3)); row += 1
+        desc = tk.StringVar()
+        ttk.Label(f, textvariable=desc, wraplength=420, foreground='#555').grid(row=row, column=0, columnspan=2, sticky='w', pady=(0, 6)); row += 1
+        ttk.Separator(f).grid(row=row, column=0, columnspan=2, sticky='we', pady=4); row += 1
+        start = dict(preset_values(PRESETS[0][0]))
+        start.update(initial if initial is not None else cfg.get('options', {}))
         chosen = {}
-        saved = cfg.get('options', {})
-        for i, (key, fr, en, choices, default) in enumerate(OPTIONS, start=1):
-            ttk.Label(f, text=fr if cfg['lang'] == 'fr' else en).grid(row=i, column=0, sticky='w', pady=3, padx=(0, 10))
-            labels = [c[1] if cfg['lang'] == 'fr' else c[2] for c in choices]
-            current = saved.get(key, default)
-            var = tk.StringVar(value=labels[[c[0] for c in choices].index(current)] if current in [c[0] for c in choices] else labels[0])
-            ttk.Combobox(f, textvariable=var, values=labels, state='readonly', width=36).grid(row=i, column=1, sticky='we')
-            chosen[key] = (var, choices, labels)
+        updating = {'on': False}
+
+        def values():
+            return {k: c[l.index(v.get())][0] for k, (v, c, l) in chosen.items()}
+
+        def refresh(*_):
+            if updating['on']: return
+            p = matching_preset(values())
+            preset.set((p[1] if fr else p[2]) if p else L('custom'))
+            desc.set((p[3] if fr else p[4]) if p else L('custom_d'))
+
+        def apply_preset(*_):
+            if preset.get() not in preset_names: return
+            vals = PRESETS[preset_names.index(preset.get())][5]
+            updating['on'] = True
+            for k, (v, c, l) in chosen.items():
+                if k in vals: v.set(l[[x[0] for x in c].index(vals[k])])
+            updating['on'] = False
+            refresh()
+        pbox.bind('<<ComboboxSelected>>', apply_preset)
+
+        for key, lfr, len_, choices, default in OPTIONS:
+            ttk.Label(f, text=lfr if fr else len_).grid(row=row, column=0, sticky='w', pady=3, padx=(0, 10))
+            labels = [c[1] if fr else c[2] for c in choices]
+            keys = [c[0] for c in choices]
+            current = start.get(key, default)
+            var = tk.StringVar(value=labels[keys.index(current)] if current in keys else labels[keys.index(default)])
+            ttk.Combobox(f, textvariable=var, values=labels, state='readonly', width=36).grid(row=row, column=1, sticky='we')
+            chosen[key] = (var, choices, labels); var.trace_add('write', refresh); row += 1
+        refresh()
 
         def ok():
-            values = {k: c[l.index(v.get())][0] for k, (v, c, l) in chosen.items()}
-            cfg['name'] = name.get(); cfg['options'] = values; save_config(cfg)
-            w.destroy(); on_ok(make_yaml(name.get(), values), None)
+            vals = values()
+            if ask_name:
+                cfg['name'] = name.get(); cfg['options'] = vals; save_config(cfg)
+            w.destroy(); on_ok(name.get(), vals, None)
 
         def use_file():
             p = filedialog.askopenfilename(parent=w, filetypes=[('YAML', '*.yaml *.yml')])
-            if p: w.destroy(); on_ok(None, Path(p))
-        b = ttk.Frame(f); b.grid(row=len(OPTIONS) + 1, column=0, columnspan=2, pady=(10, 0), sticky='e')
-        ttk.Button(b, text=L('use_yaml'), command=use_file).pack(side='left', padx=4)
+            if p: w.destroy(); on_ok(name.get(), None, Path(p))
+        b = ttk.Frame(f); b.grid(row=row, column=0, columnspan=2, pady=(10, 0), sticky='e')
+        if allow_file: ttk.Button(b, text=L('use_yaml'), command=use_file).pack(side='left', padx=4)
         ttk.Button(b, text=L('cancel'), command=w.destroy).pack(side='left', padx=4)
         ttk.Button(b, text=ok_label, command=ok).pack(side='left', padx=4)
+        return w
 
     def do_solo():
         if busy(): return
 
-        def go(text, path):
+        def go(name, values, path):
             work = user_dir('nuz_play', time.strftime('solo_%Y%m%d_%H%M%S'))
             players = work / 'players'; players.mkdir(parents=True)
             if path: shutil.copy2(path, players / path.name)
-            else: (players / 'player.yaml').write_text(text, encoding='utf-8')
+            else: (players / 'player.yaml').write_text(make_yaml(name, values), encoding='utf-8')
             log(L('generating'))
             try:
                 _, patches, multidata = wait_bg(lambda: generate(players, work / 'out', log))
@@ -528,20 +667,83 @@ def run_gui(patch_file=None) -> int:
         options_form(L('solo'), go, L('start'))
 
     def do_yaml():
-        def go(text, path):
-            if path: return
-            out = filedialog.asksaveasfilename(parent=root, defaultextension='.yaml', initialfile=f"{cfg.get('name', 'Player')}.yaml",
+        def go(name, values, path):
+            out = filedialog.asksaveasfilename(parent=root, defaultextension='.yaml', initialfile=f"{clean_name(name) or 'Player'}.yaml",
                                                filetypes=[('YAML', '*.yaml')])
             if out:
-                Path(out).write_text(text, encoding='utf-8'); info('yaml_saved'); log(out)
-        options_form(L('yaml'), go, L('save'))
+                Path(out).write_text(make_yaml(name, values), encoding='utf-8'); info('yaml_saved'); log(out)
+        options_form(L('yaml'), go, L('save'), allow_file=False)
+
+    def players_form(on_ok, prefill=()):
+        """Host: one row per player = (name, preset values) or (name, YAML file). on_ok(rows)."""
+        fr = cfg.get('lang') == 'fr'
+        w = tk.Toplevel(root); w.title(L('players')); w.transient(root); w.grab_set()
+        f = ttk.Frame(w, padding=12); f.pack(fill='both', expand=True)
+        ttk.Label(f, text=L('players'), font=('Segoe UI', 11, 'bold')).pack(anchor='w')
+        ttk.Label(f, text=L('players_d'), wraplength=560, foreground='#555').pack(anchor='w', pady=(2, 8))
+        add = ttk.Frame(f); add.pack(fill='x')
+        ttk.Label(add, text=L('name')).pack(side='left')
+        name = tk.StringVar(value=cfg.get('name', ''))
+        entry = ttk.Entry(add, textvariable=name, width=18); entry.pack(side='left', padx=6)
+        choices = [p[1] if fr else p[2] for p in PRESETS] + [L('custom_edit')]
+        setting = tk.StringVar(value=choices[0])
+        ttk.Combobox(add, textvariable=setting, values=choices, state='readonly', width=30).pack(side='left', padx=6)
+        rows = []
+        tree = ttk.Treeview(f, columns=('name', 'settings'), show='headings', height=8, selectmode='browse')
+        tree.heading('name', text=L('col_name')); tree.heading('settings', text=L('col_settings'))
+        tree.column('name', width=160); tree.column('settings', width=380)
+        tree.pack(fill='both', expand=True, pady=8)
+
+        def taken(n):
+            return any(r[0].lower() == n.lower() for r in rows)
+
+        def push(n, values, path, label):
+            rows.append((n, values, path)); tree.insert('', 'end', values=(n, label))
+
+        def add_player(*_):
+            n = clean_name(name.get())
+            if not n or n != name.get().strip() or taken(n):
+                messagebox.showerror(L('title'), L('bad_name').format(name=name.get()), parent=w)
+                return
+            i = choices.index(setting.get())
+            if i < len(PRESETS):
+                push(n, preset_values(PRESETS[i][0]), None, choices[i])
+                name.set(''); entry.focus_set()
+            else:
+                def custom(_n, values, _p):
+                    push(n, values, None, describe(values, fr)); name.set('')
+                options_form(f'{L("custom")} — {n}', custom, L('add_player'), ask_name=False, initial=PRESETS[0][5], allow_file=False)
+        for r in prefill: push(*r)
+        entry.bind('<Return>', add_player)
+        ttk.Button(add, text=L('add_player'), command=add_player).pack(side='left')
+
+        def add_yamls():
+            for fpath in filedialog.askopenfilenames(parent=w, title=L('pick_yamls'), filetypes=[('YAML', '*.yaml *.yml')]):
+                n = yaml_player_name(Path(fpath))
+                if taken(n): messagebox.showerror(L('title'), L('bad_name').format(name=n), parent=w); continue
+                push(n, None, Path(fpath), 'YAML: ' + Path(fpath).name)
+
+        def remove():
+            for item in tree.selection():
+                del rows[tree.index(item)]; tree.delete(item)
+
+        def create():
+            if not rows: messagebox.showerror(L('title'), L('no_players'), parent=w); return
+            w.destroy(); on_ok(list(rows))
+        b = ttk.Frame(f); b.pack(fill='x')
+        ttk.Button(b, text=L('add_yamls'), command=add_yamls).pack(side='left')
+        ttk.Button(b, text=L('remove'), command=remove).pack(side='left', padx=6)
+        ttk.Button(b, text=L('create'), command=create).pack(side='right')
+        ttk.Button(b, text=L('cancel'), command=w.destroy).pack(side='right', padx=6)
+        entry.focus_set()
+        return w
 
     def do_host():
-        files = filedialog.askopenfilenames(parent=root, title=L('pick_yamls'), filetypes=[('YAML', '*.yaml *.yml')])
-        if not files: return
+        players_form(host_create)
+
+    def host_create(rows):
         work = user_dir('nuz_play', time.strftime('host_%Y%m%d_%H%M%S'))
-        players = work / 'players'; players.mkdir(parents=True)
-        for f in files: shutil.copy2(f, players / Path(f).name)
+        players = work / 'players'; write_players(players, rows)
         log(L('generating'))
         try:
             z, patches, multidata = wait_bg(lambda: generate(players, work / 'out', log))
@@ -619,9 +821,19 @@ def run_gui(patch_file=None) -> int:
             for lang in ('fr', 'en'):
                 cfg['lang'] = lang; build(); root.update(); time.sleep(0.3)
                 _capture_window(root, os.path.join(selftest, f'main_{lang}.bmp'))
-                options_form(L('solo'), lambda *a: None, L('start'))
-                form = root.winfo_children()[-1]; form.update(); time.sleep(0.3)
-                _capture_window(form, os.path.join(selftest, f'solo_{lang}.bmp')); form.destroy()
+                fr = lang == 'fr'
+                for tag, init in (('solo', PRESETS[0][5]), ('relaxed', preset_values('relaxed')),
+                                  ('custom', dict(PRESETS[0][5], nuzlocke_level_cap='false'))):
+                    form = options_form(L('solo'), lambda *a: None, L('start'), initial=init); form.update(); time.sleep(0.3)
+                    _capture_window(form, os.path.join(selftest, f'{tag}_{lang}.bmp')); form.destroy()
+                custom = dict(PRESETS[0][5], nuzlocke_level_cap='false')
+                form = players_form(lambda rows: None, prefill=[
+                    ('Ash', preset_values('recommended'), None, describe(preset_values('recommended'), fr)),
+                    ('Misty', preset_values('challenge'), None, describe(preset_values('challenge'), fr)),
+                    ('Brock', custom, None, describe(custom, fr)),
+                    ('Chima', None, Path('chima.yaml'), 'YAML: chima.yaml')])
+                form.update(); time.sleep(0.3)
+                _capture_window(form, os.path.join(selftest, f'host_{lang}.bmp')); form.destroy()
             root.destroy()
         root.after(500, shoot)
     root.mainloop()

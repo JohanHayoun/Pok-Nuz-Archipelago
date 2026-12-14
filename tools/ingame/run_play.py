@@ -31,10 +31,11 @@ host = None
 if args.flow == 'solo':
     cmd = LAUNCHER + ['--solo', str(yaml), '--bizhawk', str(BIZ), '--work', str(work / 'session')]
 else:
-    friend = yaml.with_name('friend.yaml'); friend.write_text(yaml.read_text(encoding='utf-8').replace('name: Tester', 'name: Friend'), encoding='utf-8')
+    # Host = Tester's YAML file (test pins) + a player "Friend" added by name with the Recommended preset (no YAML).
     port = 38291
     before = set((AP / 'logs').glob('Server_*'))
-    host = subprocess.Popen(LAUNCHER + ['--host', str(yaml.parent), '--local-server', str(port), '--wait', '--work', str(work / 'host')],
+    host = subprocess.Popen(LAUNCHER + ['--host', str(yaml.parent), '--player', 'Friend=recommended', '--local-server', str(port), '--wait',
+                                        '--work', str(work / 'host')],
                             cwd=AP, stdout=open(work / 'host.log', 'w'), stderr=subprocess.STDOUT)
     for _ in range(120):
         new = set((AP / 'logs').glob('Server_*')) - before
