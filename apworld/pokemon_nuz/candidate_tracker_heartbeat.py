@@ -16,6 +16,12 @@ HEAP = (0x03000a38, struct.pack('<II', 0x02000000, 0x1be00), BUS)
 IDLE = (0x0201be00, bytes(4), BUS)
 # Verified native save-loaded state, independent of overworld/menu state.
 LOADED = (0x030052f0, b'\x01\x00', BUS)
+# C260: a new game that was never continued from a save keeps this status at 0 (no save loaded at boot),
+# even after saving, so the team panel stayed on "Waiting for game data" until the player saved, quit
+# and continued. Both states are accepted; the value read is then a guard of the sample, so it cannot
+# change mid-read. Other statuses (corrupt save, no flash...) are still refused.
+SAVE_STATUS = (LOADED[0], 2, BUS)
+ACCEPTED_STATUS = (b'\x01\x00', b'\x00\x00')
 
 async def publish(client, ctx, guards, bizhawk, auth_address, *, clock=time.monotonic):
     """Only called by the official watcher, after it established ROM identity.
@@ -57,9 +63,12 @@ async def publish(client, ctx, guards, bizhawk, auth_address, *, clock=time.mono
         return data if same_session() else None
     async def unguarded(*args):
         raise AssertionError('unguarded tracker read')
+    rom_and_runtime = [ROM_MODE, ROM_POOL, ROM_CHECKSUM, (auth_address, raw, 'ROM'), RUNTIME, HEAP]
+    status = await guarded([SAVE_STATUS], rom_and_runtime)
+    if not status or status[0] not in ACCEPTED_STATUS:
+        return
     result = await packet(unguarded, guarded, enabled=1, ready=True,
-                          identity_guards=[ROM_MODE, ROM_POOL, ROM_CHECKSUM,
-                                           (auth_address, raw, 'ROM'), RUNTIME, HEAP, LOADED],
+                          identity_guards=rom_and_runtime + [(LOADED[0], status[0], BUS)],
                           idle_guard=IDLE, profile=ALPHA11)
     if not same_session():
         return
