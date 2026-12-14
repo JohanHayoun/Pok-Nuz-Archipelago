@@ -46,7 +46,7 @@ def main():
     results.append(run('C252 zone objectives (lua)', runner + [str(T / 'test_zone_challenge.lua'), str(ROOT / 'tracker_en')] , 1, lambda s: s.count('PASS zone access')))
     results.append(run('C252 zone objectives FR (lua)', runner + [str(T / 'test_zone_challenge.lua'), str(ROOT / 'tracker_fr')] , 1, lambda s: s.count('PASS zone access')))
     results.append(run('Pokemon-only item mode (4 seeds)', [PY, str(T / 'test_pokemon_only.py'), str(PACK), str(AP)], 4, lambda s: s.count('PASS pokemon_only')))
-    results.append(run('recommended settings (launcher presets)', [PY, str(T / 'test_presets.py'), str(PACK), str(AP)], 11, lambda s: s.count('PASS preset')))
+    results.append(run('recommended settings (launcher presets)', [PY, str(T / 'test_presets.py'), str(PACK), str(AP)], 13, lambda s: s.count('PASS preset')))
     with tempfile.TemporaryDirectory() as d:
         results.append(run('tester play log + bug snapshot (C257 lua)', runner + [str(T / 'test_nuz_log.lua'), str(PACK / 'connector' / 'nuz_log.lua'), d], 22, total))
     popzip = BASE / 'env' / 'downloads' / 'poptracker_0-36-0_win64.zip'   # official zip, kept locally (no network in tests)

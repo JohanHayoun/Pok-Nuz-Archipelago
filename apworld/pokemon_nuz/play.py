@@ -72,6 +72,16 @@ T = {
     'save': ('Enregistrer…', 'Save…'),
     'use_yaml': ('Utiliser un fichier YAML…', 'Use a YAML file…'),
     'cancel': ('Annuler', 'Cancel'),
+    'advanced': ('Options avancées…', 'Advanced options…'),
+    'advanced_title': ('Options avancées', 'Advanced options'),
+    'advanced_d': ("Toutes les autres options du YAML (textes du jeu, en français). Les listes (blanches, noires, "
+                   "inventaire de départ…) se règlent dans un fichier YAML. Passez la souris sur une option pour son explication.",
+                   'Every other YAML option (labels from the game, in French). Lists (whitelists, blacklists, starting '
+                   'inventory…) are set in a YAML file. Hover an option to see what it does.'),
+    'advanced_n': ('{n} option(s) avancée(s) modifiée(s)', '{n} advanced option(s) changed'),
+    'advanced_short': ('{n} avancée(s)', '{n} advanced'),
+    'defaults': ('Valeurs par défaut', 'Defaults'),
+    'ok': ('OK', 'OK'), 'yes': ('Oui', 'Yes'), 'no': ('Non', 'No'),
     'pick_bizhawk': ('Choisissez le dossier de BizHawk (celui qui contient EmuHawk.exe)', 'Choose the BizHawk folder (the one with EmuHawk.exe)'),
     'no_emuhawk': ("EmuHawk.exe est introuvable dans ce dossier.", 'EmuHawk.exe is not in this folder.'),
     'first_bizhawk': ("BizHawk va s'ouvrir une fois pour créer ses réglages.\nFermez-le ensuite, le jeu se lancera.",
@@ -166,7 +176,7 @@ OPTIONS = [
     ('nuzlocke_set_mode', 'Mode Set', 'Set mode',
      [('true', 'Oui', 'Yes'), ('false', 'Non', 'No')], 'true'),
     ('nuzlocke_no_battle_items', 'Pas d’objets en combat', 'No items in battle',
-     [('true', 'Oui', 'Yes'), ('false', 'Non', 'No')], 'true'),
+     [('true', 'Oui', 'Yes'), ('false', 'Non', 'No')], 'false'),
     ('wild_pokemon', 'Pokémon sauvages', 'Wild Pokémon',
      [('match_base_stats', 'Aléatoires (stats proches)', 'Random (similar stats)'),
       ('vanilla', 'Originaux', 'Original'),
@@ -177,7 +187,8 @@ OPTIONS = [
       ('completely_random_except_legendaries', 'Aléatoires (sans légendaires)', 'Random (no legendaries)')], 'vanilla'),
     ('trainers', 'Pokémon des dresseurs', "Trainers' Pokémon",
      [('vanilla', 'Originaux', 'Original'), ('match_base_stats', 'Aléatoires (stats proches)', 'Random (similar stats)'),
-      ('completely_random_except_legendaries', 'Aléatoires (sans légendaires)', 'Random (no legendaries)')], 'vanilla'),
+      ('completely_random_except_legendaries', 'Aléatoires (sans légendaires)', 'Random (no legendaries)'),
+      ('completely_random', 'Complètement aléatoires', 'Completely random')], 'match_base_stats'),
 ]
 
 # Recommended settings: (key, name fr, name en, description fr, description en, values for every OPTIONS key).
@@ -185,22 +196,28 @@ OPTIONS = [
 _BASE = {'game_mode': 'nuzlocke_connected', 'nuzlocke_check_mode': 'zone_challenge',
          'nuzlocke_item_randomization': 'objets_de_progression_uniquement', 'nuzlocke_team_turnover': 'true',
          'nuzlocke_level_cap': 'true', 'nuzlocke_shiny_clause': 'true', 'nuzlocke_allow_duplicates': 'true',
-         'nuzlocke_set_mode': 'true', 'nuzlocke_no_battle_items': 'true', 'wild_pokemon': 'match_base_stats',
-         'starters': 'match_base_stats', 'trainers': 'vanilla'}
+         'nuzlocke_set_mode': 'true', 'nuzlocke_no_battle_items': 'false', 'wild_pokemon': 'match_base_stats',
+         'starters': 'match_base_stats', 'trainers': 'match_base_stats'}
 PRESETS = [
     ('recommended', "Recommandé (Nuz' classique)", "Recommended (classic Nuz')",
-     'Connecté, Challenge, Team Turn-Over, objets de progression, Level Cap, Set, sans objets en combat, starters aléatoires.',
-     'Connected, Challenge, Team Turn-Over, progression items, level cap, Set mode, no items in battle, random starters.', dict(_BASE)),
+     'Connecté, Challenge, Team Turn-Over, objets de progression, Level Cap, Set, objets en combat autorisés, '
+     'starters et dresseurs aléatoires (stats proches).',
+     'Connected, Challenge, Team Turn-Over, progression items, level cap, Set mode, items allowed in battle, '
+     "random starters and trainers' Pokémon (similar stats).", dict(_BASE)),
     ('challenge', 'Défi', 'Challenge',
-     'Comme Recommandé, sans doublons, avec starters, sauvages et dresseurs aléatoires (sans légendaires).',
-     'Like Recommended, no duplicates, random starters, wild and trainer Pokémon (no legendaries).',
-     dict(_BASE, nuzlocke_allow_duplicates='false', wild_pokemon='completely_random_except_legendaries',
-          starters='completely_random_except_legendaries', trainers='completely_random_except_legendaries')),
+     'Comme Recommandé, sans doublons ni objets en combat, starters aléatoires (sans légendaires), '
+     'sauvages et dresseurs complètement aléatoires.',
+     "Like Recommended, no duplicates or items in battle, random starters (no legendaries), "
+     "completely random wild and trainers' Pokémon.",
+     dict(_BASE, nuzlocke_allow_duplicates='false', nuzlocke_no_battle_items='true', wild_pokemon='completely_random',
+          starters='completely_random_except_legendaries', trainers='completely_random')),
     ('relaxed', 'Détente', 'Relaxed',
-     'Exploration (traverser la zone suffit), sans Turn-Over ni Level Cap, objets en combat autorisés.',
-     'Exploration (crossing a zone is enough), no Turn-Over or level cap, items allowed in battle.',
+     'Exploration (traverser la zone suffit), sans Turn-Over ni Level Cap, objets en combat autorisés, '
+     'starters et dresseurs aléatoires (stats proches).',
+     "Exploration (crossing a zone is enough), no Turn-Over or level cap, items allowed in battle, "
+     "random starters and trainers' Pokémon (similar stats).",
      dict(_BASE, nuzlocke_check_mode='enter_zone', nuzlocke_team_turnover='false', nuzlocke_level_cap='false',
-          nuzlocke_set_mode='false', nuzlocke_no_battle_items='false', starters='vanilla')),
+          nuzlocke_set_mode='false', nuzlocke_no_battle_items='false')),
     ('pokemon_only', 'Pokémon uniquement', 'Pokémon only',
      'Comme Recommandé, mais seuls des Pokémon sont mélangés : les objets restent à leur place.',
      'Like Recommended, but only Pokémon are shuffled: items stay where they are.',
@@ -216,6 +233,32 @@ def matching_preset(values: dict):
     return next((p for p in PRESETS if all(values.get(k) == v for k, v in p[5].items())), None)
 
 
+def advanced_options():
+    """[(group, [(yaml key, option class), ...]), ...]: the world's option groups (options.OPTION_GROUPS) minus the
+    options of the main form, hidden ones, lists/sets/dicts (YAML only) and the Archipelago group."""
+    from Options import Choice, Range, Toggle
+    from .options import OPTION_GROUPS, PokemonFRLGOptions
+    key_of = {cls: key for key, cls in PokemonFRLGOptions.__annotations__.items()}
+    main = {o[0] for o in OPTIONS}
+    out = []
+    for group in OPTION_GROUPS:
+        if group.name == 'Paramètres Archipelago': continue
+        rows = [(key_of[cls], cls) for cls in group.options
+                if cls in key_of and key_of[cls] not in main and getattr(cls, 'visibility', 1)
+                and issubclass(cls, (Toggle, Choice, Range))]
+        if rows: out.append((group.name, rows))
+    return out
+
+
+def option_yaml_value(cls, value) -> str:
+    """How make_yaml writes an option value: true/false, the choice's name, or the number."""
+    from Options import Choice, Toggle
+    if isinstance(value, str): return value
+    if issubclass(cls, Toggle): return 'true' if value else 'false'
+    if issubclass(cls, Choice): return cls.name_lookup[value]
+    return str(value)
+
+
 def clean_name(name: str) -> str:
     """Archipelago slot name as make_yaml writes it ('' when nothing usable is left)."""
     return ''.join(c for c in name if c.isalnum() or c in ' _-').strip()[:16]
@@ -224,13 +267,14 @@ def clean_name(name: str) -> str:
 def describe(values: dict, fr: bool) -> str:
     """Short label for a settings choice: the preset name, or 'Custom: <what differs from Recommended>'."""
     p = matching_preset(values)
-    if p: return p[1] if fr else p[2]
     diffs = []
     for key, lfr, len_, choices, _ in OPTIONS:
         if values.get(key) != PRESETS[0][5].get(key):
             c = next((c for c in choices if c[0] == values.get(key)), None)
             diffs.append(f"{lfr if fr else len_}: {(c[1] if fr else c[2]) if c else values.get(key)}")
-    return ('Personnalisés' if fr else 'Custom') + (' — ' + ', '.join(diffs) if diffs else '')
+    extra = sum(1 for k in values if k not in {o[0] for o in OPTIONS})
+    label = (p[1] if fr else p[2]) if p else ('Personnalisés' if fr else 'Custom') + (' — ' + ', '.join(diffs) if diffs else '')
+    return label + (' + ' + T['advanced_short'][0 if fr else 1].format(n=extra) if extra else '')
 
 
 def write_players(players: Path, rows) -> None:
@@ -943,9 +987,18 @@ def run_gui(patch_file=None) -> int:
         start.update(initial if initial is not None else cfg.get('options', {}))
         chosen = {}
         updating = {'on': False}
+        main_keys = {o[0] for o in OPTIONS}
+        advanced = {k: v for k, v in start.items() if k not in main_keys}   # changed advanced options only
+        adv_label = tk.StringVar()
 
         def values():
-            return {k: c[l.index(v.get())][0] for k, (v, c, l) in chosen.items()}
+            return dict({k: c[l.index(v.get())][0] for k, (v, c, l) in chosen.items()}, **advanced)
+
+        def show_advanced():
+            got = advanced_form(w, advanced)
+            if got is not None:
+                advanced.clear(); advanced.update(got)
+                adv_label.set(L('advanced_n').format(n=len(advanced)) if advanced else '')
 
         def refresh(*_):
             if updating['on']: return
@@ -982,11 +1035,88 @@ def run_gui(patch_file=None) -> int:
         def use_file():
             p = filedialog.askopenfilename(parent=w, filetypes=[('YAML', '*.yaml *.yml')])
             if p: w.destroy(); on_ok(name.get(), None, Path(p))
+        adv = ttk.Frame(f); adv.grid(row=row, column=0, columnspan=2, pady=(8, 0), sticky='w'); row += 1
+        ttk.Button(adv, text=L('advanced'), command=show_advanced).pack(side='left')
+        adv_label.set(L('advanced_n').format(n=len(advanced)) if advanced else '')
+        ttk.Label(adv, textvariable=adv_label, foreground='#a05000').pack(side='left', padx=8)
         b = ttk.Frame(f); b.grid(row=row, column=0, columnspan=2, pady=(10, 0), sticky='e')
         if allow_file: ttk.Button(b, text=L('use_yaml'), command=use_file).pack(side='left', padx=4)
         ttk.Button(b, text=L('cancel'), command=w.destroy).pack(side='left', padx=4)
         ttk.Button(b, text=ok_label, command=ok).pack(side='left', padx=4)
         return w
+
+    def advanced_form(parent, current, selftest_shot=None):
+        """Every other scalar option, by group. Returns {key: yaml value} of the options that differ from their
+        default, or None if cancelled."""
+        from Options import Choice, Range, Toggle
+        groups = advanced_options()
+        w = tk.Toplevel(parent); w.title(L('advanced_title')); w.transient(parent); w.grab_set()
+        outer = ttk.Frame(w, padding=10); outer.pack(fill='both', expand=True)
+        ttk.Label(outer, text=L('advanced_d'), wraplength=620, foreground='#555').pack(anchor='w', pady=(0, 6))
+        holder = ttk.Frame(outer); holder.pack(fill='both', expand=True)
+        canvas = tk.Canvas(holder, highlightthickness=0, width=640, height=420)
+        bar = ttk.Scrollbar(holder, orient='vertical', command=canvas.yview)
+        inner = ttk.Frame(canvas); canvas.create_window((0, 0), window=inner, anchor='nw')
+        inner.bind('<Configure>', lambda e: canvas.configure(scrollregion=canvas.bbox('all')))
+        canvas.configure(yscrollcommand=bar.set); canvas.pack(side='left', fill='both', expand=True); bar.pack(side='right', fill='y')
+        canvas.bind_all('<MouseWheel>', lambda e: canvas.yview_scroll(int(-e.delta / 120), 'units'))
+        doc = tk.StringVar()
+        ttk.Label(outer, textvariable=doc, wraplength=620, foreground='#333', justify='left').pack(anchor='w', pady=(6, 0), fill='x')
+        fields = {}   # key -> (class, tk var, to_yaml)
+        r = 0
+        for gname, rows in groups:
+            ttk.Label(inner, text=gname, font=('Segoe UI', 10, 'bold')).grid(row=r, column=0, columnspan=2, sticky='w', pady=(8, 2)); r += 1
+            for key, cls in rows:
+                default = option_yaml_value(cls, cls.default)
+                cur = current.get(key, default)
+                lab = ttk.Label(inner, text=getattr(cls, 'display_name', key))
+                lab.grid(row=r, column=0, sticky='w', padx=(10, 12), pady=2)
+                shown = {}   # label shown -> yaml value
+                if issubclass(cls, Range):
+                    var = tk.StringVar(value=str(cur))
+                    widget = ttk.Spinbox(inner, from_=cls.range_start, to=cls.range_end, textvariable=var, width=12)
+                else:
+                    names = ['true', 'false'] if issubclass(cls, Toggle) else list(dict.fromkeys(cls.name_lookup.values()))
+                    yes_no = {'true': L('yes'), 'false': L('no')}
+                    shown = {yes_no.get(n) or n.replace('_', ' ').capitalize(): n for n in names}
+                    back = {v: k for k, v in shown.items()}
+                    var = tk.StringVar(value=back.get(cur, back[default]))
+                    widget = ttk.Combobox(inner, textvariable=var, values=list(shown), state='readonly', width=34)
+                widget.grid(row=r, column=1, sticky='w', pady=2)
+                text = ' '.join((cls.__doc__ or '').split())
+                for wd in (lab, widget):
+                    wd.bind('<Enter>', lambda e, t=text, n=getattr(cls, 'display_name', key): doc.set(f'{n} : {t}'))
+                fields[key] = (cls, var, default, shown); r += 1
+        result = {}
+
+        def collect():
+            got = {}
+            for key, (cls, var, default, shown) in fields.items():
+                v = shown.get(var.get(), var.get().strip())
+                if issubclass(cls, Range):
+                    try: v = str(min(max(int(v), cls.range_start), cls.range_end))
+                    except ValueError: v = default
+                if v != default: got[key] = v
+            return got
+
+        def ok():
+            result['v'] = collect(); canvas.unbind_all('<MouseWheel>'); w.destroy()
+
+        def reset():
+            for key, (cls, var, default, shown) in fields.items():
+                var.set(next((k for k, v in shown.items() if v == default), default))
+
+        def cancel():
+            canvas.unbind_all('<MouseWheel>'); w.destroy()
+        b = ttk.Frame(outer); b.pack(fill='x', pady=(8, 0))
+        ttk.Button(b, text=L('defaults'), command=reset).pack(side='left')
+        ttk.Button(b, text=L('ok'), command=ok).pack(side='right')
+        ttk.Button(b, text=L('cancel'), command=cancel).pack(side='right', padx=6)
+        w.protocol('WM_DELETE_WINDOW', cancel)
+        if selftest_shot:
+            w.update(); time.sleep(0.3); _capture_window(w, selftest_shot); cancel(); return None
+        parent.wait_window(w)
+        return result.get('v')
 
     def do_solo():
         if busy(): return
@@ -1254,6 +1384,7 @@ def run_gui(patch_file=None) -> int:
                     ('Chima', None, Path('chima.yaml'), 'YAML: chima.yaml')])
                 form.update(); time.sleep(0.3)
                 _capture_window(form, os.path.join(selftest, f'host_{lang}.bmp')); form.destroy()
+                advanced_form(root, {'game_text_speed': 'fast'}, selftest_shot=os.path.join(selftest, f'advanced_{lang}.bmp'))
                 if load_games():
                     form = do_resume(); form.update(); time.sleep(0.3)
                     _capture_window(form, os.path.join(selftest, f'resume_{lang}.bmp')); form.destroy()
