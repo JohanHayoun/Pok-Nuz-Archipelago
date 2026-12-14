@@ -90,6 +90,8 @@ Generation sweep: `tools\gen_sweep.py` rolls every template option per seed (con
 
 5. **New item setting `nuzlocke_item_randomization: pokemon_uniquement`** (C253): no item is shuffled; badges, HMs and key items stay in their native places. Checks = zone objectives (43 in Connected) + 3 Kanto spots for the Sevii-relocated HM06, HM07 and Sun Stone. Default unchanged (`objets_de_progression_uniquement`, ~72 checks; `complet` ~214). 60-seed sweep OK; patched ROM keeps 1730/1733 native item values (only the 3 spots become checks). Not yet played in game.
 
+6. **In-game scenario tests** (`tools\ingame\`, `py -3 tools\ingame\run_all.py`, ~2.5 min): scripted play through the real launcher, connector, AP server and client. Scenarios: new game, starter + rival, Connected Route 1 check + server receipt, Pokémon-only (Route 1 reward is a Pokémon, Oak's Parcel given natively). 4/4 pass.
+
 Verified on Windows 11: 162/162 checks (`tools\run_tests.py`), real play: saves secured across both byte-9 flips, clean exits, resume OK.
 Not yet exercised: PopTracker autotracking, long sessions, mid/late game and endgame in real play, real multiworld play.
 Bug report for the friend: `docs\RAPPORT_BUGS_2026-12-13.md`. Evidence: `env\evidence\`, `env\profiles_diag`, `env\profiles_fix9`, `env\diag\*.log`.
