@@ -11,6 +11,7 @@ Il vous faut : Archipelago 0.6.8, BizHawk 2.11.1 (Windows) et votre ROM Pokémon
    (Clic droit sur la carte > « Add shortcut on desktop » pour un raccourci sur le bureau.)
 3. Choisissez :
    - Jouer en solo : choisissez des réglages recommandés (modifiables), le jeu se lance tout seul.
+     « Options avancées… » donne accès à toutes les autres options (difficulté, confort de jeu…).
    - Rejoindre une partie : l'adresse ou le lien de la salle envoyé par l'hôte + votre nom de joueur.
      Le lien d'une salle archipelago.gg (https://archipelago.gg/room/...) la réveille si elle dort.
    - Reprendre une partie : rouvre une partie récente (solo, rejointe ou hébergée sur ce PC) là où
@@ -43,6 +44,7 @@ You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon Leaf
    (Right-click the card > "Add shortcut on desktop" for a desktop shortcut.)
 3. Pick:
    - Play solo: pick recommended settings (you can change them), the game starts by itself.
+     "Advanced options…" gives access to every other option (difficulty, quality of life…).
    - Join a game: the address or room link the host sent + your player name. An archipelago.gg room
      link (https://archipelago.gg/room/...) wakes the room up if it went to sleep.
    - Resume a game: reopens a recent game (solo, joined or hosted on this PC) where you left it, with

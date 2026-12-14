@@ -29,7 +29,10 @@ check('first is recommended', play.PRESETS[0][0] == 'recommended' and play.match
 
 received = work / 'received.yaml'
 received.write_text(play.make_yaml('Received', dict(play.PRESETS[0][5], nuzlocke_level_cap='false')), encoding='utf-8')
-rows = [(p[0][:16], p[5], None) for p in play.PRESETS] + [('Received', None, received)]
+# C262: options from the Advanced window are written to the YAML with the main ones.
+advanced = dict(play.PRESETS[0][5], game_text_speed='fast', min_catch_rate='50')
+check('advanced options counted in the settings label', play.describe(advanced, False).endswith('+ 2 advanced'), play.describe(advanced, False))
+rows = [(p[0][:16], p[5], None) for p in play.PRESETS] + [('Received', None, received), ('Advanced', advanced, None)]
 play.write_players(work / 'players', rows)
 r = subprocess.run([str(ap / 'ArchipelagoGenerate.exe'), '--player_files_path', str(work / 'players'), '--outputpath', str(work / 'out')],
                    cwd=ap, capture_output=True, text=True)
@@ -51,6 +54,11 @@ if zips:
         got = {k: next((l.split(':', 1)[1].strip() for l in b.split('\n') if l.startswith(k + ':')), None) for k in want}
         check(f'{key} in spoiler', got == want, f'{got} != {want}')
     check('received YAML player in spoiler', 'Received' in blocks)
+    b = blocks.get('Advanced', '')
+    import re
+    flat = re.sub(r':\s+', ': ', b)
+    check('advanced options reach the game', 'Vitesse du texte: Fast' in flat and 'Taux de capture minimal: 50' in flat,
+          [l for l in flat.split('\n') if 'Vitesse' in l or 'capture minimal' in l])
 print('TOTAL', ok, '/', total)
 shutil.rmtree(work, ignore_errors=True)
 sys.exit(0 if ok == total else 1)
