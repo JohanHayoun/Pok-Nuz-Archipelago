@@ -103,6 +103,23 @@ with tempfile.TemporaryDirectory() as d:
     addr, p = play.resume_join(given, 'localhost:1', '', lambda m: None)
     check('resume join with a patch file: same file, no download', p == jp and addr == 'localhost:1', (addr, p))
 
+# --- C263 upload to archipelago.gg: a refused upload comes back as the upload page with the site's message
+import threading
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+class Refuse(BaseHTTPRequestHandler):
+    def log_message(self, *a): pass
+    def do_POST(self):
+        self.rfile.read(int(self.headers['Content-Length']))
+        self.send_response(200); self.end_headers()
+        self.wfile.write(b'<html><div class="flash">Uploaded data contained no multidata. Please try again.</div></html>')
+site = ThreadingHTTPServer(('127.0.0.1', 0), Refuse); threading.Thread(target=site.serve_forever, daemon=True).start()
+with tempfile.TemporaryDirectory() as d:
+    z = Path(d) / 'AP_1.zip'; z.write_bytes(b'PK\x05\x06' + bytes(18))
+    try: play.upload_game(z, lambda m: None, base=f'http://127.0.0.1:{site.server_address[1]}'); r = ''
+    except RuntimeError as e: r = str(e)
+check('refused upload: the site message is shown', 'upload refused' in r and 'no multidata' in r, r)
+site.shutdown()
+
 # --- port check
 import socket
 with socket.socket() as busy:

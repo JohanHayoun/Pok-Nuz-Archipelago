@@ -19,7 +19,8 @@ Il vous faut : Archipelago 0.6.8, BizHawk 2.11.1 (Windows) et votre ROM Pokémon
    - Créer mon YAML : pour envoyer vos options à l'hôte d'une partie à plusieurs.
    - Héberger une partie : entrez le nom de chaque joueur et choisissez ses réglages (recommandés ou
      personnalisés) : les joueurs n'ont rien à vous envoyer. Vous pouvez aussi ajouter les YAML reçus.
-     Hébergement sur archipelago.gg (recommandé) ou sur votre PC.
+     Sur archipelago.gg (recommandé) : la partie y est envoyée toute seule, vous recevez le lien de la
+     salle à copier pour les joueurs, et « Jouer maintenant » si vous jouez aussi. Ou sur votre PC.
 La première fois : on vous demande le dossier de BizHawk et votre ROM, une seule fois.
 Toujours lancer le jeu par ce bouton (pas BizHawk directement) : il protège vos sauvegardes.
 Tracker (facultatif) : au premier lancement, le bouton propose PopTracker. « Le télécharger et
@@ -51,8 +52,9 @@ You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon Leaf
      its server, your save and the tracker. Pick CONTINUE in the game.
    - Make my YAML: to send your options to the host of a multiplayer game.
    - Host a game: enter each player's name and pick their settings (recommended or custom): players
-     send you nothing. You can also add YAML files players sent. Host on archipelago.gg (recommended)
-     or on your PC.
+     send you nothing. You can also add YAML files players sent. On archipelago.gg (recommended): the
+     game is uploaded for you, you get the room link to copy for the players, and "Play now" if you
+     play too. Or on your PC.
 First time only: you are asked for the BizHawk folder and your ROM.
 Always start the game with this button (not BizHawk directly): it protects your saves.
 Tracker (optional): the first time, the button offers PopTracker. "Download and install it" does it for

@@ -52,7 +52,7 @@ def main():
     popzip = BASE / 'env' / 'downloads' / 'poptracker_0-36-0_win64.zip'   # official zip, kept locally (no network in tests)
     if popzip.is_file(): results.append(run('shared BizHawk controls + PopTracker install (C259)', [PY, str(T / 'test_shared_prefs.py'), str(PACK), str(popzip)], 11, lambda s: s.count('PASS prefs')))
     else: print('SKIP  C259 prefs/PopTracker: env/downloads/poptracker_0-36-0_win64.zip missing')
-    results.append(run('Resume a game + archipelago.gg room links (C261)', [PY, str(T / 'test_resume.py'), str(ROOT / 'apworld' / 'pokemon_nuz')], 28, lambda s: s.count('PASS resume')))
+    results.append(run('Resume a game + archipelago.gg room links (C261)', [PY, str(T / 'test_resume.py'), str(ROOT / 'apworld' / 'pokemon_nuz')], 29, lambda s: s.count('PASS resume')))
     results.append(run('Turn-Over team panel in a new game (C260)', [PY, str(T / 'test_tracker_heartbeat.py'), str(ROOT / 'apworld' / 'pokemon_nuz')], 7, lambda s: s.count('PASS heartbeat')))
     results.append(run('generation regression (16 seeds)', [PY, str(T / 'test_generation.py'), str(PACK), str(AP)], 16, lambda s: s.count('PASS generation')))
     print(f"\nTOTAL {sum(n for _, n in results)} checks; {'ALL PASS' if all(ok for ok, _ in results) else 'FAILURES'}")
