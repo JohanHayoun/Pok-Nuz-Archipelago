@@ -27,6 +27,26 @@ function T.u16(a) return memory.read_u16_le(a, BUS) end
 function T.u32(a) return memory.read_u32_le(a, BUS) end
 function T.overworld() return T.u8(0x03003078) == 1 end        -- gMain.inOverworld (AP guard)
 function T.sb1() local p = T.u32(0x03004f58); if p >= 0x02000000 and p < 0x02040000 then return p end end
+-- The seed's spoiler (run_ingame: <work>/out, run_play: <work>/session/out). Zones differ per seed.
+local spoiler_text
+function T.spoiler()
+  if spoiler_text then return spoiler_text end
+  for _, sub in ipairs({ '\\..\\out', '\\..\\session\\out' }) do
+    local dir = OUT:gsub('/', '\\') .. sub
+    local pipe = io.popen('dir /b "' .. dir .. '\\*_Spoiler.txt" 2>nul')
+    local name = pipe and pipe:read('l'); if pipe then pipe:close() end
+    if name then
+      local f = io.open(dir .. '\\' .. name, 'rb')
+      if f then spoiler_text = f:read('a'):gsub('\r', ''); f:close(); return spoiler_text end
+    end
+  end
+  return ''
+end
+-- Is this zone a check in this seed? (spoiler line 'Nuzlocke : <zone>: <item>')
+function T.zone_in_seed(zone) return T.spoiler():find('\nNuzlocke : ' .. zone:gsub('%p', '%%%0') .. ': ') ~= nil end
+-- Event flag. This build (AP FRLG layout) keeps flags at SaveBlock1 + 0x1130, not vanilla's 0xEE0 (client.py reads
+-- the same place). 0x820.. badges 1-8, 0x828 has a Pokemon, 0x829 has the Pokedex, 0x262 delivered Oak's Parcel.
+function T.flag(id) local b = T.sb1(); if not b then return false end; return (T.u8(b + 0x1130 + (id >> 3)) >> (id & 7)) & 1 == 1 end
 function T.sb2() local p = T.u32(0x03004f5c); if p >= 0x02000000 and p < 0x02040000 then return p end end
 function T.map()
   local p = T.sb1(); if not p then return -1, -1, -1, -1 end
@@ -133,6 +153,28 @@ end
 -- Walk one tile at a time (16 frames each) while staying in the overworld.
 function T.walk(dir, tiles) for _ = 1, tiles do T.hold(dir, 16); T.wait(4) end end
 
+-- Save from the Start menu (cursor never moved before: POKeDEX, POKeMON, BAG, <player>, SAVE = 5th entry),
+-- answer yes (and yes to overwrite), then wait for the save bridge to publish it. Returns true when published.
+function T.save_game()
+  local before = T.commits or 0
+  T.press('Start', 40)
+  for _ = 1, 4 do T.press('Down', 12) end
+  T.press('A', 60)
+  T.until_real(function() return (T.commits or 0) > before end, 30, 'A', 40)
+  for _ = 1, 20 do T.press('B', 15) end
+  return (T.commits or 0) > before
+end
+-- Small key=value state file shared between the phases of a scenario (run_ingame '-- then:').
+function T.write_state(path, t)
+  local f = io.open(path, 'w'); for k, v in pairs(t) do f:write(k .. '=' .. tostring(v) .. '\n') end; f:close()
+end
+function T.read_state(path)
+  local t, f = {}, io.open(path, 'r'); if not f then return nil end
+  for l in f:lines() do local k, v = l:match('^([^=]+)=(.*)$'); if k then t[k] = v end end
+  f:close(); return t
+end
+T.OUT = OUT
+
 -- results -------------------------------------------------------------------------------
 function T.shot(name) client.screenshot(OUT .. '/' .. name .. '.png'); line('screenshot ' .. name) end
 function T.check(name, ok, detail)
@@ -197,7 +239,11 @@ event.onframestart(function()
   end
   local ok, err = coroutine.resume(co)
   if not ok then T.check('scenario coroutine', false, err); T.finish('error') end
-  if held then joypad.set({ [held] = true }) end
+  if held then   -- one button name, or a list of buttons held together
+    local pad = {}
+    if type(held) == 'table' then for _, b in ipairs(held) do pad[b] = true end else pad[held] = true end
+    joypad.set(pad)
+  end
 end, 'nuz_test_scenario')
 line('scenario ' .. SCENARIO)
 
@@ -206,7 +252,9 @@ local real_print = print
 print = function(...)
   local parts = {}
   for i = 1, select('#', ...) do parts[#parts + 1] = tostring((select(i, ...))) end
-  line('lua: ' .. table.concat(parts, ' '))
+  local text = table.concat(parts, ' ')
+  line('lua: ' .. text)
+  if text:find('flush committed generation') then T.commits = (T.commits or 0) + 1 end   -- save bridge published a save
   real_print(...)
 end
 -- hand over to the real connector (save bridge + AP socket loop)
