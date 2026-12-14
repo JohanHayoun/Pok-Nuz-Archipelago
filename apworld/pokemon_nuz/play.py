@@ -11,6 +11,7 @@ Command line (also used by the automated tests), after the component name:
   --solo <yaml>  |  --host [<yaml dir>] [--player NAME=PRESET ...] [--local-server PORT]
   |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr or room link>  |  --resume last|<id>
   [--bizhawk <dir>] [--poptracker <exe>|install|none] [--lang fr|en] [--no-client] [--wait] [--upload (with --host)]
+  [--one-window (C265: BizHawk, PopTracker and the client gathered in one window, Windows)]
 The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in this apworld under
 kit/ and extracted to <Archipelago user dir>/nuz_kit/<hash>/ before use.
 """
@@ -166,6 +167,7 @@ T = {
     'bad_name': ('Nom invalide ou déjà utilisé : {name}\n(16 caractères max : lettres, chiffres, espace, _ ou -)',
                  'Invalid or already used name: {name}\n(16 characters max: letters, digits, space, _ or -)'),
     'no_players': ('Ajoutez au moins un joueur.', 'Add at least one player.'),
+    'one_window': ('Tout dans une fenêtre (jeu, tracker et client)', 'All in one window (game, tracker and client)'),
     'rom_note': ("Si Archipelago demande la ROM, choisissez votre Pokémon Version Vert Feuille (USA/Europe, Rev 1).",
                  'If Archipelago asks for the ROM, choose your Pokémon LeafGreen (USA/Europe, Rev 1).'),
 }
@@ -683,6 +685,14 @@ class Session:
     def __init__(self, log):
         self.log, self.server, self.client, self.thread, self.result = log, None, None, None, None
         self.tracker = None
+        self.out = None   # the Nuz launcher's output while it runs (BizHawk's pid: 'NUZ EMU PID')
+
+    def pids(self) -> dict:
+        """Process ids of this session's programs, for the all-in-one window (C265)."""
+        import re
+        m = re.search(r'^NUZ EMU PID (\d+)', self.out.getvalue() if self.out else '', re.M)
+        alive = lambda p: p.pid if p and p.poll() is None else None
+        return {'game': int(m.group(1)) if m else None, 'tracker': alive(self.tracker), 'client': alive(self.client)}
 
     def start_server(self, multidata: Path, port: int, visible=False):
         cmd = [ap_exe('ArchipelagoServer'), '--port', str(port), str(multidata)]
@@ -702,9 +712,11 @@ class Session:
         os.environ['NUZ_LOG_ROOT'] = str(user_dir('nuz_logs'))
         started = time.time()
 
+        import io
+        buf = self.out = io.StringIO()
+
         def run():
-            import io, contextlib
-            buf = io.StringIO()
+            import contextlib
             old_argv, old_path = sys.argv, list(sys.path)
             sys.argv = args; sys.path.insert(0, str(kit))
             sys.modules.pop('save_worker', None)
@@ -824,6 +836,7 @@ def run_cli(argv) -> int:
     a.add_argument('--poptracker', help="poptracker.exe, 'install' (download it if needed) or 'none' (default: the GUI's saved choice)")
     a.add_argument('--no-client', action='store_true'); a.add_argument('--lang', default='en')
     a.add_argument('--upload', action='store_true', help='host: upload to archipelago.gg (NUZ_WEBHOST) and print ROOM <link>')
+    a.add_argument('--one-window', action='store_true', help='gather BizHawk, PopTracker and the client in one window (Windows)')
     a.add_argument('--work'); a.add_argument('--wait', action='store_true', help='keep a local server alive after BizHawk exits')
     a.add_argument('--player', action='append', default=[], metavar='NAME=PRESET',
                    help='host: add a player with recommended settings (' + ', '.join(p[0] for p in PRESETS) + ')')
@@ -892,6 +905,14 @@ def run_cli(argv) -> int:
         except Exception as e: log(f'PopTracker install failed: {e}'); args.poptracker = 'none'
     pop = None if args.poptracker == 'none' else Path(args.poptracker) if args.poptracker else find_poptracker(cfg)
     if pop and not args.no_client: s.start_tracker(pop, args.lang, address, patch_slot(patch), args.password)
+    dock = None
+    if args.one_window and os.name == 'nt':
+        import tkinter as tk
+        from .one_window import Dock
+        tk_root = tk.Tk(); tk_root.withdraw()
+        dock = Dock(tk_root, s.pids, args.lang, cfg.get('one_window_layout'), log=log)
+        while s.running(): tk_root.update(); time.sleep(0.03)
+        dock.close(); tk_root.destroy()
     while s.running(): time.sleep(0.5)
     code, out = s.result
     log('launcher exit %s\n%s' % (code, out.strip()[-2000:]))
@@ -1027,9 +1048,19 @@ def run_gui(patch_file=None) -> int:
         if pop: s.start_tracker(pop, cfg.get('lang', 'en'), address, patch_slot(patch), password)
         state['session'] = s
         log(L('playing'))
+        dock = None
+        if cfg.get('one_window') and os.name == 'nt':
+            import logging
+            from .one_window import Dock
+
+            def keep_layout(d):
+                cfg['one_window_layout'] = d; save_config(cfg)
+            dock = Dock(root, s.pids, cfg.get('lang', 'en'), cfg.get('one_window_layout'), on_settings=keep_layout,
+                        log=logging.getLogger('PokemonNuzPlay').info)
 
         def watch():
             if s.running(): root.after(1000, watch); return
+            if dock: dock.close()
             code, out = s.result
             s.stop(keep_client=s.server is None)
             if code: error('launch_failed', out.strip()[-1500:]); log('')
@@ -1464,6 +1495,12 @@ def run_gui(patch_file=None) -> int:
             row = ttk.Frame(f); row.pack(fill='x', pady=4)
             ttk.Button(row, text=L(key), width=22, command=cmd).pack(side='left')
             ttk.Label(row, text=L(key + '_d'), wraplength=360).pack(side='left', padx=10)
+        if os.name == 'nt':
+            one = tk.BooleanVar(value=bool(cfg.get('one_window')))
+
+            def set_one():
+                cfg['one_window'] = one.get(); save_config(cfg)
+            ttk.Checkbutton(f, text=L('one_window'), variable=one, command=set_one).pack(anchor='w', pady=(10, 0))
         ttk.Label(f, text=L('rom_note'), wraplength=520, foreground='#555').pack(anchor='w', pady=(10, 0))
         bottom = ttk.Frame(f); bottom.pack(fill='x', pady=(10, 0))
         ttk.Button(bottom, text=L('settings'), command=set_bizhawk).pack(side='left')

@@ -170,6 +170,7 @@ def main():
         print('NUZ PROFILE',profile,flush=True)
         # Do not silently restore, use only primary; connector verifies checkpoint.
         child=subprocess.Popen(cmd,cwd=biz,env=env)
+        print('NUZ EMU PID',child.pid,flush=True)  # C265: the all-in-one window finds BizHawk's window by it
         deadline=time.monotonic()+60  # slow first BizHawk start (antivirus scan, busy PC)
         while child.poll() is None and time.monotonic()<deadline and not status.exists():
             service(spool,save);time.sleep(.01)
