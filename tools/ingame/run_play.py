@@ -9,9 +9,10 @@ Map data comes from the most recent env/ingame run (maps do not depend on the se
 
 --flow resume (C261): solo game played to Viridian and saved, then the launcher's --resume last restarts the
   same local server game (.apsave) and ROM: same save, progress reloaded, player reconnected.
---flow room (C261): a fake archipelago.gg (room page + /api/room_status) whose AP server starts only when the
-  room page is opened ("wakes"), on another port each time. Join by room link, play, save, the room sleeps
-  (server stopped), then --resume last wakes it and reconnects on the new port.
+--flow room (C261, C263): a fake archipelago.gg (uploads, new_room, room page, /api/room_status) whose AP server
+  starts only when the room page is opened ("wakes"), on another port each time. The host uploads the game with
+  --upload (the room link comes back), the player joins by that link, plays, saves; the room sleeps (server
+  stopped), then --resume last wakes it and reconnects on the new port.
 """
 import argparse, os, subprocess, sys, time
 from pathlib import Path
@@ -34,16 +35,29 @@ def run_resume_flows():
     if args.flow == 'resume':
         first = ['--solo', str(yaml), '--work', str(work / 'session')]
     else:
-        # The host generates the game (no server): its multidata is the "uploaded" room of the fake site.
-        r = subprocess.run(base[:3] + ['--host', str(yaml.parent), '--player', 'Friend=recommended', '--work', str(work / 'host')],
-                           cwd=AP, capture_output=True, text=True, timeout=600)
-        multidata = next((work / 'host' / 'out').glob('*.archipelago'))
         rid = base64.urlsafe_b64encode(uuid.uuid4().bytes).rstrip(b'=').decode()
+        sid = base64.urlsafe_b64encode(uuid.uuid4().bytes).rstrip(b'=').decode()
+        site_dir = work / 'site'; site_dir.mkdir()
+        uploaded = {}
 
         class Site(BaseHTTPRequestHandler):
             def log_message(self, *a): pass
+            def redirect(self, to):
+                self.send_response(303); self.send_header('Location', to); self.end_headers()
+            def do_POST(self):
+                if self.path != '/uploads': self.send_response(404); self.end_headers(); return
+                data = self.rfile.read(int(self.headers['Content-Length']))
+                import io, zipfile
+                start = data.index(b'PK\x03\x04'); end = data.rindex(b'\r\n--')
+                with zipfile.ZipFile(io.BytesIO(data[start:end])) as z:   # the generated game, as archipelago.gg reads it
+                    name = next(n for n in z.namelist() if n.endswith('.archipelago'))
+                    (site_dir / name).write_bytes(z.read(name)); uploaded['multidata'] = site_dir / name
+                self.redirect(f'/seed/{sid}')
             def do_GET(self):
-                if self.path == f'/room/{rid}':
+                if self.path == f'/seed/{sid}': body = b'<html>seed</html>'
+                elif self.path == f'/new_room/{sid}': return self.redirect(f'/room/{rid}')
+                elif self.path == f'/room/{rid}':
+                    multidata = uploaded['multidata']
                     if room['server'] is None or room['server'].poll() is not None:   # asleep: wake up on another port
                         room['wakes'] += 1; room['port'] = 38300 + room['wakes']
                         room['server'] = subprocess.Popen([str(AP / 'ArchipelagoServer.exe'), '--port', str(room['port']), str(multidata)],
@@ -57,7 +71,14 @@ def run_resume_flows():
                 self.send_response(200); self.end_headers(); self.wfile.write(body)
         site = ThreadingHTTPServer(('127.0.0.1', 0), Site)
         threading.Thread(target=site.serve_forever, daemon=True).start()
-        link = f'http://127.0.0.1:{site.server_address[1]}/room/{rid}'
+        # The host generates the game and uploads it (--upload): the launcher prints the room link.
+        r = subprocess.run(base[:3] + ['--host', str(yaml.parent), '--player', 'Friend=recommended', '--upload', '--work', str(work / 'host')],
+                           cwd=AP, capture_output=True, text=True, timeout=600,
+                           env=dict(os.environ, NUZ_WEBHOST=f'http://127.0.0.1:{site.server_address[1]}'))
+        (work / 'host.log').write_text(r.stdout + r.stderr, encoding='utf-8')
+        link = next((l.split(' ', 1)[1].strip() for l in r.stdout.splitlines() if l.startswith('ROOM ')), '')
+        rows.append(['PASS' if link.endswith(f'/room/{rid}') and 'multidata' in uploaded else 'FAIL',
+                     'host uploaded the game and got the room link', link])
         first = ['--slot', 'Tester', '--connect', link, '--work', str(work / 'join')]
     try:
         for phase, extra, scen, out in ((1, first, 'save_then_resume.lua', 'results'), (2, ['--resume', 'last'], 'resume.lua', 'results2')):

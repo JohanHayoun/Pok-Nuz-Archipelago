@@ -10,7 +10,7 @@ Runs inside Archipelago's own Python (no separate install). Flows:
 Command line (also used by the automated tests), after the component name:
   --solo <yaml>  |  --host [<yaml dir>] [--player NAME=PRESET ...] [--local-server PORT]
   |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr or room link>  |  --resume last|<id>
-  [--bizhawk <dir>] [--poptracker <exe>|install|none] [--lang fr|en] [--no-client] [--wait]
+  [--bizhawk <dir>] [--poptracker <exe>|install|none] [--lang fr|en] [--no-client] [--wait] [--upload (with --host)]
 The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in this apworld under
 kit/ and extracted to <Archipelago user dir>/nuz_kit/<hash>/ before use.
 """
@@ -97,7 +97,17 @@ T = {
     'done': ('Partie terminée. Votre sauvegarde est conservée.', 'Session over. Your save is kept.'),
     'pick_yamls': ('Choisissez les YAML que des joueurs vous ont envoyés', 'Choose the YAML files players sent you'),
     'host_how': ('Comment héberger ?', 'How do you want to host?'),
-    'host_web': ('Sur archipelago.gg (recommandé, rien à configurer)', 'On archipelago.gg (recommended, nothing to set up)'),
+    'uploading': ('Envoi de la partie sur archipelago.gg et création de la salle…', 'Uploading the game to archipelago.gg and creating the room…'),
+    'upload_failed': ("L'envoi automatique sur archipelago.gg a échoué. La page d'envoi et le dossier de la partie vont s'ouvrir.",
+                      'The automatic upload to archipelago.gg failed. The upload page and the game folder will open.'),
+    'room_ready': ('La partie est prête sur archipelago.gg', 'The game is ready on archipelago.gg'),
+    'room_ready_d': ("Envoyez ce lien aux joueurs : chacun clique « Rejoindre une partie », colle le lien et entre son nom. "
+                     "Le lien marche aussi quand la salle s'est endormie (elle se réveille toute seule).",
+                     'Send this link to the players: each clicks "Join a game", pastes the link and enters their name. '
+                     'The link also works after the room went to sleep (it wakes up by itself).'),
+    'copy': ('Copier', 'Copy'), 'copied': ('Lien copié !', 'Link copied!'), 'close': ('Fermer', 'Close'),
+    'play_as': ('Vous jouez aussi ? Joueur :', 'Playing too? Player:'), 'play_now': ('Jouer maintenant', 'Play now'),
+    'host_web': ('Sur archipelago.gg (recommandé : envoi automatique, rien à configurer)', 'On archipelago.gg (recommended: uploaded for you, nothing to set up)'),
     'host_local': ('Sur ce PC (port à ouvrir sur la box, ou Tailscale/ZeroTier)', 'On this PC (open a port on your router, or use Tailscale/ZeroTier)'),
     'host_web_steps': ("1. La page archipelago.gg/uploads va s'ouvrir, ainsi que le dossier de la partie.\n"
                        "2. Envoyez le fichier {zip} sur la page.\n"
@@ -525,6 +535,36 @@ def _http_get(url: str, timeout=15) -> bytes:
         return r.read(2_000_000)
 
 
+WEBHOST = os.environ.get('NUZ_WEBHOST', 'https://archipelago.gg')   # tests point this at a fake site
+
+
+def upload_game(zip_path: Path, log=print, base=None, timeout=180) -> str:
+    """C263: upload a generated game to archipelago.gg and open a room, as the /uploads page and its
+    "Create New Room" button do (anonymous). Returns the room link."""
+    import urllib.request, http.cookiejar, uuid, re
+    base = (base or WEBHOST).rstrip('/')
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    hdr = {'User-Agent': 'PokemonNuz-launcher'}
+    b = uuid.uuid4().hex
+    body = (f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="{zip_path.name}"\r\n'
+            f'Content-Type: application/zip\r\n\r\n').encode() + zip_path.read_bytes() + f'\r\n--{b}--\r\n'.encode()
+    log(f'uploading {zip_path.name} ({len(body) // 1024} KB) to {base}')
+    req = urllib.request.Request(base + '/uploads', data=body, headers=dict(hdr, **{'Content-Type': f'multipart/form-data; boundary={b}'}))
+    with op.open(req, timeout=timeout) as r:
+        url, page = r.geturl(), r.read(200_000)
+    m = re.search(r'/seed/([A-Za-z0-9_-]{22})', url)
+    if not m:   # the upload page again, with the site's message (flash) in it
+        text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', page.decode('utf-8', 'replace')))
+        msg = next((t for t in re.findall(r'[^.]*(?:error|invalid|not|fail)[^.]*\.', text, re.I)), text[:300])
+        raise RuntimeError(f'upload refused: {msg.strip()[:300]}')
+    with op.open(urllib.request.Request(f'{base}/new_room/{m.group(1)}', headers=hdr), timeout=60) as r:
+        url = r.geturl()
+    if not room_link(url):
+        raise RuntimeError(f'no room was created (ended on {url})')
+    log(f'room created: {url}')
+    return url
+
+
 def room_address(link, log=print, wake=True, get=_http_get) -> str:
     """Wake the room (open its page) and return host:port from its status, or raise Unreachable."""
     base, rid = link
@@ -766,6 +806,7 @@ def run_cli(argv) -> int:
     a.add_argument('--local-server', type=int, default=0); a.add_argument('--bizhawk')
     a.add_argument('--poptracker', help="poptracker.exe, 'install' (download it if needed) or 'none' (default: the GUI's saved choice)")
     a.add_argument('--no-client', action='store_true'); a.add_argument('--lang', default='en')
+    a.add_argument('--upload', action='store_true', help='host: upload to archipelago.gg (NUZ_WEBHOST) and print ROOM <link>')
     a.add_argument('--work'); a.add_argument('--wait', action='store_true', help='keep a local server alive after BizHawk exits')
     a.add_argument('--player', action='append', default=[], metavar='NAME=PRESET',
                    help='host: add a player with recommended settings (' + ', '.join(p[0] for p in PRESETS) + ')')
@@ -800,6 +841,8 @@ def run_cli(argv) -> int:
         z, patches, multidata = generate(players, work / 'out', log)
         log(f'patches: {[p.name for p in patches]}')
         if args.host is not None:
+            if args.upload:
+                print('ROOM', upload_game(z, log), flush=True)
             if args.local_server:
                 s.start_server(multidata, args.local_server); log(f'server on port {args.local_server}')
                 record_game({'kind': 'host', 'multidata': multidata, 'port': args.local_server,
@@ -1222,10 +1265,19 @@ def run_gui(patch_file=None) -> int:
             error('gen_failed', str(e)); log(''); return
         web = choose(L('host_how'), [L('host_web'), L('host_local')]) == 0
         if web:
-            if os.name == 'nt': os.startfile(str(work / 'out'))
-            import webbrowser
-            webbrowser.open('https://archipelago.gg/uploads')
-            info('host_web_steps', zip=z.name)
+            log(L('uploading'))
+            try:
+                link = wait_bg(lambda: upload_game(z, log))
+            except Exception as e:   # site down, no internet, refused: the manual steps as before
+                error('upload_failed', str(e)[-500:]); log('')
+                if os.name == 'nt': os.startfile(str(work / 'out'))
+                import webbrowser
+                webbrowser.open('https://archipelago.gg/uploads')
+                info('host_web_steps', zip=z.name)
+                return
+            (work / 'room_link.txt').write_text(link + '\n', encoding='utf-8')
+            cfg['last_room'] = link; save_config(cfg); log(link)
+            room_window(link, [patch_slot(pp) for pp in patches])
         else:
             port = 38281
             s = Session(log); s.start_server(multidata, port, visible=True)
@@ -1246,6 +1298,9 @@ def run_gui(patch_file=None) -> int:
             if not slot: return
         pw = simpledialog.askstring(L('join'), L('password'), parent=root) or ''
         cfg['address'] = addr; save_config(cfg)
+        join_game(addr, slot, pw, patch_file)
+
+    def join_game(addr, slot, pw='', patch_file=None):
         server = addr.strip()
         if slot:
             log(L('waking') if room_link(addr) else L('downloading'))
@@ -1262,6 +1317,35 @@ def run_gui(patch_file=None) -> int:
             except Exception as e: error('unreachable', str(e)[-600:]); log(''); return
         record_game(join_entry(addr, server, Path(patch_file), slot.strip() if slot else patch_slot(Path(patch_file)), pw))
         launch(Path(patch_file), server, pw)
+
+    def room_window(link, players, selftest_shot=None):
+        """C263: the room is ready: its link (Copy) for the players, and Play now for the host."""
+        w = tk.Toplevel(root); w.title(L('title')); w.transient(root); w.grab_set()
+        f = ttk.Frame(w, padding=14); f.pack(fill='both', expand=True)
+        ttk.Label(f, text=L('room_ready'), font=('Segoe UI', 11, 'bold')).pack(anchor='w')
+        ttk.Label(f, text=L('room_ready_d'), wraplength=520, foreground='#555').pack(anchor='w', pady=(4, 8))
+        row = ttk.Frame(f); row.pack(fill='x')
+        var = tk.StringVar(value=link)
+        ttk.Entry(row, textvariable=var, state='readonly', width=58).pack(side='left', fill='x', expand=True)
+        copied = tk.StringVar()
+
+        def copy():
+            root.clipboard_clear(); root.clipboard_append(link); copied.set(L('copied'))
+        ttk.Button(row, text=L('copy'), command=copy).pack(side='left', padx=6)
+        ttk.Label(f, textvariable=copied, foreground='#2a7a2a').pack(anchor='w')
+        play_row = ttk.Frame(f); play_row.pack(fill='x', pady=(10, 0))
+        ttk.Label(play_row, text=L('play_as')).pack(side='left')
+        me = tk.StringVar(value=cfg.get('name') if cfg.get('name') in players else players[0])
+        ttk.Combobox(play_row, textvariable=me, values=players, state='readonly', width=18).pack(side='left', padx=6)
+        picked = {}
+        ttk.Button(play_row, text=L('play_now'), command=lambda: (picked.update(slot=me.get()), w.destroy())).pack(side='left')
+        ttk.Button(f, text=L('close'), command=w.destroy).pack(anchor='e', pady=(12, 0))
+        if selftest_shot:
+            w.update(); time.sleep(0.3); _capture_window(w, selftest_shot); w.destroy(); return
+        root.wait_window(w)
+        if picked.get('slot'):
+            cfg['address'] = link; save_config(cfg)
+            join_game(link, picked['slot'])
 
     def do_resume():
         if busy(): return
@@ -1384,6 +1468,8 @@ def run_gui(patch_file=None) -> int:
                     ('Chima', None, Path('chima.yaml'), 'YAML: chima.yaml')])
                 form.update(); time.sleep(0.3)
                 _capture_window(form, os.path.join(selftest, f'host_{lang}.bmp')); form.destroy()
+                room_window('https://archipelago.gg/room/AbCdEfGhIjKlMnOpQrStUv', ['Ash', 'Misty'],
+                            selftest_shot=os.path.join(selftest, f'room_{lang}.bmp'))
                 advanced_form(root, {'game_text_speed': 'fast'}, selftest_shot=os.path.join(selftest, f'advanced_{lang}.bmp'))
                 if load_games():
                     form = do_resume(); form.update(); time.sleep(0.3)
