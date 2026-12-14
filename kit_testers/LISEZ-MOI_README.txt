@@ -29,6 +29,12 @@ poptracker.exe. Ensuite il s'ouvre et se connecte tout seul à chaque partie, av
 votre langue (bouton « PopTracker… » pour changer).
 Vos touches et manettes BizHawk sont gardées d'une partie Nuz' à l'autre.
 
+NOUVEAU (à tester) : cochez « Tout dans une fenêtre » sur l'écran principal. Le jeu, le tracker et le
+client Archipelago s'ouvrent réunis dans une seule fenêtre (bouton « Client et Lua » pour le volet du
+bas, « Tracker à gauche / à droite », taille mémorisée). Cliquez dans le jeu pour jouer. Si une touche ou
+la manette ne répond pas, cliquez « Détacher les fenêtres » (ou fermez la fenêtre commune) : tout
+revient en fenêtres séparées sans arrêter la partie. Dites-nous ce qui marche ou pas.
+
 UN BUG ? Appuyez sur F12 (clavier) ou maintenez L + R + Select une seconde, juste quand ça arrive.
 Le jeu enregistre une capture, l'état du jeu et votre sauvegarde (message « Bug saved » à l'écran).
 Tout est dans le dossier nuz_logs du dossier d'Archipelago (un dossier par session de jeu, les bugs
@@ -55,6 +61,11 @@ You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon Leaf
      send you nothing. You can also add YAML files players sent. On archipelago.gg (recommended): the
      game is uploaded for you, you get the room link to copy for the players, and "Play now" if you
      play too. Or on your PC.
+NEW (please test): tick "All in one window" on the main screen. The game, the tracker and the
+Archipelago client open together in one window ("Client and Lua" button for the bottom drawer,
+"Tracker left / right", size remembered). Click in the game to play. If a key or the gamepad does not
+respond, click "Detach windows" (or close the shared window): everything goes back to separate windows
+and the game goes on. Tell us what works and what does not.
 First time only: you are asked for the BizHawk folder and your ROM.
 Always start the game with this button (not BizHawk directly): it protects your saves.
 Tracker (optional): the first time, the button offers PopTracker. "Download and install it" does it for

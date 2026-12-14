@@ -129,6 +129,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Parties mélangées avec d'autres jeux (C264).** Héberger avec des YAML d'autres jeux fonctionne si leurs mondes sont installés (testé avec Hollow Knight). Deux corrections : la fenêtre de la salle ne plante plus quand aucun joueur n'est un joueur Nuz' ; quand les autres jeux sont trop petits pour accueillir les Pokémon d'un joueur Nuz' (règle par défaut « Objets non locaux » en partie à plusieurs, ex. ChecksFinder et ses 25 emplacements pour 43 Pokémon), le lanceur l'explique clairement au lieu d'afficher l'erreur brute. Test : `tests/test_presets.py`.
 
+**Tout dans une fenêtre (C265, à tester).** Nouvelle case « Tout dans une fenêtre » dans le lanceur, d'après Nuz' Studio de Piway : le jeu, le tracker, le client Archipelago et la console Lua réunis dans une seule fenêtre. Chaque programme garde sa propre fenêtre (sans bord, posée sur sa zone), pour que BizHawk reçoive toujours le clavier. « Détacher les fenêtres » ou la fermeture de la fenêtre commune rendent les fenêtres séparées sans arrêter la partie. Vérifié : 17 tests avec des programmes de substitution et une vraie partie jusqu'à Jadielle. Reste à vérifier par un joueur : clavier et manette dans la fenêtre commune, écrans à haute résolution.
+
 ## Références
 
 | | SHA-256 |

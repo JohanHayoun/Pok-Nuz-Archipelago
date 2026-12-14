@@ -63,6 +63,55 @@ def shoot_windows(pids, outdir):
     (outdir / 'windows.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
+def _grab(hwnd):
+    """PrintWindow capture of one window: (x, y, w, h, bgr bytes, stride) or None."""
+    user32, gdi32 = ctypes.windll.user32, ctypes.windll.gdi32
+    rect = wintypes.RECT(); user32.GetWindowRect(hwnd, ctypes.byref(rect))
+    w, h = rect.right - rect.left, rect.bottom - rect.top
+    if w <= 0 or h <= 0 or w * h > 4000 * 3000: return None
+    src = user32.GetWindowDC(hwnd); mem = gdi32.CreateCompatibleDC(src)
+    bmp = gdi32.CreateCompatibleBitmap(src, w, h); gdi32.SelectObject(mem, bmp)
+    user32.PrintWindow(hwnd, mem, 2)
+    header = struct.pack('<IiiHHIIiiII', 40, w, -h, 1, 24, 0, 0, 0, 0, 0, 0)
+    stride = (w * 3 + 3) & ~3; buf = ctypes.create_string_buffer(stride * h)
+    gdi32.GetDIBits(mem, bmp, 0, h, buf, ctypes.c_char_p(header), 0)
+    gdi32.DeleteObject(bmp); gdi32.DeleteDC(mem); user32.ReleaseDC(hwnd, src)
+    return rect.left, rect.top, w, h, buf.raw, stride
+
+
+def shoot_dock(title_start, out):
+    """C265: picture of the all-in-one window: the dock and the windows it owns, each captured with PrintWindow and
+    pasted at its place (other programs on the screen are never captured). Returns the owned windows' titles."""
+    user32 = ctypes.windll.user32
+    user32.GetWindowLongPtrW.restype = ctypes.c_ssize_t
+    user32.GetWindowLongPtrW.argtypes = [wintypes.HWND, ctypes.c_int]
+    wins = []
+    @ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
+    def cb(hwnd, _):
+        if user32.IsWindowVisible(hwnd):
+            n = user32.GetWindowTextLengthW(hwnd); b = ctypes.create_unicode_buffer(n + 1); user32.GetWindowTextW(hwnd, b, n + 1)
+            wins.append((hwnd, b.value, user32.GetWindowLongPtrW(hwnd, -8)))
+        return True
+    user32.EnumWindows(cb, 0)
+    dock = next((h for h, t, _ in wins if t.startswith(title_start)), None)
+    if not dock: return None
+    owned = [(h, t) for h, t, o in wins if o == dock]
+    base = _grab(dock)
+    if not base: return None
+    X, Y, W, H, data, stride = base
+    canvas = [bytearray(data[y * stride:y * stride + W * 3]) for y in range(H)]
+    for h, _ in reversed(owned):          # EnumWindows is top first: paste bottom first
+        g = _grab(h)
+        if not g: continue
+        x, y, w, hh, d, st = g
+        x0, x1 = max(x, X), min(x + w, X + W)
+        if x1 <= x0: continue
+        for row in range(max(y, Y), min(y + hh, Y + H)):
+            r = d[(row - y) * st:(row - y) * st + w * 3]
+            canvas[row - Y][(x0 - X) * 3:(x1 - X) * 3] = r[(x0 - x) * 3:(x1 - x) * 3]
+    png(out, W, H, [bytes(r) for r in canvas])
+    return [t for _, t in owned]
+
 def diagnose(work):
     d = work / 'stall'; d.mkdir(exist_ok=True)
     p1 = procs(); time.sleep(10); p2 = procs()
