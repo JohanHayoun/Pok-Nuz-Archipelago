@@ -59,6 +59,16 @@ if zips:
     flat = re.sub(r':\s+', ': ', b)
     check('advanced options reach the game', 'Vitesse du texte: Fast' in flat and 'Taux de capture minimal: 50' in flat,
           [l for l in flat.split('\n') if 'Vitesse' in l or 'capture minimal' in l])
+# C264: a multiworld whose other games are too small for a Nuz' player's non-local Pokémon fails with a clear message.
+mixed = work / 'mixed'; mixed.mkdir()
+(mixed / 'nuz.yaml').write_text(play.make_yaml('Ash', play.PRESETS[0][5]), encoding='utf-8')
+(mixed / 'other.yaml').write_text('name: Other\ngame: ChecksFinder\nChecksFinder: {}\n', encoding='utf-8')
+r = subprocess.run([str(ap / 'ArchipelagoGenerate.exe'), '--player_files_path', str(mixed), '--outputpath', str(work / 'mixed_out')],
+                   cwd=ap, capture_output=True, text=True, input='\n')
+msg = play.explain_generation_error(r.stdout + r.stderr, False) or ''
+check('too-small other games: clear message', r.returncode != 0 and 'Ash' in msg and '43' in msg and 'Add a player' in msg,
+      msg or (r.stdout + r.stderr)[-600:])
+check('other generation errors keep the raw text', play.explain_generation_error('Traceback: something else', True) is None)
 print('TOTAL', ok, '/', total)
 shutil.rmtree(work, ignore_errors=True)
 sys.exit(0 if ok == total else 1)
