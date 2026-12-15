@@ -28,7 +28,8 @@ You need Windows, [Archipelago](https://github.com/ArchipelagoMW/Archipelago/rel
 
 1. Double-click `pokemon_nuz.apworld` (or Archipelago Launcher > "Install APWorld").
 2. Open the Archipelago Launcher and click the **Pokemon Nuz'** card.
-3. The first time, give the BizHawk folder and your ROM. PopTracker is offered too.
+3. The first time, give the BizHawk folder and your ROM. No BizHawk 2.11.1? The card installs it for you
+   (official build), and PopTracker too.
 
 Every button is explained in [LISEZ-MOI_README.txt](kit_testers/LISEZ-MOI_README.txt) (French and English).
 
