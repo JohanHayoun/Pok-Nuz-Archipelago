@@ -11,6 +11,7 @@ Without `NUZ_VIEWS` PopTracker is unchanged.
 Checked on Windows 11 (2026-12-15): five views (`map_layout_vertical,overworld,item_grid,event_grid,fly_unlock_grid`)
 open with the Nuz' pack; a click on an item in the `item_grid` view lights it in the main window too (shared state).
 Map tabs follow the player in every view: each view's tabs listen to the pack's `ActivateTab` hint (trackerview.cpp).
+C273: a hovered item shows its name in a tooltip (the views have no toolbar, where PopTracker's main window writes it).
 
 PopTracker is GPL-3.0: a build we ship must come with this patch and these steps (source of the changes).
 
@@ -33,7 +34,8 @@ The GNU tools (libtool, windres, meson) break on `D:\Apps\Beta LeafGreen`; the b
 5. `py -3 patch_poptracker.py poptracker-src`
 6. `meson setup build -Dcpp_args="-I$L/include" -Dcpp_link_args="-L$L/lib -lpng -ljpeg -limm32 -lwinmm -lversion"`
    with `L=D:/Apps/nuzbuild/poptracker-src/win32-lib/x86_64` (no `realpath`), then `meson compile -C build`.
-   Result: `build/poptracker.exe`, static (system DLLs only). Run it next to PopTracker's `assets/` folder.
+   Result: `build/poptracker.exe`, static (system DLLs only); `strip -o poptracker_nuz.exe build/poptracker.exe`
+   (94 MB with debug symbols, 15 MB stripped). Run it next to PopTracker's `assets/` folder.
 
 First start of a portable PopTracker asks two questions; pre-answer them in
 `portable-config/PopTracker/PopTracker.json`: `{"check_for_updates": false, "add_emo_packs": false}`.

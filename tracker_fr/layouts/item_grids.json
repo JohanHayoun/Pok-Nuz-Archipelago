@@ -41,10 +41,10 @@
         "content": [
           {
             "type": "group",
-            "header": "Niveau Limite Actuel",
+            "header": "Niveau limite",
             "content": {
               "type": "itemgrid",
-              "item_width": 96,
+              "item_width": 64,
               "item_height": 54,
               "rows": [
                 [
@@ -66,7 +66,7 @@
               "content": [
                 {
                   "type": "itemgrid",
-                  "item_width": 54,
+                  "item_width": 48,
                   "item_height": 54,
                   "item_margin": "0,0",
                   "rows": [
@@ -83,7 +83,7 @@
                 },
                 {
                   "type": "itemgrid",
-                  "item_width": 54,
+                  "item_width": 48,
                   "item_height": 20,
                   "item_margin": "0,0",
                   "rows": [
@@ -96,7 +96,7 @@
                 },
                 {
                   "type": "itemgrid",
-                  "item_width": 324,
+                  "item_width": 288,
                   "item_height": 18,
                   "item_margin": "0,0",
                   "rows": [
@@ -209,10 +209,10 @@
         "content": [
           {
             "type": "group",
-            "header": "Niveau Limite Actuel",
+            "header": "Niveau limite",
             "content": {
               "type": "itemgrid",
-              "item_width": 96,
+              "item_width": 64,
               "item_height": 54,
               "rows": [
                 [
@@ -234,7 +234,7 @@
               "content": [
                 {
                   "type": "itemgrid",
-                  "item_width": 54,
+                  "item_width": 48,
                   "item_height": 54,
                   "item_margin": "0,0",
                   "rows": [
@@ -251,7 +251,7 @@
                 },
                 {
                   "type": "itemgrid",
-                  "item_width": 54,
+                  "item_width": 48,
                   "item_height": 20,
                   "item_margin": "0,0",
                   "rows": [
@@ -264,7 +264,7 @@
                 },
                 {
                   "type": "itemgrid",
-                  "item_width": 324,
+                  "item_width": 288,
                   "item_height": 18,
                   "item_margin": "0,0",
                   "rows": [
@@ -342,7 +342,7 @@
     "content": [
       {
         "type": "group",
-        "header": "Niveau Limite Actuel",
+        "header": "Niveau limite",
         "dock": "top",
         "content": {
           "type": "itemgrid",

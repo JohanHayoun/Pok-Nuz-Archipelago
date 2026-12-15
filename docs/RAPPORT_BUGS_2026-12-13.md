@@ -141,6 +141,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Pokémon reçus bloqués avec la Rotation d'équipe (C272).** Bêta du 15/12 à trois joueurs : les objets envoyés par les autres joueurs n'arrivaient jamais (Pokémon, puis tout ce qui suivait) ; le client affichait « delivery suspended (journal-unavailable) ». Depuis C252, l'avis en jeu s'affiche pour chaque Pokémon reçu, mais le journal de réception de la Rotation d'équipe vérifiait encore l'ancienne règle et refusait donc les Pokémon trouvés par un autre joueur. Corrigé : la file reprend dès la mise à jour, sans rien perdre (les objets en attente arrivent dans l'ordre). Les objets envoyés par le serveur lui-même (`/send`, inventaire de départ) sont aussi acceptés. Le niveau limite du tracker ne disparaît plus pendant les combats.
 
+**Retours de la bêta du 15/12 (C273).** Atlas : la ligne « Niveau limite + Équipe par ancienneté » était trop large pour la colonne de droite, le 6e Pokémon était coupé ; elle est plus compacte (Pokémon un peu plus petits, titre « Niveau limite »). Atlas : survoler un objet affiche maintenant son nom dans une bulle (la fenêtre classique l'écrit dans sa barre d'outils, que les panneaux de l'Atlas n'ont pas). Normal, pas un bug : pas d'objectif de zone à Argenta, Safrania et Lavanville (aucun Pokémon sauvage, donc pas de check, règle C53) ; l'expérience « Gen VIII » donne 100 % aux Pokémon qui n'ont pas combattu seulement quand le Multi Exp est obtenu (objet du multiworld) et activé depuis le sac ; les Pokémon offerts (Lokhlass, Magicarpe…) suivent l'option « Cadeaux, fossiles et autres rencontres », Vanilla par défaut.
+
 ## Références
 
 | | SHA-256 |
