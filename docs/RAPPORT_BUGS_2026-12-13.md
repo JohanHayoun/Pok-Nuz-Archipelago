@@ -139,6 +139,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Une seule case (C270).** Le lanceur n'a plus qu'une case, « Tout dans une fenêtre (Atlas) », cochée par défaut. La décocher redonne les fenêtres séparées.
 
+**Pokémon reçus bloqués avec la Rotation d'équipe (C272).** Bêta du 15/12 à trois joueurs : les objets envoyés par les autres joueurs n'arrivaient jamais (Pokémon, puis tout ce qui suivait) ; le client affichait « delivery suspended (journal-unavailable) ». Depuis C252, l'avis en jeu s'affiche pour chaque Pokémon reçu, mais le journal de réception de la Rotation d'équipe vérifiait encore l'ancienne règle et refusait donc les Pokémon trouvés par un autre joueur. Corrigé : la file reprend dès la mise à jour, sans rien perdre (les objets en attente arrivent dans l'ordre). Les objets envoyés par le serveur lui-même (`/send`, inventaire de départ) sont aussi acceptés. Le niveau limite du tracker ne disparaît plus pendant les combats.
+
 ## Références
 
 | | SHA-256 |
