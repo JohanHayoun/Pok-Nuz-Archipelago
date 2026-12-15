@@ -14,6 +14,8 @@ Nothing here starts or stops a program: play.py does that; the dock only finds t
 C267, Atlas layout (Nuz' Studio's "Atlas" profile): with our PopTracker build (native/poptracker_views), PopTracker
 opens one window per pack layout ("PopTracker view: <key>"), all showing the same tracker. The dock puts them in two
 columns around the game, each pane with its title; the main PopTracker window goes to the drawer.
+C268: under the right column, the item history ("who sent what to whom"), read from the Archipelago client's own
+log file (its FileLog lines are the server's messages as text), like Archipelago's text client.
 """
 import ctypes
 import os
@@ -47,6 +49,9 @@ TEXTS = {
     'view:main_item_layout_vertical': ('Équipe, objectif et objets', 'Team, objective and items'),
     'view:item_grid': ('Objets', 'Items'),
     'view:event_grid': ('Événements', 'Events'),
+    'history': ('Historique des objets', 'Item history'),
+    'history_mine': ('Seulement les miens', 'Only mine'),
+    'history_wait': ('En attente du client Archipelago…', 'Waiting for the Archipelago client…'),
     'hint': ('Cliquez dans le jeu pour jouer. Fermer cette fenêtre rend les fenêtres séparées, la partie continue.',
              'Click in the game to play. Closing this window gives the separate windows back; the game goes on.'),
 }
@@ -57,8 +62,84 @@ ATLAS = {'left': ('map_layout_vertical', 'overworld', 'fly_unlock_grid'), 'right
 ATLAS_LEFT_SHARES = (0.5, 0.36, 0.14)   # heights of the left column's panels
 
 
+ATLAS_RIGHT_SHARES = (0.70, 0.30)   # team/items panel, item history (C268)
+
+
 def atlas_views():
     return ATLAS['left'] + ATLAS['right']
+
+
+# ------------------------------------------------------------------------------------- item history (C268)
+LOG_LINE = re.compile(r'^\[(\w+) at \d{4}-\d\d-\d\d (\d\d:\d\d):\d\d,\d+\]: ?(.*)$')
+MSG_SENT = re.compile(r'^(?P<a>.+?) sent (?P<item>.+) to (?P<b>.+?) \((?P<loc>.+)\)$')
+# Server lines that only fill the history: its help text, trackers and text clients joining or leaving
+MSG_NOISE = re.compile(r"^Now that you are connected|^.+ \(Team #\d+\) (tracking|viewing) .+ has (joined|left)|"
+                       r"^.+ has (joined|left) .*'(Tracker|TextOnly)'")
+MSG_FOUND = re.compile(r'^(?P<a>.+?) found their (?P<item>.+) \((?P<loc>.+)\)$')
+
+
+def find_client_log(logs_dir, pid):
+    """The Archipelago client's log file: Archipelago names the process on the first line."""
+    from pathlib import Path
+    if not pid or not logs_dir:
+        return None
+    try:
+        files = sorted(Path(logs_dir).glob('*Client_*.txt'), key=lambda f: f.stat().st_mtime, reverse=True)[:8]
+    except OSError:
+        return None
+    for f in files:
+        try:
+            with open(f, 'rb') as fh:
+                first = fh.readline(400).decode('utf-8', 'replace')
+        except OSError:
+            continue
+        if re.search(rf'\bprocess {int(pid)}\b', first):
+            return f
+    return None
+
+
+class LogTail:
+    """Reads the new FileLog messages of a client log file: [(time 'HH:MM', text)]."""
+
+    def __init__(self, path):
+        self.path, self.pos, self.last_is_msg = path, 0, False
+
+    def read(self):
+        try:
+            with open(self.path, 'rb') as fh:
+                fh.seek(self.pos)
+                data = fh.read()
+        except OSError:
+            return []
+        end = data.rfind(b'\n')
+        if end < 0:
+            return []
+        self.pos += end + 1
+        out = []
+        for line in data[:end].decode('utf-8', 'replace').lstrip('\ufeff').splitlines():
+            m = LOG_LINE.match(line)
+            if m:
+                self.last_is_msg = m.group(1) == 'FileLog'
+                if self.last_is_msg:
+                    out.append([m.group(2), m.group(3)])
+            elif self.last_is_msg and line.strip() and out:
+                out[-1][1] += '\n' + line
+        return [tuple(o) for o in out if not MSG_NOISE.match(o[1])]
+
+
+def message_parts(text, me):
+    """(parts, involves_me): parts = [(text, tag)] for the history's colors."""
+    who = lambda n: (n, 'me' if n == me else 'player')
+    m = MSG_SENT.match(text)
+    if m:
+        return [who(m['a']), (' → ', 'sys'), (m['item'], 'item'), (' → ', 'sys'), who(m['b']),
+                (f"  ({m['loc']})", 'loc')], me in (m['a'], m['b'])
+    m = MSG_FOUND.match(text)
+    if m:
+        return [who(m['a']), (' : ', 'sys'), (m['item'], 'item'), (f"  ({m['loc']})", 'loc')], m['a'] == me
+    if text.startswith('[Hint]'):
+        return [(text, 'hint')], bool(me) and me in text
+    return [(text, 'sys')], False
 TRACKER_MIN = 460   # the pack's item column (zone objective) is 420 wide
 
 if os.name == 'nt':
@@ -209,13 +290,16 @@ class Dock:
     layout or closes the dock."""
 
     def __init__(self, master, pids, lang='en', settings=None, on_settings=None, log=print, find_timeout=120,
-                 layout='classic'):
+                 layout='classic', history=None):
         import tkinter as tk
         from tkinter import ttk
         self.tk, self.ttk = tk, ttk
         self.pids, self.log, self.on_settings = pids, log, on_settings
         self.fr = lang == 'fr'
         self.atlas = layout == 'atlas'
+        # history (C268, Atlas): {'logs': Archipelago's logs folder, 'me': this player's slot name}
+        self.history = dict(history) if (history and self.atlas) else None
+        self.messages, self.tail = [], None
         self.settings = dict(settings or {})
         self.roles = ROLES + (tuple('view:' + k for k in atlas_views()) if self.atlas else ())
         self.guests = {}
@@ -262,6 +346,8 @@ class Dock:
         self.boxes, self.panes = {}, {}
         for r in self.roles:
             self._pane(r)
+        if self.history:
+            self._history_box()
         self.vpane.add(self.hpane, stretch='always')
         self.drawer_open = bool(self.settings.get('drawer', False))
         self.tracker_left = bool(self.settings.get('tracker_left', False))
@@ -331,8 +417,11 @@ class Dock:
                 hs = self.settings.get('atlas_left_h') or [int(h * f) for f in ATLAS_LEFT_SHARES]
                 for k, ph in zip(ATLAS['left'], hs):
                     self.columns['left'].add(self.boxes['view:' + k], stretch='always', minsize=60, height=ph)
+                rh = self.settings.get('atlas_right_h') or [int(h * f) for f in ATLAS_RIGHT_SHARES]
                 for k in ATLAS['right']:
-                    self.columns['right'].add(self.boxes['view:' + k], stretch='always', minsize=120)
+                    self.columns['right'].add(self.boxes['view:' + k], stretch='always', minsize=120, height=rh[0])
+                if self.history:
+                    self.columns['right'].add(self.history_box, stretch='never', minsize=80, height=rh[1])
             return
         # The tracker keeps its width (PopTracker does not shrink its layouts: too narrow = cropped); the game
         # takes the rest when the window grows. Tall and narrow, the pack shows its vertical layout (C266).
@@ -377,6 +466,11 @@ class Dock:
                 hs = [self.boxes['view:' + k].winfo_height() for k in ATLAS['left']]
                 if all(h > 1 for h in hs):
                     self.settings['atlas_left_h'] = hs
+                if self.history:
+                    rh = [self.boxes['view:' + ATLAS['right'][0]].winfo_height(), self.history_box.winfo_height()]
+                    if all(h > 1 for h in rh):
+                        self.settings['atlas_right_h'] = rh
+                self.settings['history_mine'] = bool(self.history_mine.get()) if self.history else False
             elif self.boxes['tracker'].winfo_width() > 1:
                 self.settings['tracker_w'] = self.boxes['tracker'].winfo_width()
             if self.drawer_open and self.drawer.winfo_height() > 1:
@@ -425,10 +519,78 @@ class Dock:
                         g.attach(self.frame_hwnd())
                     self.state[role] = 'ok'
                     self.log(f'one window: {role} attached ({window_title(h)!r})')
+        if self.history:
+            self.read_history(pids.get('client'))
         self.ticks_left -= 1
         self.update_status()
         self.follow()
         self.top.after(500, self.tick)
+
+    # ----------------------------------------------------------------------------- item history (C268)
+    def _history_box(self):
+        tk, ttk = self.tk, self.ttk
+        box = self.history_box = ttk.Frame(self.columns['right'], style='Pane.TFrame')
+        head = ttk.Frame(box, style='Head.TFrame', padding=(8, 2))
+        head.pack(fill='x')
+        ttk.Label(head, text=self.L('history'), style='Head.TLabel').pack(side='left')
+        self.history_mine = tk.BooleanVar(value=bool(self.settings.get('history_mine', False)))
+        tk.Checkbutton(head, text=self.L('history_mine'), variable=self.history_mine, command=self.render_history,
+                       bg='#1e293b', fg='#cbd5e1', selectcolor='#0f172a', activebackground='#1e293b',
+                       activeforeground='#f8fafc', bd=0, highlightthickness=0, font=('Segoe UI', 9)).pack(side='right')
+        body = ttk.Frame(box, style='Pane.TFrame')
+        body.pack(fill='both', expand=True)
+        bar = ttk.Scrollbar(body, orient='vertical')
+        bar.pack(side='right', fill='y')
+        t = self.history_text = tk.Text(body, bg='#000000', fg='#94a3b8', bd=0, highlightthickness=0, wrap='word',
+                                        font=('Segoe UI', 9), padx=6, pady=4, yscrollcommand=bar.set, cursor='arrow')
+        bar.configure(command=t.yview)
+        t.pack(fill='both', expand=True)
+        for tag, color in (('time', '#475569'), ('me', '#facc15'), ('player', '#60a5fa'), ('item', '#c084fc'),
+                           ('loc', '#4ade80'), ('hint', '#fb923c'), ('sys', '#94a3b8')):
+            t.tag_configure(tag, foreground=color)
+        t.insert('end', self.L('history_wait'), 'sys')
+        t.configure(state='disabled')
+
+    def read_history(self, client_pid):
+        if not self.tail:
+            path = find_client_log(self.history.get('logs'), client_pid)
+            if not path:
+                return
+            self.tail = LogTail(path)
+            self.log(f'one window: item history from {path.name}')
+        new = self.tail.read()
+        if not new:
+            return
+        self.messages = (self.messages + new)[-1500:]
+        self.render_history(new if len(self.messages) > len(new) else None)
+
+    def render_history(self, new=None):
+        """new: only these messages are added; None: everything is drawn again (filter changed)."""
+        t = self.history_text
+        at_end = t.yview()[1] > 0.98
+        t.configure(state='normal')
+        if new is None:
+            t.delete('1.0', 'end')
+        mine = self.history_mine.get()
+        shown = 0
+        for when, text in (new if new is not None else self.messages):
+            parts, involves_me = message_parts(text, self.history.get('me'))
+            if mine and not involves_me:
+                continue
+            if t.index('end-1c') != '1.0':
+                t.insert('end', '\n')
+            if when:
+                t.insert('end', when + '  ', 'time')
+            for chunk, tag in parts:
+                t.insert('end', chunk, tag)
+            shown += 1
+        t.configure(state='disabled')
+        if at_end or new is None:
+            t.see('end')
+
+    def history_lines(self):
+        """The history as shown (tests)."""
+        return self.history_text.get('1.0', 'end-1c').splitlines() if self.history else []
 
     def frame_hwnd(self):
         return int(self.top.wm_frame(), 16)

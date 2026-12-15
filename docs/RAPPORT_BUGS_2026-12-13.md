@@ -133,6 +133,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Disposition Atlas (C267, à tester).** Avec « Tout dans une fenêtre », la nouvelle case « Panneaux de tracker autour du jeu (Atlas) » (cochée par défaut) reprend la disposition Atlas de Nuz' Studio : à gauche la carte qui suit le joueur, la carte de Kanto et les destinations de Vol ; au centre le jeu ; à droite l'équipe, l'objectif de zone et les objets. Le tracker complet, le client et la console Lua sont dans le tiroir du bas. Elle utilise notre version de PopTracker (0.36.0 + un petit correctif qui ouvre un panneau par disposition du pack, tous sur le même tracker), fournie dans l'apworld avec son correctif (licence GPL). Sans elle, la fenêtre commune reprend la disposition classique.
 
+**Historique des objets (C268).** Sous la colonne de droite de la disposition Atlas, un panneau « Historique des objets » montre qui a envoyé quel objet à qui, comme le client texte d'Archipelago (couleurs : vous, les autres joueurs, les objets, les lieux ; case « Seulement les miens »). Il lit le journal du client Archipelago, sans connexion supplémentaire au serveur.
+
 ## Références
 
 | | SHA-256 |

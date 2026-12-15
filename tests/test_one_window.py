@@ -31,6 +31,9 @@ r.mainloop()
 results = []
 
 
+sys.stdout.reconfigure(errors="backslashreplace")
+
+
 def check(name, ok, detail=''):
     results.append(ok)
     print(('PASS ' if ok else 'FAIL ') + name + (f'  ({detail})' if detail and not ok else ''))
@@ -159,8 +162,21 @@ def atlas():
         saved = {}
         root = tk.Tk(); root.withdraw()
         pids = {r: p.pid for r, p in procs.items()}
+        # C268: the client's log file, as Archipelago writes it (an older client's log must be ignored)
+        import tempfile
+        from pathlib import Path
+        logs = Path(tempfile.mkdtemp(prefix='nuz_hist_'))
+        (logs / 'BizHawkClient_old.txt').write_text('\ufeff[root at 2026-12-15 01:00:00,000]: Archipelago (0.6.8) logging initialized on Windows process 1 running\n'
+                                                     '[FileLog at 2026-12-15 01:00:01,000]: Old found their Old Item (Old Place)\n', encoding='utf-8')
+        clog = logs / 'BizHawkClient_new.txt'
+        clog.write_text(f'\ufeff[root at 2026-12-15 02:00:00,000]: Archipelago (0.6.8) logging initialized on Windows process {procs["client"].pid} running Python\n'
+                        '[Client at 2026-12-15 02:00:01,000]: Connected\n'
+                        "[FileLog at 2026-12-15 02:00:02,000]: Ash (Team #1) playing Pokemon Nuz' has joined. Client(0.6.8), ['AP'].\n"
+                        '[FileLog at 2026-12-15 02:00:02,000]: Now that you are connected, you can use !help to list commands.\n'
+                        "[FileLog at 2026-12-15 02:00:03,000]: Ash (Team #1) tracking Pokemon Nuz' has joined. Client(0.5.1), ['PopTracker', 'NoText', 'Tracker'].\n"
+                        '[FileLog at 2026-12-15 02:01:04,707]: Ash found their HM02 Fly (Nuzlocke : Route 1)\n', encoding='utf-8')
         d = ow.Dock(root, lambda: pids, lang='fr', settings={'geometry': '1500x860+20+20'}, on_settings=saved.update,
-                    log=lambda m: None, layout='atlas')
+                    log=lambda m: None, layout='atlas', history={'logs': logs, 'me': 'Ash'})
 
         def pump(sec):
             end = time.time() + sec
@@ -184,6 +200,30 @@ def atlas():
         check('atlas: full tracker window in the closed drawer (off-screen, running)',
               ow.window_rect(d.guests['tracker'].hwnd)[0] < left - 1000 and procs['tracker'].poll() is None)
         check('atlas: status shows the panels', 'Panneaux 4/4' in d.status.get(), d.status.get())
+        lines = d.history_lines()
+        check('history: reads only this client\'s log, server messages only',
+              len(lines) == 2 and 'Ash found' not in lines[1] and 'HM02 Fly' in lines[1] and not any(w in l for l in lines for w in ('Old', 'Connected', 'Now that', 'tracking')), str(lines))
+        with open(clog, 'a', encoding='utf-8') as fh:
+            fh.write('[FileLog at 2026-12-15 02:02:10,000]: Misty sent Bike Voucher to Ash (Cerulean Gym)\n'
+                     '[FileLog at 2026-12-15 02:02:11,000]: Brock sent Mushroom to Luigi (World 1-1)\n'
+                     '[FileLog at 2026-12-15 02:02:12,000]: Ash sent Moon Stone to Bro')   # line not finished yet
+        pump(1.5)
+        lines = d.history_lines()
+        check('history: new lines appear (an unfinished line waits)',
+              len(lines) == 4 and 'Misty → Bike Voucher → Ash' in lines[2] and 'Moon Stone' not in '\n'.join(lines), str(lines))
+        t = d.history_text
+        check('history: colors (other player, item, me)', 'player' in t.tag_names('4.8') and 'item' in t.tag_names('3.17')
+              and 'me' in t.tag_names('3.' + str(lines[2].index('→ Ash') + 3)), str(lines[2]))
+        with open(clog, 'a', encoding='utf-8') as fh:
+            fh.write('ck (Mt. Moon)\n')
+        pump(1.5)
+        d.history_mine.set(True); d.render_history(); pump(0.3)
+        mine = d.history_lines()
+        check('history: "only mine" keeps my items', len(mine) == 3 and not any('Brock →' in l for l in mine)
+              and any('Moon Stone → Brock' in l for l in mine), str(mine))
+        hb, tv = d.history_box, d.boxes['view:' + ow.ATLAS['right'][0]]
+        check('history: under the team panel, same column', abs(hb.winfo_rootx() - tv.winfo_rootx()) < 3
+              and hb.winfo_rooty() > tv.winfo_rooty() + tv.winfo_height() - 3 and hb.winfo_height() >= 80)
         d.swap(); pump(1)
         check('atlas: swap puts the team column on the left',
               ow.window_rect(d.guests['view:' + ow.ATLAS['right'][0]].hwnd)[0] < ow.window_rect(d.guests['game'].hwnd)[0])
@@ -191,7 +231,8 @@ def atlas():
         check('atlas: drawer open shows the full tracker', near(ow.window_rect(d.guests['tracker'].hwnd), rect('tracker')))
         d.close(); pump(0.5)
         check('atlas: layout remembered (column widths, left heights)',
-              saved.get('atlas_left_w', 0) > 0 and saved.get('atlas_right_w', 0) >= ow.TRACKER_MIN and len(saved.get('atlas_left_h', [])) == 3,
+              saved.get('atlas_left_w', 0) > 0 and saved.get('atlas_right_w', 0) >= ow.TRACKER_MIN and len(saved.get('atlas_left_h', [])) == 3
+              and len(saved.get('atlas_right_h', [])) == 2 and saved.get('history_mine') is True,
               str(saved))
         root.destroy()
     finally:

@@ -189,6 +189,7 @@ if args.flow in ('onewindow', 'atlas'):
     if args.flow == 'atlas':
         roles += ['view:map_layout_vertical', 'view:overworld', 'view:fly_unlock_grid', 'view:main_item_layout_vertical']
         rows.append(['PASS' if 'one window: atlas layout' in text else 'FAIL', 'one window: Atlas layout used (our PopTracker build)', ''])
+        rows.append(['PASS' if 'one window: item history from BizHawkClient_' in text else 'FAIL', 'one window: item history reads the client log (C268)', ''])
     for role in roles:
         rows.append(['PASS' if f'one window: {role} attached' in text else 'FAIL', f'one window: {role} attached', ''])
     owned = max(dock_seen, key=len) if dock_seen else []

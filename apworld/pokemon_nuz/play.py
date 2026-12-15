@@ -943,7 +943,8 @@ def run_cli(argv) -> int:
         from .one_window import Dock
         tk_root = tk.Tk(); tk_root.withdraw()
         log(f'one window: {layout} layout')
-        dock = Dock(tk_root, s.pids, args.lang, cfg.get('one_window_layout'), log=log, layout=layout)
+        dock = Dock(tk_root, s.pids, args.lang, cfg.get('one_window_layout'), log=log, layout=layout,
+                    history={'logs': user_dir('logs'), 'me': patch_slot(patch)})
         while s.running(): tk_root.update(); time.sleep(0.03)
         dock.close(); tk_root.destroy()
     while s.running(): time.sleep(0.5)
@@ -1092,7 +1093,7 @@ def run_gui(patch_file=None) -> int:
             def keep_layout(d):
                 cfg['one_window_layout'] = d; save_config(cfg)
             dock = Dock(root, s.pids, cfg.get('lang', 'en'), cfg.get('one_window_layout'), on_settings=keep_layout,
-                        log=plog, layout=layout)
+                        log=plog, layout=layout, history={'logs': user_dir('logs'), 'me': patch_slot(patch)})
 
         def watch():
             if s.running(): root.after(1000, watch); return
