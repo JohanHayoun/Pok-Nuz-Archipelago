@@ -33,7 +33,7 @@
       },
       {
         "type": "group",
-        "header": "Niveau Limite Actuel",
+        "header": "Niveau limite",
         "dock": "top",
         "content": {
           "type": "itemgrid",
@@ -111,7 +111,7 @@
       },
       {
         "type": "group",
-        "header": "Niveau Limite Actuel",
+        "header": "Niveau limite",
         "dock": "top",
         "content": {
           "type": "itemgrid",

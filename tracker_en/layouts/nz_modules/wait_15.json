@@ -44,7 +44,7 @@
             "header": "Level Cap",
             "content": {
               "type": "itemgrid",
-              "item_width": 96,
+              "item_width": 64,
               "item_height": 54,
               "rows": [
                 [
@@ -66,7 +66,7 @@
               "content": [
                 {
                   "type": "itemgrid",
-                  "item_width": 324,
+                  "item_width": 288,
                   "item_height": 34,
                   "item_margin": "0,0",
                   "rows": [
@@ -78,7 +78,7 @@
                 },
                 {
                   "type": "itemgrid",
-                  "item_width": 324,
+                  "item_width": 288,
                   "item_height": 20,
                   "item_margin": "0,0",
                   "rows": [
@@ -194,7 +194,7 @@
             "header": "Level Cap",
             "content": {
               "type": "itemgrid",
-              "item_width": 96,
+              "item_width": 64,
               "item_height": 54,
               "rows": [
                 [
@@ -216,7 +216,7 @@
               "content": [
                 {
                   "type": "itemgrid",
-                  "item_width": 324,
+                  "item_width": 288,
                   "item_height": 34,
                   "item_margin": "0,0",
                   "rows": [
@@ -228,7 +228,7 @@
                 },
                 {
                   "type": "itemgrid",
-                  "item_width": 324,
+                  "item_width": 288,
                   "item_height": 20,
                   "item_margin": "0,0",
                   "rows": [

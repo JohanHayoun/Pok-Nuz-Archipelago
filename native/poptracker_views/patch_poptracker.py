@@ -25,11 +25,44 @@ public:
           _key(std::string(title).substr(std::char_traits<char>::length(PREFIX))) {}
     void setTracker(Tracker* tracker) override
     {
+        if (_tooltipTracker && !_tooltipItemId.empty()) _tooltipTracker->getItemById(_tooltipItemId).onChange -= this;
+        _tooltipItemId.clear();
+        _tooltipTracker = tracker;
+        showTooltip(nullptr);
         TrackerWindow::setTracker(tracker, _key);
         if (tracker) setTitle(_baseTitle);   // keep "PopTracker view: <key>" (the dock finds the window by it)
+        // C273: these windows have no toolbar where PopTracker writes the hovered item's name, so show it as a
+        // tooltip after the usual delay (same code as PopTracker's settings popup)
+        if (_view && tracker) {
+            _view->onItemTooltip += {this, [this, tracker](void*, const std::string& itemid) {
+                if (!_tooltipItemId.empty()) tracker->getItemById(_tooltipItemId).onChange -= this;
+                _tooltipItemId.clear();
+                const auto& text = itemid.empty() ? std::string() : itemText(tracker, itemid);
+                if (text.empty()) {
+                    showTooltip(nullptr);
+                    return;
+                }
+                showTooltip(text);
+                _tooltipItemId = itemid;
+                tracker->getItemById(itemid).onChange += {this, [this, tracker, itemid](void*) {
+                    if (auto tooltip = dynamic_cast<Tooltip*>(_tooltip)) {
+                        tooltip->setText(itemText(tracker, itemid));
+                        tooltip->setSize(tooltip->getMinSize());
+                    }
+                }};
+            }};
+        }
     }
 private:
+    static std::string itemText(Tracker* tracker, const std::string& itemid)
+    {
+        const auto& item = tracker->getItemById(itemid);
+        return (item.getBaseItem().empty() || item.getState()) ?
+            item.getCurrentName() : tracker->getItemByCode(item.getBaseItem()).getCurrentName();
+    }
     std::string _key;
+    std::string _tooltipItemId;
+    Tracker* _tooltipTracker = nullptr;
 };
 } // namespace Ui
 
@@ -93,7 +126,8 @@ def patch(root: Path):
                       '    std::vector<Ui::TrackerWindow*> _nuzViews;   // Nuz\' views (NUZ_VIEWS)\n'
                       '    void nuzOpenViews();\n    void nuzCloseViews();')
     cs = c.read_text(encoding='utf-8')
-    cs = replace_once(cs, '#include "ui/broadcastwindow.h"\n', '#include "ui/broadcastwindow.h"\n#include <vector>\n#include <algorithm>\n')
+    cs = replace_once(cs, '#include "ui/broadcastwindow.h"\n',
+                      '#include "ui/broadcastwindow.h"\n#include "uilib/tooltip.h"\n#include <vector>\n#include <algorithm>\n')
     cs = replace_once(cs, 'void PopTracker::showBroadcast()', VIEW_CLASS + '\nvoid PopTracker::showBroadcast()')
     # a view closed by the player (or by the window manager) is forgotten
     cs = replace_once(cs, '        if (win == _broadcast) {\n            _broadcast = nullptr;\n        }',
