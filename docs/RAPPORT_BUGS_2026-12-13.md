@@ -135,6 +135,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Historique des objets (C268).** Sous la colonne de droite de la disposition Atlas, un panneau « Historique des objets » montre qui a envoyé quel objet à qui, comme le client texte d'Archipelago (couleurs : vous, les autres joueurs, les objets, les lieux ; case « Seulement les miens »). Il lit le journal du client Archipelago, sans connexion supplémentaire au serveur.
 
+**Une seule case (C270).** Le lanceur n'a plus qu'une case, « Tout dans une fenêtre (Atlas) », cochée par défaut. La décocher redonne les fenêtres séparées.
+
 ## Références
 
 | | SHA-256 |

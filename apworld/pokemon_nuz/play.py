@@ -167,8 +167,7 @@ T = {
     'bad_name': ('Nom invalide ou déjà utilisé : {name}\n(16 caractères max : lettres, chiffres, espace, _ ou -)',
                  'Invalid or already used name: {name}\n(16 characters max: letters, digits, space, _ or -)'),
     'no_players': ('Ajoutez au moins un joueur.', 'Add at least one player.'),
-    'one_window': ('Tout dans une fenêtre (jeu, tracker et client)', 'All in one window (game, tracker and client)'),
-    'atlas': ('Panneaux de tracker autour du jeu (Atlas)', 'Tracker panels around the game (Atlas)'),
+    'one_window': ('Tout dans une fenêtre (Atlas)', 'All in one window (Atlas)'),
     'rom_note': ("Si Archipelago demande la ROM, choisissez votre Pokémon Version Vert Feuille (USA/Europe, Rev 1).",
                  'If Archipelago asks for the ROM, choose your Pokémon LeafGreen (USA/Europe, Rev 1).'),
 }
@@ -1081,12 +1080,13 @@ def run_gui(patch_file=None) -> int:
         s.play(rom, biz, address, password)
         import logging
         plog = logging.getLogger('PokemonNuzPlay').info
-        pop, views, layout = tracker_for_layout(pop, bool(cfg.get('one_window')), cfg.get('one_window_mode', 'atlas'), plog)
+        # C270: one box, ticked by default; the layout is Atlas (classic only when our PopTracker build is missing)
+        pop, views, layout = tracker_for_layout(pop, bool(cfg.get('one_window', True)), 'atlas', plog)
         if pop: s.start_tracker(pop, cfg.get('lang', 'en'), address, patch_slot(patch), password, views)
         state['session'] = s
         log(L('playing'))
         dock = None
-        if cfg.get('one_window') and os.name == 'nt':
+        if cfg.get('one_window', True) and os.name == 'nt':
             import logging
             from .one_window import Dock
 
@@ -1533,17 +1533,11 @@ def run_gui(patch_file=None) -> int:
             ttk.Button(row, text=L(key), width=22, command=cmd).pack(side='left')
             ttk.Label(row, text=L(key + '_d'), wraplength=360).pack(side='left', padx=10)
         if os.name == 'nt':
-            one = tk.BooleanVar(value=bool(cfg.get('one_window')))
-
-            atlas = tk.BooleanVar(value=cfg.get('one_window_mode', 'atlas') == 'atlas')
+            one = tk.BooleanVar(value=bool(cfg.get('one_window', True)))
 
             def set_one():
-                cfg['one_window'] = one.get(); cfg['one_window_mode'] = 'atlas' if atlas.get() else 'classic'
-                save_config(cfg); atlas_box.state(['!disabled'] if one.get() else ['disabled'])
+                cfg['one_window'] = one.get(); save_config(cfg)
             ttk.Checkbutton(f, text=L('one_window'), variable=one, command=set_one).pack(anchor='w', pady=(10, 0))
-            atlas_box = ttk.Checkbutton(f, text=L('atlas'), variable=atlas, command=set_one)
-            atlas_box.pack(anchor='w', padx=(22, 0))
-            if not one.get(): atlas_box.state(['disabled'])
         ttk.Label(f, text=L('rom_note'), wraplength=520, foreground='#555').pack(anchor='w', pady=(10, 0))
         bottom = ttk.Frame(f); bottom.pack(fill='x', pady=(10, 0))
         ttk.Button(bottom, text=L('settings'), command=set_bizhawk).pack(side='left')
