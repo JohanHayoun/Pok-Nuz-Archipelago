@@ -84,6 +84,23 @@ T = {
     'defaults': ('Valeurs par défaut', 'Defaults'),
     'ok': ('OK', 'OK'), 'yes': ('Oui', 'Yes'), 'no': ('Non', 'No'),
     'pick_bizhawk': ('Choisissez le dossier de BizHawk (celui qui contient EmuHawk.exe)', 'Choose the BizHawk folder (the one with EmuHawk.exe)'),
+    # C271: BizHawk must be 2.11.1 (the save protection reads BizHawk's internals and refuses other versions)
+    'biz_none': ("Nuz' a besoin de BizHawk 2.11.1 (l'émulateur).", "Nuz' needs BizHawk 2.11.1 (the emulator)."),
+    'biz_wrong': ("Votre BizHawk est la version {v}. Nuz' a besoin exactement de la version 2.11.1 : la protection des "
+                  "sauvegardes refuse les autres versions.",
+                  "Your BizHawk is version {v}. Nuz' needs exactly version 2.11.1: the save protection refuses other versions."),
+    'biz_install': ("Installer BizHawk 2.11.1 pour Nuz' (98 Mo, GitHub officiel ; votre BizHawk n'est pas touché)",
+                    "Install BizHawk 2.11.1 for Nuz' (98 MB, official GitHub; your BizHawk is not touched)"),
+    'biz_choose': ("J'ai BizHawk 2.11.1 : choisir son dossier…", 'I have BizHawk 2.11.1: choose its folder…'),
+    'biz_installing': ('Téléchargement de BizHawk 2.11.1 (98 Mo)…', 'Downloading BizHawk 2.11.1 (98 MB)…'),
+    'biz_failed': ("BizHawk n'a pas pu être installé.", 'BizHawk could not be installed.'),
+    'biz_installed': ('BizHawk 2.11.1 installé dans {d}', 'BizHawk 2.11.1 installed in {d}'),
+    'biz_not_started': ("BizHawk n'a pas démarré. Sur un PC neuf, installez d'abord ses prérequis Windows "
+                        "(BizHawk-Prereqs sur github.com/TASEmulators/BizHawk-Prereqs/releases), puis réessayez.",
+                        "BizHawk did not start. On a fresh PC, first install its Windows prerequisites "
+                        "(BizHawk-Prereqs at github.com/TASEmulators/BizHawk-Prereqs/releases), then try again."),
+    'ap_newer': ("Archipelago {v} : Nuz' a été testé avec la 0.6.8. Si quelque chose ne marche pas, dites-le-nous.",
+                 "Archipelago {v}: Nuz' was tested with 0.6.8. If something does not work, please tell us."),
     'no_emuhawk': ("EmuHawk.exe est introuvable dans ce dossier.", 'EmuHawk.exe is not in this folder.'),
     'first_bizhawk': ("BizHawk va s'ouvrir une fois pour créer ses réglages.\nFermez-le ensuite, le jeu se lancera.",
                       'BizHawk will open once to create its settings.\nClose it afterwards and the game will start.'),
@@ -430,6 +447,77 @@ def install_poptracker(log=print, url=POPTRACKER_URL, sha256=POPTRACKER_SHA256, 
     shutil.rmtree(dest, ignore_errors=True); tmp.rename(dest)
     log(f'PopTracker installed in {dest}')
     return dest / 'poptracker' / 'poptracker.exe'
+
+
+# C271: official BizHawk 2.11.1 for Windows (the only version the save protection accepts); must match this SHA-256.
+BIZHAWK_VERSION = '2.11.1'
+BIZHAWK_URL = 'https://github.com/TASEmulators/BizHawk/releases/download/2.11.1/BizHawk-2.11.1-win-x64.zip'
+BIZHAWK_SHA256 = 'dd7cbd5e205b09c5bce6afabc4f8aa525acc0bbeb9753b198a8db3fe6a5e5717'
+AP_TESTED = (0, 6, 8)
+
+
+def bizhawk_version(biz) -> str:
+    """EmuHawk.exe's file version ('2.11.1'), read from its version resource (any OS); '' if unknown."""
+    import struct
+    try:
+        data = (Path(biz) / 'EmuHawk.exe').read_bytes()
+    except OSError:
+        return ''
+    i = data.find(b'\xbd\x04\xef\xfe')   # VS_FIXEDFILEINFO signature
+    if i < 0 or i + 16 > len(data):
+        return ''
+    ms, ls = struct.unpack_from('<II', data, i + 8)
+    parts = [ms >> 16, ms & 0xffff, ls >> 16, ls & 0xffff]
+    while len(parts) > 3 and parts[-1] == 0:
+        parts.pop()
+    return '.'.join(map(str, parts))
+
+
+def installed_bizhawk() -> Path:
+    return user_dir('nuz_bizhawk', 'BizHawk-' + BIZHAWK_VERSION)
+
+
+def install_bizhawk(log=print, url=BIZHAWK_URL, sha256=BIZHAWK_SHA256, dest=None, old=None) -> Path:
+    """Download the official BizHawk 2.11.1, check its SHA-256, unpack it to <Archipelago>/nuz_bizhawk. old: the
+    player's other BizHawk folder, whose config.ini (keys, gamepad) is copied when it is from 2.10 or newer."""
+    import tempfile, urllib.request
+    dest = Path(dest) if dest else installed_bizhawk()
+    log(f'downloading {url}')
+    h = hashlib.sha256()
+    with tempfile.TemporaryFile() as tmpf:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            total = 0
+            while True:
+                chunk = r.read(1 << 20)
+                if not chunk: break
+                total += len(chunk)
+                if total > 300 * 1024 * 1024: raise ValueError('BizHawk download too big')
+                h.update(chunk); tmpf.write(chunk)
+        if h.hexdigest() != sha256:
+            raise ValueError(f'BizHawk download refused: SHA-256 {h.hexdigest()} is not the expected {sha256}')
+        tmpf.seek(0)
+        tmp = dest.with_name(dest.name + '.tmp'); shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
+        with zipfile.ZipFile(tmpf) as z:
+            for n in z.namelist():   # no absolute paths or '..' (zip slip)
+                if n.startswith(('/', '\\')) or '..' in Path(n).parts or ':' in n: raise ValueError(f'bad path in zip: {n}')
+            z.extractall(tmp)
+    if bizhawk_version(tmp) != BIZHAWK_VERSION: raise ValueError('EmuHawk.exe 2.11.1 missing from the zip')
+    if old and (Path(old) / 'config.ini').is_file():
+        v = bizhawk_version(old).split('.')
+        if len(v) >= 2 and v[0].isdigit() and v[1].isdigit() and (int(v[0]), int(v[1])) >= (2, 10):
+            shutil.copy2(Path(old) / 'config.ini', tmp / 'config.ini')
+            log(f'keys and gamepad settings copied from {old}')
+    shutil.rmtree(dest, ignore_errors=True); tmp.rename(dest)
+    log(f'BizHawk {BIZHAWK_VERSION} installed in {dest}')
+    return dest
+
+
+def ap_version():
+    try:
+        import Utils
+        return tuple(int(x) for x in Utils.__version__.split('.')[:3])
+    except Exception:
+        return None
 
 
 def nuz_poptracker(official: Path):
@@ -875,6 +963,9 @@ def run_cli(argv) -> int:
     log = lambda m: print('[nuz-play]', m, flush=True)
     work = Path(args.work) if args.work else user_dir('nuz_play', time.strftime('%Y%m%d_%H%M%S'))
     work.mkdir(parents=True, exist_ok=True)
+    if args.bizhawk == 'install':   # C271: official BizHawk 2.11.1 in <Archipelago>/nuz_bizhawk
+        try: args.bizhawk = str(installed_bizhawk() if bizhawk_version(installed_bizhawk()) == BIZHAWK_VERSION else install_bizhawk(log))
+        except Exception as e: log(f'BizHawk install failed: {e}'); return 2
     biz = resolve_bizhawk(cfg, args.bizhawk) if args.host is None else None
     s = Session(log)
     if args.resume:
@@ -929,6 +1020,8 @@ def run_cli(argv) -> int:
     rom = patch_rom(patch); log(f'rom: {rom}')
     if biz is None or not (biz / 'EmuHawk.exe').exists():
         log('BizHawk folder unknown (use --bizhawk)'); s.stop(); return 2
+    if bizhawk_version(biz) != BIZHAWK_VERSION:   # C271: the save protection would refuse it
+        log(f'BizHawk {bizhawk_version(biz) or "?"} in {biz}: Nuz needs {BIZHAWK_VERSION} (--bizhawk install)'); s.stop(); return 2
     s.play(rom, biz, address, args.password, client=not args.no_client)
     if args.poptracker == 'install':
         try: args.poptracker = str(installed_poptracker() if installed_poptracker().is_file() else install_poptracker(log))
@@ -1025,14 +1118,36 @@ def run_gui(patch_file=None) -> int:
         return picked.get('i')
 
     def need_bizhawk():
+        """A BizHawk 2.11.1 folder (C271): the saved one, ours, or the player installs or picks one."""
         biz = resolve_bizhawk(cfg)
-        while biz is None or not (biz / 'EmuHawk.exe').exists():
-            if biz is not None: error('no_emuhawk')
-            d = filedialog.askdirectory(title=L('pick_bizhawk'), parent=root)
-            if not d: return None
-            biz = Path(d)
+        while True:
+            if biz is not None and (biz / 'EmuHawk.exe').exists() and bizhawk_version(biz) == BIZHAWK_VERSION:
+                break
+            if bizhawk_version(installed_bizhawk()) == BIZHAWK_VERSION:   # installed for Nuz' earlier
+                biz = installed_bizhawk(); break
+            if biz is not None and (biz / 'EmuHawk.exe').exists():
+                title = L('biz_wrong').format(v=bizhawk_version(biz) or '?')
+            else:
+                if biz is not None: error('no_emuhawk')
+                title = L('biz_none')
+            pick = choose(title, [L('biz_install'), L('biz_choose')])
+            if pick == 0:
+                log(L('biz_installing'))
+                old = biz if biz is not None and (biz / 'EmuHawk.exe').exists() else None
+                try:
+                    biz = wait_bg(lambda: install_bizhawk(log, old=old))
+                    log(L('biz_installed').format(d=biz))
+                except Exception as e:
+                    error('biz_failed', str(e)[-600:]); return None
+            elif pick == 1:
+                d = filedialog.askdirectory(title=L('pick_bizhawk'), parent=root)
+                if not d: return None
+                biz = Path(d)
+            else:
+                return None
         cfg['bizhawk'] = str(biz); save_config(cfg)
-        if not bizhawk_ready(biz, lambda key: info(key)): return None
+        if not bizhawk_ready(biz, lambda key: info(key)):
+            error('biz_not_started'); return None
         return biz
 
     def need_poptracker():
@@ -1517,7 +1632,10 @@ def run_gui(patch_file=None) -> int:
     def set_bizhawk():
         d = filedialog.askdirectory(title=L('pick_bizhawk'), parent=root)
         if d:
-            if (Path(d) / 'EmuHawk.exe').exists(): cfg['bizhawk'] = d; save_config(cfg); log(d)
+            if (Path(d) / 'EmuHawk.exe').exists():
+                cfg['bizhawk'] = d; save_config(cfg); log(d)
+                if bizhawk_version(Path(d)) != BIZHAWK_VERSION:   # C271: said now, fixed when the game starts
+                    messagebox.showwarning(L('title'), L('biz_wrong').format(v=bizhawk_version(Path(d)) or '?'), parent=root)
             else: error('no_emuhawk')
 
     def toggle_lang():
@@ -1539,6 +1657,10 @@ def run_gui(patch_file=None) -> int:
                 cfg['one_window'] = one.get(); save_config(cfg)
             ttk.Checkbutton(f, text=L('one_window'), variable=one, command=set_one).pack(anchor='w', pady=(10, 0))
         ttk.Label(f, text=L('rom_note'), wraplength=520, foreground='#555').pack(anchor='w', pady=(10, 0))
+        apv = ap_version()
+        if apv and apv > AP_TESTED:   # C271: newer Archipelago than tested (older than 0.6.7 does not load the world)
+            ttk.Label(f, text=L('ap_newer').format(v='.'.join(map(str, apv))), wraplength=520,
+                      foreground='#b45309').pack(anchor='w', pady=(6, 0))
         bottom = ttk.Frame(f); bottom.pack(fill='x', pady=(10, 0))
         ttk.Button(bottom, text=L('settings'), command=set_bizhawk).pack(side='left')
         ttk.Button(bottom, text=L('poptracker_btn'), command=offer_poptracker).pack(side='left', padx=6)

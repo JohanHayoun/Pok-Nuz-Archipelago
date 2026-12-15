@@ -21,7 +21,9 @@ Il vous faut : Archipelago 0.6.8, BizHawk 2.11.1 (Windows) et votre ROM Pokémon
      personnalisés) : les joueurs n'ont rien à vous envoyer. Vous pouvez aussi ajouter les YAML reçus.
      Sur archipelago.gg (recommandé) : la partie y est envoyée toute seule, vous recevez le lien de la
      salle à copier pour les joueurs, et « Jouer maintenant » si vous jouez aussi. Ou sur votre PC.
-La première fois : on vous demande le dossier de BizHawk et votre ROM, une seule fois.
+La première fois : on vous demande le dossier de BizHawk et votre ROM, une seule fois. Nuz' a besoin de
+BizHawk 2.11.1 exactement : si vous ne l'avez pas (ou une autre version), le bouton propose de l'installer
+pour Nuz' (98 Mo, version officielle vérifiée ; vos touches et votre manette sont reprises).
 Toujours lancer le jeu par ce bouton (pas BizHawk directement) : il protège vos sauvegardes.
 Tracker (facultatif) : au premier lancement, le bouton propose PopTracker. « Le télécharger et
 l'installer » le fait tout seul (7 Mo, version officielle vérifiée) ; si vous l'avez déjà, choisissez
@@ -72,7 +74,9 @@ the game to play. If a key or the gamepad does not respond, click "Detach window
 window): everything goes back to separate windows and the game goes on. Untick the box for separate
 windows. Tell us what works and what does not. Drag the borders between panels to resize them. Under the right
 column, the item history shows who sent what to whom ("Only mine" keeps your own items).
-First time only: you are asked for the BizHawk folder and your ROM.
+First time only: you are asked for the BizHawk folder and your ROM. Nuz' needs exactly BizHawk 2.11.1: if
+you do not have it (or have another version), the button offers to install it for Nuz' (98 MB, verified
+official build; your keys and gamepad settings are kept).
 Always start the game with this button (not BizHawk directly): it protects your saves.
 Tracker (optional): the first time, the button offers PopTracker. "Download and install it" does it for
 you (7 MB, verified official build); if you already have it, choose poptracker.exe. From then on it

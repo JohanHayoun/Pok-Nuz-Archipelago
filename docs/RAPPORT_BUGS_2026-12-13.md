@@ -135,6 +135,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Historique des objets (C268).** Sous la colonne de droite de la disposition Atlas, un panneau « Historique des objets » montre qui a envoyé quel objet à qui, comme le client texte d'Archipelago (couleurs : vous, les autres joueurs, les objets, les lieux ; case « Seulement les miens »). Il lit le journal du client Archipelago, sans connexion supplémentaire au serveur.
 
+**Version de BizHawk (C271).** La protection des sauvegardes n'accepte que BizHawk 2.11.1. Le lanceur vérifie maintenant la version : si BizHawk manque ou n'est pas en 2.11.1, il propose d'installer la version officielle 2.11.1 pour Nuz' (98 Mo, vérifiée ; le BizHawk du joueur n'est pas touché, ses touches et sa manette sont reprises) ou de choisir un autre dossier. Avec un Archipelago plus récent que la 0.6.8, une ligne orange prévient que Nuz' a été testé avec la 0.6.8.
+
 **Une seule case (C270).** Le lanceur n'a plus qu'une case, « Tout dans une fenêtre (Atlas) », cochée par défaut. La décocher redonne les fenêtres séparées.
 
 ## Références
