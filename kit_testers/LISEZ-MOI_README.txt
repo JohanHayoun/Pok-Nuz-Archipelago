@@ -37,6 +37,7 @@ revient en fenêtres séparées sans arrêter la partie. Dites-nous ce qui march
 Avec la case « Panneaux de tracker autour du jeu (Atlas) » (cochée par défaut), le tracker est découpé en
 panneaux autour du jeu : carte qui suit le joueur, Kanto et Vol à gauche, équipe, objectif et objets à
 droite ; le tracker complet est dans le volet du bas. Les bords entre panneaux se déplacent à la souris.
+Sous la colonne de droite, l'historique montre qui a envoyé quel objet à qui (« Seulement les miens »).
 
 UN BUG ? Appuyez sur F12 (clavier) ou maintenez L + R + Select une seconde, juste quand ça arrive.
 Le jeu enregistre une capture, l'état du jeu et votre sauvegarde (message « Bug saved » à l'écran).
@@ -71,7 +72,8 @@ respond, click "Detach windows" (or close the shared window): everything goes ba
 and the game goes on. Tell us what works and what does not.
 With "Tracker panels around the game (Atlas)" (ticked by default) the tracker is split into panels around
 the game: map that follows you, Kanto and Fly on the left, team, objective and items on the right; the
-full tracker is in the bottom drawer. Drag the borders between panels to resize them.
+full tracker is in the bottom drawer. Drag the borders between panels to resize them. Under the right
+column, the item history shows who sent what to whom ("Only mine" keeps your own items).
 First time only: you are asked for the BizHawk folder and your ROM.
 Always start the game with this button (not BizHawk directly): it protects your saves.
 Tracker (optional): the first time, the button offers PopTracker. "Download and install it" does it for
