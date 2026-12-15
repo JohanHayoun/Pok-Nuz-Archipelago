@@ -5,7 +5,7 @@ world for Pokémon LeafGreen (USA/Europe, Rev 1), built on the Pokémon FireRed/
 rules are enforced by the game itself: one Pokémon per zone, level caps, what happens when a Pokémon faints,
 and safe saves, solo or in a multiworld with other games.
 
-> Private beta. Bugs are expected: see "Found a bug?" below.
+> Beta. Bugs are expected: see "Found a bug?" below. Testers welcome!
 
 ## What you get
 - **A one-button launcher** in the Archipelago Launcher (the "Pokemon Nuz'" card, French or English):
@@ -47,7 +47,7 @@ with one sentence: what happened and what you expected.
   `native/poptracker_views`), [LuaSocket](https://github.com/lunarmodules/luasocket) (MIT).
 
 Pokémon is © Nintendo, Creatures Inc. and Game Freak. This is a fan project, not affiliated with them. No ROM or
-copyrighted game file is distributed here. See [LICENSE.md](LICENSE.md).
+copyrighted game file is distributed here. Code under the MIT licence: see [LICENSE](LICENSE).
 
 ## For developers
 Repo map, build, tests and status: [DEVELOPMENT.md](DEVELOPMENT.md). Make a release: `py -3 tools/make_release.py --version <version> --build <C-number> --publish`.
