@@ -186,7 +186,8 @@ class NuzlockeItemRandomization(Choice):
     CS07 et la Pierre Soleil sont incluses à Kanto.
     Complet ajoute notamment les CT, Balls,
     consommables, objets tenus et d’évolution, fossiles,
-    objets divers, Cherch’Objet et Multi Exp.
+    objets divers et Cherch’Objet. Le Multi Exp n’est
+    jamais mélangé : chaque joueur l’a dès le départ.
     Pokémon Uniquement = aucun objet mélangé :
     badges, CS et objets clés restent à leur
     place d’origine. Les seuls checks sont les
@@ -1231,10 +1232,11 @@ class RandomizeMiscPokemon(Choice):
     avec les personnages du jeu. Raikou, Entei et
     Suicune itinérants restent inchangés. Les rencontres
     fixes gardent leur apparence d’origine. Les filtres
-    incompatibles empêchent la génération.
+    incompatibles empêchent la génération. Par défaut :
+    Match Base Stats.
     """
     display_name = "Cadeaux, fossiles et autres rencontres"
-    default = 0
+    default = 1
     option_vanilla = 0
     option_match_base_stats = 1
     option_match_type = 2

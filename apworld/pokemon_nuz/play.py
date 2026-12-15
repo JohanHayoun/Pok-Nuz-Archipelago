@@ -237,9 +237,9 @@ _BASE = {'game_mode': 'nuzlocke_connected', 'nuzlocke_check_mode': 'zone_challen
 PRESETS = [
     ('recommended', "Recommandé (Nuz' classique)", "Recommended (classic Nuz')",
      'Connecté, Challenge, Team Turn-Over, objets de progression, Level Cap, Set, objets en combat autorisés, '
-     'starters et dresseurs aléatoires (stats proches).',
+     'starters, dresseurs et cadeaux aléatoires (stats proches).',
      'Connected, Challenge, Team Turn-Over, progression items, level cap, Set mode, items allowed in battle, '
-     "random starters and trainers' Pokémon (similar stats).", dict(_BASE)),
+     "random starters, trainers' and gift Pokémon (similar stats).", dict(_BASE)),
     ('challenge', 'Défi', 'Challenge',
      'Comme Recommandé, sans doublons ni objets en combat, starters aléatoires (sans légendaires), '
      'sauvages et dresseurs complètement aléatoires.',
@@ -249,9 +249,9 @@ PRESETS = [
           starters='completely_random_except_legendaries', trainers='completely_random')),
     ('relaxed', 'Détente', 'Relaxed',
      'Exploration (traverser la zone suffit), sans Turn-Over ni Level Cap, objets en combat autorisés, '
-     'starters et dresseurs aléatoires (stats proches).',
+     'starters, dresseurs et cadeaux aléatoires (stats proches).',
      "Exploration (crossing a zone is enough), no Turn-Over or level cap, items allowed in battle, "
-     "random starters and trainers' Pokémon (similar stats).",
+     "random starters, trainers' and gift Pokémon (similar stats).",
      dict(_BASE, nuzlocke_check_mode='enter_zone', nuzlocke_team_turnover='false', nuzlocke_level_cap='false',
           nuzlocke_set_mode='false', nuzlocke_no_battle_items='false')),
     ('pokemon_only', 'Pokémon uniquement', 'Pokémon only',
