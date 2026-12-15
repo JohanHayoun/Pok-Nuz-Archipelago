@@ -10,6 +10,10 @@ The drawer (client + Lua) is closed by moving those windows off-screen: they kee
 window could pause it and drop its link with the game, as Nuz' Studio saw on Linux).
 Detach, or closing the dock, gives every window back with its own style, owner and place.
 Nothing here starts or stops a program: play.py does that; the dock only finds their windows.
+
+C267, Atlas layout (Nuz' Studio's "Atlas" profile): with our PopTracker build (native/poptracker_views), PopTracker
+opens one window per pack layout ("PopTracker view: <key>"), all showing the same tracker. The dock puts them in two
+columns around the game, each pane with its title; the main PopTracker window goes to the drawer.
 """
 import ctypes
 import os
@@ -31,11 +35,30 @@ TEXTS = {
     'closed': ('fermé', 'closed'),
     'detached': ('détaché', 'detached'),
     'ok': ('✓', '✓'),
+    'drawer_open_atlas': ('▲ Client, Lua et tracker complet', '▲ Client, Lua and full tracker'),
+    'drawer_close_atlas': ('▼ Client, Lua et tracker complet', '▼ Client, Lua and full tracker'),
+    'swap_atlas': ('⇄ Échanger les colonnes', '⇄ Swap the columns'),
+    'layout_classic': ('Disposition : classique', 'Layout: classic'),
+    'layout_atlas': ('Disposition : Atlas', 'Layout: Atlas'),
+    'panels': ('Panneaux', 'Panels'),
+    'view:map_layout_vertical': ('Carte · suit le joueur', 'Map · follows you'),
+    'view:overworld': ('Kanto', 'Kanto'),
+    'view:fly_unlock_grid': ('Vol', 'Fly'),
+    'view:main_item_layout_vertical': ('Équipe, objectif et objets', 'Team, objective and items'),
+    'view:item_grid': ('Objets', 'Items'),
+    'view:event_grid': ('Événements', 'Events'),
     'hint': ('Cliquez dans le jeu pour jouer. Fermer cette fenêtre rend les fenêtres séparées, la partie continue.',
              'Click in the game to play. Closing this window gives the separate windows back; the game goes on.'),
 }
 
 ROLES = ('game', 'tracker', 'client', 'lua')
+# Atlas: pack layout keys shown as panels, by column (C267). The full tracker window goes to the drawer.
+ATLAS = {'left': ('map_layout_vertical', 'overworld', 'fly_unlock_grid'), 'right': ('main_item_layout_vertical',)}
+ATLAS_LEFT_SHARES = (0.5, 0.36, 0.14)   # heights of the left column's panels
+
+
+def atlas_views():
+    return ATLAS['left'] + ATLAS['right']
 TRACKER_MIN = 460   # the pack's item column (zone objective) is 420 wide
 
 if os.name == 'nt':
@@ -110,7 +133,7 @@ def find_window(pid, title_re=None, owned=False):
 # What each role's window looks like: (title regex, may have an owner)
 FINDERS = {
     'game': (r' - BizHawk$|^BizHawk', False),
-    'tracker': (r'^PopTracker', False),
+    'tracker': (r'^PopTracker(?! view: )', False),
     'client': (None, False),
     'lua': (r'^Lua Console', True),
 }
@@ -180,34 +203,41 @@ class Guest:
 class Dock:
     """The all-in-one window. pids: callable returning {role: pid or None} (the game's pid comes late).
 
-    settings: dict saved by the caller between games (geometry, sashes, drawer, side); on_settings(dict) is
-    called with the new values when the player changes the layout or closes the dock."""
+    layout: 'classic' (game + one tracker) or 'atlas' (C267: game between columns of tracker panels, needs our
+    PopTracker build started with NUZ_VIEWS=atlas_views()). settings: dict saved by the caller between games
+    (geometry, sashes, drawer, side); on_settings(dict) is called with the new values when the player changes the
+    layout or closes the dock."""
 
-    def __init__(self, master, pids, lang='en', settings=None, on_settings=None, log=print, find_timeout=120):
+    def __init__(self, master, pids, lang='en', settings=None, on_settings=None, log=print, find_timeout=120,
+                 layout='classic'):
         import tkinter as tk
         from tkinter import ttk
         self.tk, self.ttk = tk, ttk
         self.pids, self.log, self.on_settings = pids, log, on_settings
         self.fr = lang == 'fr'
+        self.atlas = layout == 'atlas'
         self.settings = dict(settings or {})
+        self.roles = ROLES + (tuple('view:' + k for k in atlas_views()) if self.atlas else ())
         self.guests = {}
-        self.state = {r: 'waiting' for r in ROLES}
+        self.state = {r: 'waiting' for r in self.roles}
         self.detached = False
         self.closed = False
         self.ticks_left = int(find_timeout * 2)
         self.top = top = tk.Toplevel(master)
         top.title(self.L('title'))
-        top.geometry(self.settings.get('geometry', '1440x900+40+30'))
-        top.minsize(800, 500)
+        top.geometry(self.settings.get('geometry', '1600x920+30+20' if self.atlas else '1440x900+40+30'))
+        top.minsize(900 if self.atlas else 800, 500)
         top.configure(background='#0f172a')
         top.protocol('WM_DELETE_WINDOW', self.close)
         style = ttk.Style(top)
         style.configure('Dock.TFrame', background='#0f172a')
         style.configure('Pane.TFrame', background='#000000')
+        style.configure('Head.TFrame', background='#1e293b')
         style.configure('Dock.TLabel', background='#0f172a', foreground='#e2e8f0', font=('Segoe UI', 10))
         style.configure('DockTitle.TLabel', background='#0f172a', foreground='#f8fafc', font=('Segoe UI', 12, 'bold'))
         style.configure('Hint.TLabel', background='#0f172a', foreground='#94a3b8', font=('Segoe UI', 9))
         style.configure('Pane.TLabel', background='#000000', foreground='#64748b', font=('Segoe UI', 11))
+        style.configure('Head.TLabel', background='#1e293b', foreground='#cbd5e1', font=('Segoe UI', 9, 'bold'))
 
         bar = ttk.Frame(top, style='Dock.TFrame', padding=(10, 6))
         bar.pack(fill='x')
@@ -216,7 +246,7 @@ class Dock:
         ttk.Label(bar, textvariable=self.status, style='Dock.TLabel').pack(side='left', padx=16)
         self.detach_btn = ttk.Button(bar, text=self.L('detach'), command=self.toggle_detach)
         self.detach_btn.pack(side='right')
-        ttk.Button(bar, text=self.L('swap'), command=self.swap).pack(side='right', padx=6)
+        ttk.Button(bar, text=self.L('swap_atlas' if self.atlas else 'swap'), command=self.swap).pack(side='right', padx=6)
         self.drawer_btn = ttk.Button(bar, command=self.toggle_drawer)
         self.drawer_btn.pack(side='right')
         ttk.Label(top, text=self.L('hint'), style='Hint.TLabel', padding=(10, 0, 10, 4)).pack(fill='x')
@@ -225,20 +255,27 @@ class Dock:
         self.vpane.pack(fill='both', expand=True, padx=4, pady=(0, 4))
         self.hpane = tk.PanedWindow(self.vpane, orient='horizontal', sashwidth=6, background='#1e293b', bd=0)
         self.drawer = tk.PanedWindow(self.vpane, orient='horizontal', sashwidth=6, background='#1e293b', bd=0)
-        self.panes = {r: self._pane(r) for r in ROLES}
+        self.columns = {}
+        if self.atlas:
+            for side in ('left', 'right'):
+                self.columns[side] = tk.PanedWindow(self.hpane, orient='vertical', sashwidth=6, background='#1e293b', bd=0)
+        self.boxes, self.panes = {}, {}
+        for r in self.roles:
+            self._pane(r)
         self.vpane.add(self.hpane, stretch='always')
         self.drawer_open = bool(self.settings.get('drawer', False))
         self.tracker_left = bool(self.settings.get('tracker_left', False))
         self._fill_hpane()
-        self.drawer.add(self.panes['client'], stretch='always', minsize=200)
-        self.drawer.add(self.panes['lua'], stretch='always', minsize=150)
+        drawer_roles = ('client', 'lua', 'tracker') if self.atlas else ('client', 'lua')
+        for r in drawer_roles:
+            self.drawer.add(self.boxes[r], stretch='always', minsize=150)
         if self.drawer_open:
             self.vpane.add(self.drawer, height=self.settings.get('drawer_h', 260), minsize=120)
-        self.drawer_btn.configure(text=self.L('drawer_close' if self.drawer_open else 'drawer_open'))
+        self._drawer_label()
         top.bind('<Configure>', lambda e: self.follow())
         for p in self.panes.values():
             p.bind('<Configure>', lambda e: self.follow())
-        for w in (self.vpane, self.hpane, self.drawer):
+        for w in (self.vpane, self.hpane, self.drawer, *self.columns.values()):
             w.bind('<ButtonRelease-1>', lambda e: (self.follow(), self.save()), add='+')
         top.bind('<Map>', lambda e: self.follow(force=True))
         self.update_status()
@@ -248,34 +285,73 @@ class Dock:
     def L(self, key):
         return TEXTS[key][0 if self.fr else 1]
 
+    def in_drawer(self, role):
+        return role in ('client', 'lua') or (self.atlas and role == 'tracker')
+
     def _pane(self, role):
-        parent = self.drawer if role in ('client', 'lua') else self.hpane
-        f = self.ttk.Frame(parent, style='Pane.TFrame')
-        lab = self.ttk.Label(f, style='Pane.TLabel', anchor='center')
+        """boxes[role]: what the paned windows hold; panes[role]: the area the program's window covers."""
+        if self.in_drawer(role):
+            parent = self.drawer
+        elif role.startswith('view:'):
+            parent = self.columns['left' if role[5:] in ATLAS['left'] else 'right']
+        else:
+            parent = self.hpane
+        box = self.ttk.Frame(parent, style='Pane.TFrame')
+        if role.startswith('view:') or (self.atlas and role == 'tracker'):
+            head = self.ttk.Frame(box, style='Head.TFrame', padding=(8, 2))
+            head.pack(fill='x')
+            self.ttk.Label(head, text=self.L(role) if role in TEXTS else role[5:], style='Head.TLabel').pack(side='left')
+            body = self.ttk.Frame(box, style='Pane.TFrame')
+            body.pack(fill='both', expand=True)
+        else:
+            body = box
+        lab = self.ttk.Label(body, style='Pane.TLabel', anchor='center')
         lab.place(relx=0.5, rely=0.5, anchor='center')
-        f.label = lab
-        return f
+        body.label = lab
+        self.boxes[role], self.panes[role] = box, body
+
+    def _width(self, share, minimum):
+        m = re.match(r'(\d+)x', self.settings.get('geometry', ''))
+        return max(minimum, int(int(m.group(1)) * share)) if m else minimum
 
     def _fill_hpane(self):
         for p in self.hpane.panes():
             self.hpane.forget(p)
+        if self.atlas:
+            sides = ('right', 'left') if self.tracker_left else ('left', 'right')
+            left_w = self.settings.get('atlas_left_w') or self._width(0.24, 300)
+            right_w = self.settings.get('atlas_right_w') or self._width(0.28, TRACKER_MIN)
+            widths = {'left': left_w, 'right': right_w}
+            mins = {'left': 220, 'right': TRACKER_MIN}
+            self.hpane.add(self.columns[sides[0]], stretch='never', minsize=mins[sides[0]], width=widths[sides[0]])
+            self.hpane.add(self.boxes['game'], stretch='always', minsize=320)
+            self.hpane.add(self.columns[sides[1]], stretch='never', minsize=mins[sides[1]], width=widths[sides[1]])
+            if not self.columns['left'].panes():
+                h = int(re.match(r'\d+x(\d+)', self.settings.get('geometry', '1600x920')).group(1)) - 90
+                hs = self.settings.get('atlas_left_h') or [int(h * f) for f in ATLAS_LEFT_SHARES]
+                for k, ph in zip(ATLAS['left'], hs):
+                    self.columns['left'].add(self.boxes['view:' + k], stretch='always', minsize=60, height=ph)
+                for k in ATLAS['right']:
+                    self.columns['right'].add(self.boxes['view:' + k], stretch='always', minsize=120)
+            return
         # The tracker keeps its width (PopTracker does not shrink its layouts: too narrow = cropped); the game
         # takes the rest when the window grows. Tall and narrow, the pack shows its vertical layout (C266).
-        tracker_w = self.settings.get('tracker_w')
-        if not tracker_w:
-            m = re.match(r'(\d+)x', self.settings.get('geometry', '1440x900'))
-            tracker_w = max(TRACKER_MIN, int(int(m.group(1)) * 0.34)) if m else 500
+        tracker_w = self.settings.get('tracker_w') or self._width(0.34, TRACKER_MIN)
         order = ('tracker', 'game') if self.tracker_left else ('game', 'tracker')
         for r in order:
             if r == 'game':
-                self.hpane.add(self.panes[r], stretch='always', minsize=320)
+                self.hpane.add(self.boxes[r], stretch='always', minsize=320)
             else:
-                self.hpane.add(self.panes[r], stretch='never', minsize=TRACKER_MIN, width=tracker_w)
+                self.hpane.add(self.boxes[r], stretch='never', minsize=TRACKER_MIN, width=tracker_w)
 
     def swap(self):
         self.tracker_left = not self.tracker_left
         self._fill_hpane()
         self.top.after(50, lambda: (self.follow(force=True), self.save()))
+
+    def _drawer_label(self):
+        key = ('drawer_close' if self.drawer_open else 'drawer_open') + ('_atlas' if self.atlas else '')
+        self.drawer_btn.configure(text=self.L(key))
 
     def toggle_drawer(self):
         self.drawer_open = not self.drawer_open
@@ -284,7 +360,7 @@ class Dock:
         else:
             self.settings['drawer_h'] = self.drawer.winfo_height()
             self.vpane.forget(self.drawer)
-        self.drawer_btn.configure(text=self.L('drawer_close' if self.drawer_open else 'drawer_open'))
+        self._drawer_label()
         self.top.after(50, lambda: (self.follow(force=True), self.save()))
 
     def save(self):
@@ -294,8 +370,15 @@ class Dock:
             self.settings['geometry'] = self.top.geometry()
             self.settings['drawer'] = self.drawer_open
             self.settings['tracker_left'] = self.tracker_left
-            if self.panes['tracker'].winfo_width() > 1:
-                self.settings['tracker_w'] = self.panes['tracker'].winfo_width()
+            if self.atlas:
+                for side in ('left', 'right'):
+                    if self.columns[side].winfo_width() > 1:
+                        self.settings[f'atlas_{side}_w'] = self.columns[side].winfo_width()
+                hs = [self.boxes['view:' + k].winfo_height() for k in ATLAS['left']]
+                if all(h > 1 for h in hs):
+                    self.settings['atlas_left_h'] = hs
+            elif self.boxes['tracker'].winfo_width() > 1:
+                self.settings['tracker_w'] = self.boxes['tracker'].winfo_width()
             if self.drawer_open and self.drawer.winfo_height() > 1:
                 self.settings['drawer_h'] = self.drawer.winfo_height()
         except self.tk.TclError:
@@ -308,7 +391,7 @@ class Dock:
         if self.closed or self.detached:
             return
         for role, g in self.guests.items():
-            if role in ('client', 'lua') and not self.drawer_open:
+            if self.in_drawer(role) and not self.drawer_open:
                 g.park()
                 continue
             p = self.panes[role]
@@ -316,20 +399,25 @@ class Dock:
                 continue
             g.place(p.winfo_rootx(), p.winfo_rooty(), p.winfo_width(), p.winfo_height(), force)
 
+    def finder(self, role):
+        if role.startswith('view:'):
+            return r'^PopTracker view: ' + re.escape(role[5:]) + r'$', False, 'tracker'
+        title_re, owned = FINDERS[role]
+        return title_re, owned, 'game' if role == 'lua' else role
+
     def tick(self):
         if self.closed:
             return
         pids = self.pids() or {}
-        for role in ROLES:
+        for role in self.roles:
             g = self.guests.get(role)
             if g and not g.alive():
                 del self.guests[role]
                 self.state[role] = 'closed'
                 self.log(f'one window: {role} closed')
             elif not g and self.state[role] == 'waiting' and self.ticks_left > 0:
-                title_re, owned = FINDERS[role]
-                pid = pids.get('game' if role == 'lua' else role)
-                h = find_window(pid, title_re, owned)
+                title_re, owned, pid_role = self.finder(role)
+                h = find_window(pids.get(pid_role), title_re, owned)
                 if h:
                     g = Guest(h)
                     self.guests[role] = g
@@ -347,13 +435,17 @@ class Dock:
 
     def update_status(self):
         parts = []
-        for role in ROLES:
+        views = [r for r in self.roles if r.startswith('view:')]
+        for role in self.roles:
             st = 'detached' if self.detached and self.state[role] == 'ok' else self.state[role]
-            if st == 'waiting' and self.ticks_left <= 0:
+            p = self.panes[role]
+            p.label.configure(text='' if st == 'ok' else (self.L(st) if role.startswith('view:') else f'{self.L(role)} · {self.L(st)}'))
+            if role.startswith('view:') or (st == 'waiting' and self.ticks_left <= 0):
                 continue
             parts.append(f'{self.L(role)} {self.L(st)}')
-            p = self.panes[role]
-            p.label.configure(text='' if st == 'ok' else f'{self.L(role)} · {self.L(st)}')
+        if views:
+            ok = sum(self.state[r] == 'ok' for r in views)
+            parts.insert(2, f"{self.L('panels')} {ok}/{len(views)}" + (' ✓' if ok == len(views) else ''))
         self.status.set('   ·   '.join(parts))
 
     def toggle_detach(self):

@@ -41,6 +41,11 @@ def build(dist, label):
     kit_names = [p.relative_to(ROOT / 'kit').as_posix() for p in kit]
     embedded = [(f'pokemon_nuz/kit/{n}', p.read_bytes(), 0o644) for n, p in zip(kit_names, kit)]
     embedded.append(('pokemon_nuz/kit/MANIFEST', '\n'.join(kit_names).encode() + b'\n', 0o644))
+    # C267: our PopTracker build (Atlas layout) + its GPL source of changes (patch and build steps)
+    views = ROOT / 'native' / 'poptracker_views'
+    for n, p in (('poptracker_nuz.exe', views / 'bin' / 'poptracker_nuz.exe'), ('patch_poptracker.py', views / 'patch_poptracker.py'),
+                 ('README.md', views / 'README.md')):
+        embedded.append((f'pokemon_nuz/poptracker_nuz/{n}', p.read_bytes(), 0o644))
     for lang in ('en', 'fr'):
         src = ROOT / f'tracker_{lang}'
         write_zip(pack / f'pokemon-nuz-{lang}.zip', [(p.relative_to(src).as_posix(), p.read_bytes(), 0o644) for p in files_under(src)])

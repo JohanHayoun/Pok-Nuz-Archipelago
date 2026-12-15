@@ -21,8 +21,10 @@ FAKE = r'''
 import sys, tkinter as tk
 r = tk.Tk(); r.title(sys.argv[1]); r.geometry(sys.argv[2])
 tk.Label(r, text=sys.argv[1], bg=sys.argv[3]).pack(fill='both', expand=True)
-if len(sys.argv) > 4:
+if len(sys.argv) > 4 and sys.argv[4]:
     l = tk.Toplevel(r); l.title(sys.argv[4]); l.geometry('300x200+700+500'); l.transient(r)
+for i, t in enumerate(sys.argv[5:]):   # PopTracker views (our build): unowned windows of the same process
+    v = tk.Toplevel(r); v.title(t); v.geometry(f'320x240+{100 + 30 * i}+{100 + 30 * i}')
 r.mainloop()
 '''
 
@@ -135,8 +137,66 @@ def main():
     finally:
         for p in procs.values():
             if p.poll() is None: p.kill()
+    atlas()
     print(f'TOTAL {sum(results)} / {len(results)}')
     return 0 if all(results) else 1
+
+
+def atlas():
+    """C267: Atlas layout: PopTracker views in two columns around the game, the full tracker in the drawer."""
+    import tkinter as tk
+    views = ['PopTracker view: ' + k for k in ow.atlas_views()]
+    procs = {
+        'game': subprocess.Popen([sys.executable, '-c', FAKE, 'AP 1 P1 Ash [Gameboy Advance] - BizHawk', '640x480+60+60', '#4a8', 'Lua Console']),
+        'tracker': subprocess.Popen([sys.executable, '-c', FAKE, "PopTracker - Pokemon Nuz'-Map Tracker", '500x600+760+60', '#48a', ''] + views),
+        'client': subprocess.Popen([sys.executable, '-c', FAKE, 'Archipelago BizHawk Client', '700x400+60+600', '#a84']),
+    }
+    try:
+        deadline = time.time() + 60
+        while time.time() < deadline and not all(ow.find_window(procs['tracker'].pid, '^' + v + '$') for v in views):
+            time.sleep(0.2)
+        time.sleep(0.5)
+        saved = {}
+        root = tk.Tk(); root.withdraw()
+        pids = {r: p.pid for r, p in procs.items()}
+        d = ow.Dock(root, lambda: pids, lang='fr', settings={'geometry': '1500x860+20+20'}, on_settings=saved.update,
+                    log=lambda m: None, layout='atlas')
+
+        def pump(sec):
+            end = time.time() + sec
+            while time.time() < end:
+                root.update(); time.sleep(0.02)
+        pump(3)
+
+        def rect(r):
+            p = d.panes[r]
+            return (p.winfo_rootx(), p.winfo_rooty(), p.winfo_width(), p.winfo_height())
+        vroles = ['view:' + k for k in ow.atlas_views()]
+        check('atlas: the four panels and the game attached', all(r in d.guests for r in vroles + ['game', 'tracker']), str(d.state))
+        check('atlas: each panel sits over its pane (below its title)',
+              all(near(ow.window_rect(d.guests[r].hwnd), rect(r)) for r in vroles))
+        lx = [ow.window_rect(d.guests['view:' + k].hwnd) for k in ow.ATLAS['left']]
+        gx = ow.window_rect(d.guests['game'].hwnd)[0]
+        rx = ow.window_rect(d.guests['view:' + ow.ATLAS['right'][0]].hwnd)[0]
+        check('atlas: map, Kanto, fly stacked on the left, team/items on the right of the game',
+              lx[0][1] < lx[1][1] < lx[2][1] and all(x[0] < gx for x in lx) and rx > gx)
+        left = ow.user32.GetSystemMetrics(ow.SM_XVIRTUALSCREEN)
+        check('atlas: full tracker window in the closed drawer (off-screen, running)',
+              ow.window_rect(d.guests['tracker'].hwnd)[0] < left - 1000 and procs['tracker'].poll() is None)
+        check('atlas: status shows the panels', 'Panneaux 4/4' in d.status.get(), d.status.get())
+        d.swap(); pump(1)
+        check('atlas: swap puts the team column on the left',
+              ow.window_rect(d.guests['view:' + ow.ATLAS['right'][0]].hwnd)[0] < ow.window_rect(d.guests['game'].hwnd)[0])
+        d.toggle_drawer(); pump(1)
+        check('atlas: drawer open shows the full tracker', near(ow.window_rect(d.guests['tracker'].hwnd), rect('tracker')))
+        d.close(); pump(0.5)
+        check('atlas: layout remembered (column widths, left heights)',
+              saved.get('atlas_left_w', 0) > 0 and saved.get('atlas_right_w', 0) >= ow.TRACKER_MIN and len(saved.get('atlas_left_h', [])) == 3,
+              str(saved))
+        root.destroy()
+    finally:
+        for p in procs.values():
+            if p.poll() is None: p.kill()
 
 
 if __name__ == '__main__':
