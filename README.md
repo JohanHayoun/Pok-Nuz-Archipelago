@@ -19,8 +19,8 @@ and safe saves, solo or in a multiworld with other games.
 - **Save protection**: saves are secured by the launcher; always start the game from the card.
 
 ## Download and install
-Get the latest `Pokemon_Nuz_<version>.zip` from **Releases**. It holds `pokemon_nuz.apworld` and the
-French/English readme `LISEZ-MOI_README.txt`.
+Download **`pokemon_nuz.apworld`** from the latest [release](../../releases/latest) (one file: the world, the
+tracker packs, the launcher and the all-in-one window).
 
 You need Windows, [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) 0.6.8,
 [BizHawk](https://github.com/TASEmulators/BizHawk/releases) 2.11.1 and **your own Pokémon LeafGreen ROM
@@ -30,7 +30,7 @@ You need Windows, [Archipelago](https://github.com/ArchipelagoMW/Archipelago/rel
 2. Open the Archipelago Launcher and click the **Pokemon Nuz'** card.
 3. The first time, give the BizHawk folder and your ROM. PopTracker is offered too.
 
-The readme in the zip explains every button.
+Every button is explained in [LISEZ-MOI_README.txt](kit_testers/LISEZ-MOI_README.txt) (French and English).
 
 ## Found a bug?
 Press **F12** (or hold **L + R + Select** for one second) right when it happens. The game saves a screenshot, the

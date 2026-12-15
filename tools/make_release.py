@@ -4,8 +4,8 @@
 
 Release names (user's choice): tag v<version>, title "Pokémon Nuz' <version>"; fixes bump the last number
 (0.2.1-beta), new features the middle one (0.3.0-beta), 1.0.0 when stable. --build = our internal change number.
-Files: Pokemon_Nuz_<version>.zip (apworld + FR/EN readme: what testers download),
-pokemon_nuz.apworld (for players who know Archipelago), SHA256SUMS.txt and RELEASE_NOTES.md.
+The release is one file, pokemon_nuz.apworld (user's choice); RELEASE_NOTES.md (the release description) holds
+the install steps in English and French, a link to the full readme and the apworld's SHA-256.
 The apworld carries everything: tracker packs, launcher kit, and our PopTracker build with its GPL source of changes.
 --publish creates the GitHub release with GitHub CLI (gh), on the repo of `origin`.
 """
@@ -13,6 +13,7 @@ import argparse, hashlib, shutil, subprocess, sys, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+REPO = 'https://github.com/JohanHayoun/Pok-Nuz-Archipelago'
 
 
 def main():
@@ -27,37 +28,42 @@ def main():
     dist = ROOT / 'dist'
     out = dist / 'release' / label
     shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
-    testers = out / f'Pokemon_Nuz_{label}.zip'
-    shutil.copy2(dist / f'Nuz_Testeurs_Testers_{label}.zip', testers)
-    shutil.copy2(dist / 'Nuz' / 'pokemon_nuz.apworld', out / 'pokemon_nuz.apworld')
-    with zipfile.ZipFile(out / 'pokemon_nuz.apworld') as z:   # the release must carry our PopTracker and its source of changes
+    apworld = out / 'pokemon_nuz.apworld'
+    shutil.copy2(dist / 'Nuz' / 'pokemon_nuz.apworld', apworld)
+    with zipfile.ZipFile(apworld) as z:   # the release must carry our PopTracker and its source of changes
         names = set(z.namelist())
     need = {f'pokemon_nuz/poptracker_nuz/{n}' for n in ('poptracker_nuz.exe', 'patch_poptracker.py', 'README.md')}
     if need - names:
         raise SystemExit(f'apworld lacks {sorted(need - names)}')
-    files = sorted(p for p in out.iterdir())
-    sums = ''.join(f'{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n' for p in files)
-    (out / 'SHA256SUMS.txt').write_text(sums, encoding='utf-8', newline='\n')
+    sha = hashlib.sha256(apworld.read_bytes()).hexdigest()
     title = f"Pokémon Nuz' {label}"
     notes = out / 'RELEASE_NOTES.md'
-    notes.write_text(f"""Beta, internal build {args.build}.
+    notes.write_text(f"""{args.notes.strip() or 'See DEVELOPMENT.md for the full list of changes.'}
 
-{args.notes.strip() or 'See DEVELOPMENT.md for the full list of changes.'}
+## Install (English)
+You need Windows, [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) 0.6.8, [BizHawk](https://github.com/TASEmulators/BizHawk/releases) 2.11.1 and **your own Pokémon LeafGreen ROM (USA/Europe, Rev 1)**. No ROM is provided.
+1. Download **`pokemon_nuz.apworld`** below and double-click it (or Archipelago Launcher > "Install APWorld").
+2. Open the Archipelago Launcher and click the **Pokemon Nuz'** card.
+3. The first time, give your BizHawk folder and your ROM; PopTracker is offered too. Then play solo, host, join or resume a game.
 
-**Download `{testers.name}`**, unzip it and read `LISEZ-MOI_README.txt` (French and English).
-`pokemon_nuz.apworld` alone is the same world for players who know Archipelago.
+Found a bug? Press **F12** (or hold L + R + Select) when it happens, then send the session folder from `nuz_logs` in your Archipelago folder.
+Full guide (every button, bug reports): [LISEZ-MOI_README.txt]({REPO}/blob/v{label}/kit_testers/LISEZ-MOI_README.txt).
 
-Needs Windows, Archipelago 0.6.8, BizHawk 2.11.1 and your own Pokémon LeafGreen ROM (USA/Europe, Rev 1); no ROM is provided.
-The apworld includes PopTracker 0.36.0 with our small change for the all-in-one window (GPL-3.0; the patch and build
-steps are inside it, under `pokemon_nuz/poptracker_nuz/`).
+## Installation (français)
+Il vous faut Windows, Archipelago 0.6.8, BizHawk 2.11.1 et **votre ROM Pokémon Version Vert Feuille (USA/Europe, Rev 1)**. Aucune ROM n'est fournie.
+1. Téléchargez **`pokemon_nuz.apworld`** ci-dessous et double-cliquez dessus (ou Archipelago Launcher > « Install APWorld »).
+2. Ouvrez l'Archipelago Launcher et cliquez sur la carte **Pokemon Nuz'**.
+3. La première fois, indiquez votre dossier BizHawk et votre ROM ; PopTracker est proposé aussi. Ensuite : jouer en solo, héberger, rejoindre ou reprendre une partie.
 
-SHA-256:
-```
-{sums}```
+Un bug ? Appuyez sur **F12** (ou maintenez L + R + Select) au moment où il arrive, puis envoyez le dossier de la session dans `nuz_logs` (dossier d'Archipelago).
+Guide complet (chaque bouton, signaler un bug) : [LISEZ-MOI_README.txt]({REPO}/blob/v{label}/kit_testers/LISEZ-MOI_README.txt).
+
+---
+Beta, internal build {args.build}. The apworld includes PopTracker 0.36.0 with our small change for the all-in-one window (GPL-3.0; the patch and build steps are inside it, under `pokemon_nuz/poptracker_nuz/`).
+SHA-256 of `pokemon_nuz.apworld`: `{sha}`
 """, encoding='utf-8', newline='\n')
     if args.publish:
-        assets = [str(p) for p in files] + [str(out / 'SHA256SUMS.txt')]
-        subprocess.run(['gh', 'release', 'create', f'v{label}', *assets, '--title', title, '--notes-file', str(notes),
+        subprocess.run(['gh', 'release', 'create', f'v{label}', str(apworld), '--title', title, '--notes-file', str(notes),
                         '--prerelease', '--target', 'main'], cwd=ROOT, check=True)
     for p in sorted(out.iterdir()):
         print(f'{p.stat().st_size:>10}  {p}')
