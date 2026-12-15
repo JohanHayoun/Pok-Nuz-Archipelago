@@ -29,14 +29,13 @@ poptracker.exe. Ensuite il s'ouvre et se connecte tout seul à chaque partie, av
 votre langue (bouton « PopTracker… » pour changer).
 Vos touches et manettes BizHawk sont gardées d'une partie Nuz' à l'autre.
 
-NOUVEAU (à tester) : cochez « Tout dans une fenêtre » sur l'écran principal. Le jeu, le tracker et le
-client Archipelago s'ouvrent réunis dans une seule fenêtre (bouton « Client et Lua » pour le volet du
-bas, « Tracker à gauche / à droite », taille mémorisée). Cliquez dans le jeu pour jouer. Si une touche ou
-la manette ne répond pas, cliquez « Détacher les fenêtres » (ou fermez la fenêtre commune) : tout
-revient en fenêtres séparées sans arrêter la partie. Dites-nous ce qui marche ou pas.
-Avec la case « Panneaux de tracker autour du jeu (Atlas) » (cochée par défaut), le tracker est découpé en
+NOUVEAU (à tester) : « Tout dans une fenêtre (Atlas) », cochée par défaut sur l'écran principal. Le jeu,
+le tracker et le client Archipelago s'ouvrent réunis dans une seule fenêtre, le tracker découpé en
 panneaux autour du jeu : carte qui suit le joueur, Kanto et Vol à gauche, équipe, objectif et objets à
-droite ; le tracker complet est dans le volet du bas. Les bords entre panneaux se déplacent à la souris.
+droite ; le tracker complet, le client et la console Lua sont dans le volet du bas (bouton en haut).
+Cliquez dans le jeu pour jouer. Si une touche ou la manette ne répond pas, cliquez « Détacher les
+fenêtres » (ou fermez la fenêtre commune) : tout revient en fenêtres séparées sans arrêter la partie.
+Décochez la case pour retrouver les fenêtres séparées. Dites-nous ce qui marche ou pas. Les bords entre panneaux se déplacent à la souris.
 Sous la colonne de droite, l'historique montre qui a envoyé quel objet à qui (« Seulement les miens »).
 
 UN BUG ? Appuyez sur F12 (clavier) ou maintenez L + R + Select une seconde, juste quand ça arrive.
@@ -65,14 +64,13 @@ You need: Archipelago 0.6.8, BizHawk 2.11.1 (Windows) and your own Pokémon Leaf
      send you nothing. You can also add YAML files players sent. On archipelago.gg (recommended): the
      game is uploaded for you, you get the room link to copy for the players, and "Play now" if you
      play too. Or on your PC.
-NEW (please test): tick "All in one window" on the main screen. The game, the tracker and the
-Archipelago client open together in one window ("Client and Lua" button for the bottom drawer,
-"Tracker left / right", size remembered). Click in the game to play. If a key or the gamepad does not
-respond, click "Detach windows" (or close the shared window): everything goes back to separate windows
-and the game goes on. Tell us what works and what does not.
-With "Tracker panels around the game (Atlas)" (ticked by default) the tracker is split into panels around
+NEW (please test): "All in one window (Atlas)", ticked by default on the main screen. The game, the
+tracker and the Archipelago client open together in one window, the tracker split into panels around
 the game: map that follows you, Kanto and Fly on the left, team, objective and items on the right; the
-full tracker is in the bottom drawer. Drag the borders between panels to resize them. Under the right
+full tracker, the client and the Lua console are in the bottom drawer (button at the top). Click in
+the game to play. If a key or the gamepad does not respond, click "Detach windows" (or close the shared
+window): everything goes back to separate windows and the game goes on. Untick the box for separate
+windows. Tell us what works and what does not. Drag the borders between panels to resize them. Under the right
 column, the item history shows who sent what to whom ("Only mine" keeps your own items).
 First time only: you are asked for the BizHawk folder and your ROM.
 Always start the game with this button (not BizHawk directly): it protects your saves.
