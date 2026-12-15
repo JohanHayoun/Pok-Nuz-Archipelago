@@ -30,7 +30,7 @@ Branch `main` = exact C250. Make each change on a branch.
 - `downloads\` – the original release archives
 
 ## GitHub and releases
-Private GitHub repo (front page `README.md`, licence note `LICENSE.md`). A release = `py -3 tools/make_release.py --version 0.2.0-beta --build C270 --notes "..." [--publish]`
+Public GitHub repo JohanHayoun/Pok-Nuz-Archipelago (front page `README.md`, MIT `LICENSE`). A release = `py -3 tools/make_release.py --version 0.2.0-beta --build C270 --notes "..." [--publish]`
 -> `dist/release/<version>/` (`Pokemon_Nuz_<version>.zip`, apworld, SHA256SUMS.txt, RELEASE_NOTES.md); `--publish` creates
 the GitHub release (tag `v<version>`, pre-release) with GitHub CLI. Names: fixes 0.2.1-beta, features 0.3.0-beta, 1.0.0 when stable;
 C-numbers stay internal (branches, commits, notes).

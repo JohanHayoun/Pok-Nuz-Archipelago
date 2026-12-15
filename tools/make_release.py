@@ -1,4 +1,4 @@
-"""Build the files of a GitHub release (private beta) into dist/release/<label>/.
+"""Build the files of a GitHub release (beta) into dist/release/<label>/.
 
     py -3 tools/make_release.py --version 0.2.0-beta --build C270 [--notes "what changed"] [--publish]
 
@@ -7,7 +7,7 @@ Release names (user's choice): tag v<version>, title "Pokémon Nuz' <version>"; 
 Files: Pokemon_Nuz_<version>.zip (apworld + FR/EN readme: what testers download),
 pokemon_nuz.apworld (for players who know Archipelago), SHA256SUMS.txt and RELEASE_NOTES.md.
 The apworld carries everything: tracker packs, launcher kit, and our PopTracker build with its GPL source of changes.
---publish creates the GitHub release with GitHub CLI (gh), on the private repo of `origin`.
+--publish creates the GitHub release with GitHub CLI (gh), on the repo of `origin`.
 """
 import argparse, hashlib, shutil, subprocess, sys, zipfile
 from pathlib import Path
@@ -40,7 +40,7 @@ def main():
     (out / 'SHA256SUMS.txt').write_text(sums, encoding='utf-8', newline='\n')
     title = f"Pokémon Nuz' {label}"
     notes = out / 'RELEASE_NOTES.md'
-    notes.write_text(f"""Private beta, internal build {args.build}.
+    notes.write_text(f"""Beta, internal build {args.build}.
 
 {args.notes.strip() or 'See DEVELOPMENT.md for the full list of changes.'}
 
