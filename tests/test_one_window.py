@@ -200,6 +200,11 @@ def atlas():
         check('atlas: full tracker window in the closed drawer (off-screen, running)',
               ow.window_rect(d.guests['tracker'].hwnd)[0] < left - 1000 and procs['tracker'].poll() is None)
         check('atlas: status shows the panels', 'Panneaux 4/4' in d.status.get(), d.status.get())
+        def texts(w):
+            out = [str(w.cget('text'))] if 'text' in w.keys() else []
+            for c in w.winfo_children(): out += texts(c)
+            return out
+        check('dock: no hint line under the toolbar (C269, user request)', not any(x.startswith('Cliquez') for x in texts(d.top)))
         lines = d.history_lines()
         check('history: reads only this client\'s log, server messages only',
               len(lines) == 2 and 'Ash found' not in lines[1] and 'HM02 Fly' in lines[1] and not any(w in l for l in lines for w in ('Old', 'Connected', 'Now that', 'tracking')), str(lines))
