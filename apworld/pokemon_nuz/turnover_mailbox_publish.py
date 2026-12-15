@@ -55,7 +55,7 @@ async def publish(guarded_read, guarded_write, *, enabled, ready, identity_guard
     if idx==65535:return 'overflow'
     item=items[idx]
     if (not isinstance(item,tuple) or len(item)!=3 or any(type(v) is not int for v in item)
-        or not 0<=item[0]<=65535 or item[1]<0 or item[2]<=0):return 'invalid'
+        or not 0<=item[0]<=65535 or item[1]<0 or item[2]<0):return 'invalid'  # player 0 = server (/send, start inventory)
     code,flags,player=item
     # Verify the exact snapshot again in the same guarded-write request.
     # Publish ready LAST. No writes to saved index or DeathLink bytes.

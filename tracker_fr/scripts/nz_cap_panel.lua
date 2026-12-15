@@ -29,4 +29,5 @@ end
 clear()
 Archipelago:AddClearHandler('nz cap clear',reset)
 Archipelago:AddBouncedHandler('nz cap snapshot',bounce)
-ScriptHost:AddOnFrameHandler('nz cap expiry',function()if last then local t=os.time();if not current() or t<last or t-last>=5 then clear()end end end)
+-- C272: the game sends the cap only outside battle; keep the last value while still connected to the same slot.
+ScriptHost:AddOnFrameHandler('nz cap expiry',function()if last and not current() then clear()end end)

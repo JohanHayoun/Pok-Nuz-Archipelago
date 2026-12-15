@@ -90,7 +90,7 @@ class Server:
     def __init__(self, work, multidata, port):
         self.log = open(work / 'server.log', 'w', encoding='utf-8')
         self.proc = subprocess.Popen([str(AP / 'ArchipelagoServer.exe'), '--port', str(port), str(multidata)], cwd=AP,
-                                     stdin=subprocess.PIPE, stdout=self.log, stderr=subprocess.STDOUT, text=True)
+                                     stdin=subprocess.PIPE, stdout=self.log, stderr=subprocess.STDOUT, text=True, encoding="utf-8")
 
     def command(self, cmd):
         self.proc.stdin.write(cmd + '\n'); self.proc.stdin.flush()

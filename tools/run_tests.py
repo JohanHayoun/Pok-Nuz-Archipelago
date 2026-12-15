@@ -55,6 +55,7 @@ def main():
     results.append(run('BizHawk 2.11.1 check and install (C271)', [PY, str(T / 'test_bizhawk_check.py'), str(ROOT / 'apworld' / 'pokemon_nuz'), str(ROOT.parent / 'env' / 'BizHawk-2.11.1')]
                        + ([str(ROOT.parent / 'env' / 'downloads' / 'BizHawk-2.11.1-win-x64.zip')] if (ROOT.parent / 'env' / 'downloads' / 'BizHawk-2.11.1-win-x64.zip').is_file() else []),
                        13 if (ROOT.parent / 'env' / 'downloads' / 'BizHawk-2.11.1-win-x64.zip').is_file() else 12, lambda s: s.count('PASS bizhawk')))
+    results.append(run('received Pokemon from other players + cap in battle (C272)', [PY, str(T / 'test_receipt_journal_c272.py'), str(ROOT / 'apworld' / 'pokemon_nuz')], 5, lambda s: s.count('"ok": true')))
     results.append(run('Resume a game + archipelago.gg room links (C261)', [PY, str(T / 'test_resume.py'), str(ROOT / 'apworld' / 'pokemon_nuz')], 29, lambda s: s.count('PASS resume')))
     if sys.platform == 'win32': results.append(run('all-in-one window (C265-C269)', [PY, str(T / 'test_one_window.py')], 32, lambda s: sum(l.startswith('PASS ') for l in s.splitlines())))
     results.append(run('Turn-Over team panel in a new game (C260)', [PY, str(T / 'test_tracker_heartbeat.py'), str(ROOT / 'apworld' / 'pokemon_nuz')], 7, lambda s: s.count('PASS heartbeat')))

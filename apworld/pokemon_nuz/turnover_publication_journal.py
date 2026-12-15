@@ -13,6 +13,10 @@ import uuid
 from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
+if __package__:
+    from .nuzlocke_ids import receipt_display
+else:
+    from nuzlocke_ids import receipt_display
 
 
 @dataclass(frozen=True)
@@ -34,7 +38,7 @@ class RollbackPublication(UncertainPublication):
 
 def recovery_payload(prefix, index, slot):
     code, flags, player = prefix[index]
-    return struct.pack('<HHBB', code, index+1, 1, int(bool(flags&1) or player==slot))
+    return struct.pack('<HHBB', code, index+1, 1, receipt_display(code, flags, player, slot))
 
 
 def rollback_record(record, index, anchor_sha, anchor_generation):
@@ -65,10 +69,14 @@ def encode(record):
         or not isinstance(record.payload, bytes) or len(record.payload) != 6):
         raise JournalError('invalid record')
     if any(not isinstance(i, tuple) or len(i) != 3 or any(type(v) is not int for v in i)
-           or not 0 <= i[0] <= 65535 or i[1] < 0 or i[2] <= 0 for i in record.prefix):
+           or not 0 <= i[0] <= 65535 or i[1] < 0 or i[2] < 0 for i in record.prefix):  # player 0 = server
         raise JournalError('invalid prefix')
     code, flags, player = record.prefix[record.index]
-    if code > 65535 or record.payload != struct.pack('<HHBB', code, record.index+1, 1, int(bool(flags&1) or player==slot)):
+    if code > 65535 or record.payload not in {struct.pack('<HHBB', code, record.index+1, 1, d) for d in
+                                     (receipt_display(code, flags, player, slot), int(bool(flags&1) or player==slot))}:
+        # Same notice rule as the publisher (C252 shows every Nuzlocke Pokemon), plus the
+        # older rule for records kept by an earlier client. A mismatch here blocked every
+        # later received item (C272).
         raise JournalError('payload mismatch')
     fields=[1, team, slot, seed, auth.hex(), record.prefix, record.index, record.payload.hex()]
     if type(record) is RollbackPublication:
