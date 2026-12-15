@@ -1405,8 +1405,8 @@ class TmTutorMoveBlacklist(OptionSet):
     valid_keys = sorted(move_name_map.keys())
 
 
-class ReusableTmsTutors(Toggle):
-    'CT non détruites à l’utilisation, toujours vendables ; maîtres utilisables\nsans limite.'
+class ReusableTmsTutors(DefaultOnToggle):
+    'CT non détruites à l’utilisation, toujours vendables ; maîtres utilisables\nsans limite. Activé par défaut.'
     display_name = 'CT et maîtres réutilisables'
 
 
