@@ -31,7 +31,8 @@ Branch `main` = exact C250. Make each change on a branch.
 
 ## GitHub and releases
 Public GitHub repo JohanHayoun/Pok-Nuz-Archipelago (front page `README.md`, MIT `LICENSE`). A release = `py -3 tools/make_release.py --version 0.2.0-beta --build C270 --notes "..." [--publish]`
--> `dist/release/<version>/` (`Pokemon_Nuz_<version>.zip`, apworld, SHA256SUMS.txt, RELEASE_NOTES.md); `--publish` creates
+-> `dist/release/<version>/` (`pokemon_nuz.apworld` = the only release file, RELEASE_NOTES.md = description with FR/EN install
+steps, link to `kit_testers/LISEZ-MOI_README.txt` and the SHA-256); `--publish` creates
 the GitHub release (tag `v<version>`, pre-release) with GitHub CLI. Names: fixes 0.2.1-beta, features 0.3.0-beta, 1.0.0 when stable;
 C-numbers stay internal (branches, commits, notes).
 Commits use the GitHub noreply address (history rewritten before the first push).
