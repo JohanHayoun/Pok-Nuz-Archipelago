@@ -43,6 +43,9 @@ def build(dist, label):
     embedded.append(('pokemon_nuz/kit/MANIFEST', '\n'.join(kit_names).encode() + b'\n', 0o644))
     # C267: our PopTracker build (Atlas layout) + its GPL source of changes (patch and build steps)
     views = ROOT / 'native' / 'poptracker_views'
+    if not (views / 'bin' / 'poptracker_nuz.exe').is_file():   # kept out of git (.gitignore)
+        raise SystemExit('native/poptracker_views/bin/poptracker_nuz.exe is missing: build it (native/poptracker_views/README.md) '
+                         'or take it from the apworld of a release (pokemon_nuz/poptracker_nuz/poptracker_nuz.exe)')
     for n, p in (('poptracker_nuz.exe', views / 'bin' / 'poptracker_nuz.exe'), ('patch_poptracker.py', views / 'patch_poptracker.py'),
                  ('README.md', views / 'README.md')):
         embedded.append((f'pokemon_nuz/poptracker_nuz/{n}', p.read_bytes(), 0o644))

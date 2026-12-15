@@ -8,3 +8,6 @@ __pycache__/
 dist_test/
 native/**/*.o
 native/**/*.elf
+
+# Our PopTracker build: kept out of git, shipped inside the apworld of each release (see native/poptracker_views/README.md)
+native/poptracker_views/bin/
