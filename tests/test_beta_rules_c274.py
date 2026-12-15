@@ -27,6 +27,7 @@ def class_default(src, cls):
 opts = (APW / 'options.py').read_text(encoding='utf-8')
 check('gift Pokemon randomized by default', class_default(opts, 'RandomizeMiscPokemon') not in (None, 0),
       class_default(opts, 'RandomizeMiscPokemon'))
+check('reusable TMs and tutors on by default (C275)', 'class ReusableTmsTutors(DefaultOnToggle)' in opts)
 play = (APW / 'play.py').read_text(encoding='utf-8')
 # presets hold only the launcher's main-form options; gifts are an advanced option, so presets get its default
 check('launcher presets leave gift Pokemon to the (randomized) default', 'misc_pokemon' not in play)
