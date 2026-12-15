@@ -52,8 +52,6 @@ TEXTS = {
     'history': ('Historique des objets', 'Item history'),
     'history_mine': ('Seulement les miens', 'Only mine'),
     'history_wait': ('En attente du client Archipelago…', 'Waiting for the Archipelago client…'),
-    'hint': ('Cliquez dans le jeu pour jouer. Fermer cette fenêtre rend les fenêtres séparées, la partie continue.',
-             'Click in the game to play. Closing this window gives the separate windows back; the game goes on.'),
 }
 
 ROLES = ('game', 'tracker', 'client', 'lua')
@@ -319,7 +317,6 @@ class Dock:
         style.configure('Head.TFrame', background='#1e293b')
         style.configure('Dock.TLabel', background='#0f172a', foreground='#e2e8f0', font=('Segoe UI', 10))
         style.configure('DockTitle.TLabel', background='#0f172a', foreground='#f8fafc', font=('Segoe UI', 12, 'bold'))
-        style.configure('Hint.TLabel', background='#0f172a', foreground='#94a3b8', font=('Segoe UI', 9))
         style.configure('Pane.TLabel', background='#000000', foreground='#64748b', font=('Segoe UI', 11))
         style.configure('Head.TLabel', background='#1e293b', foreground='#cbd5e1', font=('Segoe UI', 9, 'bold'))
 
@@ -333,7 +330,6 @@ class Dock:
         ttk.Button(bar, text=self.L('swap_atlas' if self.atlas else 'swap'), command=self.swap).pack(side='right', padx=6)
         self.drawer_btn = ttk.Button(bar, command=self.toggle_drawer)
         self.drawer_btn.pack(side='right')
-        ttk.Label(top, text=self.L('hint'), style='Hint.TLabel', padding=(10, 0, 10, 4)).pack(fill='x')
 
         self.vpane = tk.PanedWindow(top, orient='vertical', sashwidth=6, background='#1e293b', bd=0)
         self.vpane.pack(fill='both', expand=True, padx=4, pady=(0, 4))
