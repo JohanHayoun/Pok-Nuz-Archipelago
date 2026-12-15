@@ -110,23 +110,24 @@ def run_resume_flows():
 
 
 a = argparse.ArgumentParser(); a.add_argument('--frames', type=int, default=400000); a.add_argument('--timeout', type=int, default=900)
-a.add_argument('--flow', choices=('solo', 'hostjoin', 'resume', 'room', 'onewindow'), default='solo')
+a.add_argument('--flow', choices=('solo', 'hostjoin', 'resume', 'room', 'onewindow', 'atlas'), default='solo')
 args = a.parse_args()
 work = ENV / 'ingame' / time.strftime(f'play_{args.flow}_%Y%m%d_%H%M%S'); (work / 'results').mkdir(parents=True)
 yaml = work / 'yamls' / 'tester.yaml'; yaml.parent.mkdir()
 write_yaml(yaml, {'nuzlocke_check_mode': 'enter_zone'})
 LAUNCHER = [str(AP / 'ArchipelagoLauncher.exe'), "Pokemon Nuz'", '--']
 mapdata = sorted(ENV.glob('ingame/*/mapdata.lua'), key=lambda p: p.stat().st_mtime)[-1]
-SCEN = {'solo': 'solo.lua', 'onewindow': 'solo.lua', 'hostjoin': 'join.lua', 'resume': 'save_then_resume.lua', 'room': 'save_then_resume.lua'}
+SCEN = {'solo': 'solo.lua', 'onewindow': 'solo.lua', 'atlas': 'solo.lua', 'hostjoin': 'join.lua', 'resume': 'save_then_resume.lua', 'room': 'save_then_resume.lua'}
 env = dict(os.environ, NUZ_PLAY_TEST_WRAPPER=str(HERE / 'nuz_test_wrapper.lua'), NUZ_TEST_OUT=str(work / 'results'),
            NUZ_TEST_SCENARIO=str(HERE / 'play' / SCEN[args.flow]), NUZ_TEST_FRAME_LIMIT=str(args.frames),
            NUZ_TEST_MAPDATA=str(mapdata), NUZ_TEST_NAV=str(HERE / 'nav.lua'), NUZ_TEST_SERVER_LOG_DIR=str(AP / 'logs'))
 host = None
 if args.flow in ('resume', 'room'):
     sys.exit(run_resume_flows())
-if args.flow in ('solo', 'onewindow'):
+if args.flow in ('solo', 'onewindow', 'atlas'):
     cmd = LAUNCHER + ['--solo', str(yaml), '--bizhawk', str(BIZ), '--poptracker', 'install', '--work', str(work / 'session')]
-    if args.flow == 'onewindow': cmd += ['--one-window']   # C265: everything in one window
+    if args.flow == 'onewindow': cmd += ['--one-window', '--layout', 'classic']   # C265: everything in one window
+    if args.flow == 'atlas': cmd += ['--one-window', '--layout', 'atlas']   # C267: tracker panels around the game
 else:
     # Host = Tester's YAML file (test pins) + a player "Friend" added by name with the Recommended preset (no YAML).
     port = 38291
@@ -153,7 +154,7 @@ dock_seen = []
 def watch_tracker():
     k = 0
     while not done.wait(8):
-        if args.flow == 'onewindow':
+        if args.flow in ('onewindow', 'atlas'):
             try:
                 got = shoot_dock("Pok\u00e9mon Nuz' \u2014", work / 'results' / f'one_window_{k:02d}.png')
                 if got is not None: dock_seen.append(got)
@@ -182,9 +183,13 @@ server_logs = [f for f in (AP / 'logs').glob('Server_*.txt') if f.stat().st_mtim
 joins = [l for f in server_logs for l in f.read_text(encoding='utf-8', errors='replace').splitlines()
          if re.search(r"Tester \(Team #1\).*has joined.*'PopTracker'", l)]
 rows.append(['PASS' if joins else 'FAIL', 'PopTracker connected to the server as Tester', joins[0][-90:] if joins else ''])
-if args.flow == 'onewindow':
+if args.flow in ('onewindow', 'atlas'):
     text = (work / 'launcher.log').read_text(encoding='utf-8', errors='replace')
-    for role in ('game', 'tracker', 'client', 'lua'):
+    roles = ['game', 'tracker', 'client', 'lua']
+    if args.flow == 'atlas':
+        roles += ['view:map_layout_vertical', 'view:overworld', 'view:fly_unlock_grid', 'view:main_item_layout_vertical']
+        rows.append(['PASS' if 'one window: atlas layout' in text else 'FAIL', 'one window: Atlas layout used (our PopTracker build)', ''])
+    for role in roles:
         rows.append(['PASS' if f'one window: {role} attached' in text else 'FAIL', f'one window: {role} attached', ''])
     owned = max(dock_seen, key=len) if dock_seen else []
     rows.append(['PASS' if len(owned) >= 3 else 'FAIL', 'one window: dock seen owning the windows', ' | '.join(owned)[:120]])

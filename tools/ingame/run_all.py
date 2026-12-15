@@ -22,7 +22,7 @@ for name in names:
     print(r.stdout.strip() if r.returncode else last, f'[{time.time() - t:.0f} s]', flush=True)
     results.append(r.returncode == 0)
 if not sys.argv[1:]:   # one-button launcher flows (apworld play.py) through ArchipelagoLauncher.exe
-    for flow in ('solo', 'hostjoin', 'resume', 'room', 'onewindow'):
+    for flow in ('solo', 'hostjoin', 'resume', 'room', 'onewindow', 'atlas'):
         t = time.time()
         r = subprocess.run([sys.executable, str(HERE / 'run_play.py'), '--flow', flow], capture_output=True, text=True)
         last = (r.stdout.strip().splitlines() or ['(no output)'])[-1]

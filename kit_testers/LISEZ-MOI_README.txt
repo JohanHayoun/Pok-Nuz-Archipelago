@@ -34,6 +34,9 @@ client Archipelago s'ouvrent réunis dans une seule fenêtre (bouton « Client e
 bas, « Tracker à gauche / à droite », taille mémorisée). Cliquez dans le jeu pour jouer. Si une touche ou
 la manette ne répond pas, cliquez « Détacher les fenêtres » (ou fermez la fenêtre commune) : tout
 revient en fenêtres séparées sans arrêter la partie. Dites-nous ce qui marche ou pas.
+Avec la case « Panneaux de tracker autour du jeu (Atlas) » (cochée par défaut), le tracker est découpé en
+panneaux autour du jeu : carte qui suit le joueur, Kanto et Vol à gauche, équipe, objectif et objets à
+droite ; le tracker complet est dans le volet du bas. Les bords entre panneaux se déplacent à la souris.
 
 UN BUG ? Appuyez sur F12 (clavier) ou maintenez L + R + Select une seconde, juste quand ça arrive.
 Le jeu enregistre une capture, l'état du jeu et votre sauvegarde (message « Bug saved » à l'écran).
@@ -66,6 +69,9 @@ Archipelago client open together in one window ("Client and Lua" button for the 
 "Tracker left / right", size remembered). Click in the game to play. If a key or the gamepad does not
 respond, click "Detach windows" (or close the shared window): everything goes back to separate windows
 and the game goes on. Tell us what works and what does not.
+With "Tracker panels around the game (Atlas)" (ticked by default) the tracker is split into panels around
+the game: map that follows you, Kanto and Fly on the left, team, objective and items on the right; the
+full tracker is in the bottom drawer. Drag the borders between panels to resize them.
 First time only: you are asked for the BizHawk folder and your ROM.
 Always start the game with this button (not BizHawk directly): it protects your saves.
 Tracker (optional): the first time, the button offers PopTracker. "Download and install it" does it for

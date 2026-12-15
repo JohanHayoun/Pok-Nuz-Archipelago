@@ -131,6 +131,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Tout dans une fenêtre (C265, à tester).** Nouvelle case « Tout dans une fenêtre » dans le lanceur, d'après Nuz' Studio de Piway : le jeu, le tracker, le client Archipelago et la console Lua réunis dans une seule fenêtre. Chaque programme garde sa propre fenêtre (sans bord, posée sur sa zone), pour que BizHawk reçoive toujours le clavier. « Détacher les fenêtres » ou la fermeture de la fenêtre commune rendent les fenêtres séparées sans arrêter la partie. Vérifié : 17 tests avec des programmes de substitution et une vraie partie jusqu'à Jadielle. Clavier et manette confirmés par un joueur. C266 : le tracker était coupé dans la fenêtre commune (PopTracker ne réduit pas sa disposition à deux colonnes). Les packs FR/EN ont maintenant une disposition verticale (objets au-dessus, carte en dessous), choisie automatiquement par PopTracker quand sa fenêtre est haute et étroite, et la zone du tracker garde sa largeur.
 
+**Disposition Atlas (C267, à tester).** Avec « Tout dans une fenêtre », la nouvelle case « Panneaux de tracker autour du jeu (Atlas) » (cochée par défaut) reprend la disposition Atlas de Nuz' Studio : à gauche la carte qui suit le joueur, la carte de Kanto et les destinations de Vol ; au centre le jeu ; à droite l'équipe, l'objectif de zone et les objets. Le tracker complet, le client et la console Lua sont dans le tiroir du bas. Elle utilise notre version de PopTracker (0.36.0 + un petit correctif qui ouvre un panneau par disposition du pack, tous sur le même tracker), fournie dans l'apworld avec son correctif (licence GPL). Sans elle, la fenêtre commune reprend la disposition classique.
+
 ## Références
 
 | | SHA-256 |

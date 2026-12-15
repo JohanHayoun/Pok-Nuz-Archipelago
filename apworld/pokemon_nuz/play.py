@@ -11,7 +11,7 @@ Command line (also used by the automated tests), after the component name:
   --solo <yaml>  |  --host [<yaml dir>] [--player NAME=PRESET ...] [--local-server PORT]
   |  --join <patch> --connect <addr>  |  --slot <name> --connect <addr or room link>  |  --resume last|<id>
   [--bizhawk <dir>] [--poptracker <exe>|install|none] [--lang fr|en] [--no-client] [--wait] [--upload (with --host)]
-  [--one-window (C265: BizHawk, PopTracker and the client gathered in one window, Windows)]
+  [--one-window (C265: BizHawk, PopTracker and the client gathered in one window, Windows) [--layout atlas|classic]]
 The Nuz launcher kit (launch_nuz.py, save_worker.py, connector/) is embedded in this apworld under
 kit/ and extracted to <Archipelago user dir>/nuz_kit/<hash>/ before use.
 """
@@ -168,6 +168,7 @@ T = {
                  'Invalid or already used name: {name}\n(16 characters max: letters, digits, space, _ or -)'),
     'no_players': ('Ajoutez au moins un joueur.', 'Add at least one player.'),
     'one_window': ('Tout dans une fenêtre (jeu, tracker et client)', 'All in one window (game, tracker and client)'),
+    'atlas': ('Panneaux de tracker autour du jeu (Atlas)', 'Tracker panels around the game (Atlas)'),
     'rom_note': ("Si Archipelago demande la ROM, choisissez votre Pokémon Version Vert Feuille (USA/Europe, Rev 1).",
                  'If Archipelago asks for the ROM, choose your Pokémon LeafGreen (USA/Europe, Rev 1).'),
 }
@@ -430,6 +431,33 @@ def install_poptracker(log=print, url=POPTRACKER_URL, sha256=POPTRACKER_SHA256, 
     shutil.rmtree(dest, ignore_errors=True); tmp.rename(dest)
     log(f'PopTracker installed in {dest}')
     return dest / 'poptracker' / 'poptracker.exe'
+
+
+def nuz_poptracker(official: Path):
+    """C267: our PopTracker build (native/poptracker_views: PopTracker 0.36.0 + the NUZ_VIEWS patch, GPL-3.0; the
+    patch and build steps ride in this apworld next to it), put next to the player's PopTracker, whose assets
+    folder and settings it uses. None if this apworld has no build or the copy fails."""
+    try:
+        data = pkgutil.get_data(__package__, 'poptracker_nuz/poptracker_nuz.exe')
+        dest = Path(official).parent / 'poptracker_nuz.exe'
+        if not (Path(official).parent / 'assets').is_dir(): return None
+        if not dest.is_file() or dest.stat().st_size != len(data) or dest.read_bytes() != data:
+            tmp = dest.with_name(dest.name + '.tmp'); tmp.write_bytes(data); os.replace(tmp, dest)
+        return dest
+    except (OSError, TypeError):
+        return None
+
+
+def tracker_for_layout(pop, one_window: bool, layout: str, log=print):
+    """(PopTracker exe, views, dock layout): Atlas needs our build; without it the dock falls back to classic."""
+    if not (pop and one_window and layout == 'atlas' and os.name == 'nt'):
+        return pop, None, 'classic'
+    from .one_window import atlas_views
+    ours = nuz_poptracker(pop)
+    if not ours:
+        log('Atlas layout: our PopTracker build is not available, classic layout instead')
+        return pop, None, 'classic'
+    return ours, list(atlas_views()), 'atlas'
 
 
 def find_poptracker(cfg: dict):
@@ -740,14 +768,16 @@ class Session:
             if password: cmd += ['--password', password]
             self.client = subprocess.Popen(cmd, cwd=ap_dir())
 
-    def start_tracker(self, exe: Path, lang: str, address: str, slot: str, password: str = ''):
-        """PopTracker with the Nuz pack in the player's language, auto-connected to the same game and slot."""
+    def start_tracker(self, exe: Path, lang: str, address: str, slot: str, password: str = '', views=None):
+        """PopTracker with the Nuz pack in the player's language, auto-connected to the same game and slot.
+        views (C267): pack layout keys our PopTracker build opens as extra windows (NUZ_VIEWS)."""
         pack = tracker_pack(lang)
         if not pack or not slot: self.log(f'PopTracker not started (pack {pack}, slot {slot!r})'); return
         cmd = [str(exe), '--pack-variant', 'standard', '--ap-host', address, '--ap-slot', slot]
         if password: cmd += ['--ap-password', password]
+        env = dict(os.environ, NUZ_VIEWS=','.join(views)) if views else None
         try:
-            self.tracker = subprocess.Popen(cmd + [str(pack)], cwd=exe.parent)
+            self.tracker = subprocess.Popen(cmd + [str(pack)], cwd=exe.parent, env=env)
         except OSError as e:
             self.log(f'PopTracker failed to start: {e}')
 
@@ -837,6 +867,7 @@ def run_cli(argv) -> int:
     a.add_argument('--no-client', action='store_true'); a.add_argument('--lang', default='en')
     a.add_argument('--upload', action='store_true', help='host: upload to archipelago.gg (NUZ_WEBHOST) and print ROOM <link>')
     a.add_argument('--one-window', action='store_true', help='gather BizHawk, PopTracker and the client in one window (Windows)')
+    a.add_argument('--layout', choices=('atlas', 'classic'), default='atlas', help='with --one-window (C267)')
     a.add_argument('--work'); a.add_argument('--wait', action='store_true', help='keep a local server alive after BizHawk exits')
     a.add_argument('--player', action='append', default=[], metavar='NAME=PRESET',
                    help='host: add a player with recommended settings (' + ', '.join(p[0] for p in PRESETS) + ')')
@@ -904,13 +935,15 @@ def run_cli(argv) -> int:
         try: args.poptracker = str(installed_poptracker() if installed_poptracker().is_file() else install_poptracker(log))
         except Exception as e: log(f'PopTracker install failed: {e}'); args.poptracker = 'none'
     pop = None if args.poptracker == 'none' else Path(args.poptracker) if args.poptracker else find_poptracker(cfg)
-    if pop and not args.no_client: s.start_tracker(pop, args.lang, address, patch_slot(patch), args.password)
+    pop, views, layout = tracker_for_layout(pop, args.one_window, args.layout, log)
+    if pop and not args.no_client: s.start_tracker(pop, args.lang, address, patch_slot(patch), args.password, views)
     dock = None
     if args.one_window and os.name == 'nt':
         import tkinter as tk
         from .one_window import Dock
         tk_root = tk.Tk(); tk_root.withdraw()
-        dock = Dock(tk_root, s.pids, args.lang, cfg.get('one_window_layout'), log=log)
+        log(f'one window: {layout} layout')
+        dock = Dock(tk_root, s.pids, args.lang, cfg.get('one_window_layout'), log=log, layout=layout)
         while s.running(): tk_root.update(); time.sleep(0.03)
         dock.close(); tk_root.destroy()
     while s.running(): time.sleep(0.5)
@@ -1045,7 +1078,10 @@ def run_gui(patch_file=None) -> int:
         pop = need_poptracker()           # asked once, before BizHawk opens
         log(L('starting'))
         s.play(rom, biz, address, password)
-        if pop: s.start_tracker(pop, cfg.get('lang', 'en'), address, patch_slot(patch), password)
+        import logging
+        plog = logging.getLogger('PokemonNuzPlay').info
+        pop, views, layout = tracker_for_layout(pop, bool(cfg.get('one_window')), cfg.get('one_window_mode', 'atlas'), plog)
+        if pop: s.start_tracker(pop, cfg.get('lang', 'en'), address, patch_slot(patch), password, views)
         state['session'] = s
         log(L('playing'))
         dock = None
@@ -1056,7 +1092,7 @@ def run_gui(patch_file=None) -> int:
             def keep_layout(d):
                 cfg['one_window_layout'] = d; save_config(cfg)
             dock = Dock(root, s.pids, cfg.get('lang', 'en'), cfg.get('one_window_layout'), on_settings=keep_layout,
-                        log=logging.getLogger('PokemonNuzPlay').info)
+                        log=plog, layout=layout)
 
         def watch():
             if s.running(): root.after(1000, watch); return
@@ -1498,9 +1534,15 @@ def run_gui(patch_file=None) -> int:
         if os.name == 'nt':
             one = tk.BooleanVar(value=bool(cfg.get('one_window')))
 
+            atlas = tk.BooleanVar(value=cfg.get('one_window_mode', 'atlas') == 'atlas')
+
             def set_one():
-                cfg['one_window'] = one.get(); save_config(cfg)
+                cfg['one_window'] = one.get(); cfg['one_window_mode'] = 'atlas' if atlas.get() else 'classic'
+                save_config(cfg); atlas_box.state(['!disabled'] if one.get() else ['disabled'])
             ttk.Checkbutton(f, text=L('one_window'), variable=one, command=set_one).pack(anchor='w', pady=(10, 0))
+            atlas_box = ttk.Checkbutton(f, text=L('atlas'), variable=atlas, command=set_one)
+            atlas_box.pack(anchor='w', padx=(22, 0))
+            if not one.get(): atlas_box.state(['disabled'])
         ttk.Label(f, text=L('rom_note'), wraplength=520, foreground='#555').pack(anchor='w', pady=(10, 0))
         bottom = ttk.Frame(f); bottom.pack(fill='x', pady=(10, 0))
         ttk.Button(bottom, text=L('settings'), command=set_bizhawk).pack(side='left')
