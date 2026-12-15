@@ -19,7 +19,7 @@ and safe saves, solo or in a multiworld with other games.
 - **Save protection**: saves are secured by the launcher; always start the game from the card.
 
 ## Download and install
-Get the latest `Nuz_Testeurs_Testers_<version>.zip` from **Releases**. It holds `pokemon_nuz.apworld` and the
+Get the latest `Pokemon_Nuz_<version>.zip` from **Releases**. It holds `pokemon_nuz.apworld` and the
 French/English readme `LISEZ-MOI_README.txt`.
 
 You need Windows, [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) 0.6.8,
@@ -50,4 +50,4 @@ Pokémon is © Nintendo, Creatures Inc. and Game Freak. This is a fan project, n
 copyrighted game file is distributed here. See [LICENSE.md](LICENSE.md).
 
 ## For developers
-Repo map, build, tests and status: [DEVELOPMENT.md](DEVELOPMENT.md). Make a release: `py -3 tools/make_release.py --label <version>`.
+Repo map, build, tests and status: [DEVELOPMENT.md](DEVELOPMENT.md). Make a release: `py -3 tools/make_release.py --version <version> --build <C-number> --publish`.
