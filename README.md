@@ -47,7 +47,7 @@ with one sentence: what happened and what you expected.
   `native/poptracker_views`), [LuaSocket](https://github.com/lunarmodules/luasocket) (MIT).
 
 Pokémon is © Nintendo, Creatures Inc. and Game Freak. This is a fan project, not affiliated with them. No ROM or
-copyrighted game file is distributed here. Code under the MIT licence: see [LICENSE](LICENSE).
+copyrighted game file is distributed here. Code under the MIT licence: see [LICENSE](LICENSE); third-party parts: [NOTICE.md](NOTICE.md).
 
 ## For developers
 Repo map, build, tests and status: [DEVELOPMENT.md](DEVELOPMENT.md). Make a release: `py -3 tools/make_release.py --version <version> --build <C-number> --publish`.
