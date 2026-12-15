@@ -143,6 +143,8 @@ Les nouveaux bancs utilisent les sauvegardes réelles de la session 2. Ils véri
 
 **Retours de la bêta du 15/12 (C273).** Atlas : la ligne « Niveau limite + Équipe par ancienneté » était trop large pour la colonne de droite, le 6e Pokémon était coupé ; elle est plus compacte (Pokémon un peu plus petits, titre « Niveau limite »). Atlas : survoler un objet affiche maintenant son nom dans une bulle (la fenêtre classique l'écrit dans sa barre d'outils, que les panneaux de l'Atlas n'ont pas). Normal, pas un bug : pas d'objectif de zone à Argenta, Safrania et Lavanville (aucun Pokémon sauvage, donc pas de check, règle C53) ; l'expérience « Gen VIII » donne 100 % aux Pokémon qui n'ont pas combattu seulement quand le Multi Exp est obtenu (objet du multiworld) et activé depuis le sac ; les Pokémon offerts (Lokhlass, Magicarpe…) suivent l'option « Cadeaux, fossiles et autres rencontres », Vanilla par défaut.
 
+**Multi Exp et Pokémon offerts (C274, décision du propriétaire).** Le Multi Exp n'est plus mélangé : chaque joueur l'a dans son sac dès le départ, l'active ou le désactive depuis le sac et choisit la distribution (Gen III, VI ou VIII) dans les options du jeu ; l'assistant du Prof. Chen de la Route 15 donne un autre objet à la place. Les Pokémon offerts (Lokhlass, Magicarpe, fossiles…) sont maintenant aléatoires par défaut (stats proches).
+
 ## Références
 
 | | SHA-256 |

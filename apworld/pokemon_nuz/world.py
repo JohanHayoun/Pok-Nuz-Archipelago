@@ -386,6 +386,20 @@ class PokemonNuzWorld(World):
         place_shop_items(self)
         from .candidate_item_policy_c93 import lock_native
         kanto_replacements = lock_native(self)
+        # C273 (user rule): the Exp. Share is never shuffled. Every player starts with it and turns it on or off
+        # from the bag; the in-game "Exp Distribution" option says what it shares. Oak's aide (Route 15) gives a
+        # random filler instead when that spot keeps its native item; a shuffled copy is replaced by the
+        # start-inventory loop below.
+        self.options.start_inventory.value["Exp. Share"] = 1
+        self.multiworld.push_precollected(self.create_item("Exp. Share"))
+        for name, item_id in list(getattr(self, "nuz_native_locked", {}).items()):
+            if data.items[item_id].name == "Exp. Share":
+                filler = self.create_item(get_random_item(self, ItemClassification.filler))
+                filler.code = None
+                location = self.get_location(name)
+                location.item = filler
+                filler.location = location
+                self.nuz_native_locked[name] = self.item_name_to_id[filler.name]
 
         items_to_remove: List[PokemonFRLGItem] = []
         items_to_add: List[PokemonFRLGItem] = []
